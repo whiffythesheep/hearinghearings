@@ -1,0 +1,134 @@
+{
+ "file_number": "Int 0124-2026",
+ "slug": "int-0124-2026",
+ "legistar_id": "7861695",
+ "type": "Introduction",
+ "title": "A Local Law in relation to the establishment of a task force to study options for legislation and policy relating to making street design and infrastructure safer in consideration of the increased use of, and number of collisions involving, electric bicycles and electric scooters",
+ "status": "Laid Over in Committee",
+ "sponsors": [
+  "Selvena N. Brooks-Powers",
+  "Gale A. Brewer",
+  "Julie Won",
+  "Farah N. Louis",
+  "Chris Banks",
+  "Shanel Thomas-Henry",
+  "Virginia Maloney",
+  "Carl Wilson",
+  "Lynn C. Schulman",
+  "Susan Zhuang",
+  "Tiffany L. Cabán",
+  "Shaun Abreu",
+  "Eric Dinowitz",
+  "Mercedes Narcisse",
+  "Linda Lee",
+  "Nantasha M. Williams",
+  "Frank Morano"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 124-A",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16167700&GUID=285FC591-B8FA-4C1E-B1DD-7611B16091D8"
+  },
+  {
+   "label": "Summary of Int. No. 124",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15160406&GUID=4F718225-7A52-4704-BCA4-12F24F60B991"
+  },
+  {
+   "label": "Int. No. 124",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15160405&GUID=4063C4A8-BAE3-4BEE-A5D0-2C5549ABF824"
+  },
+  {
+   "label": "January 29, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15251481&GUID=ADB5A964-1D4E-4746-BB0C-E49811921593"
+  },
+  {
+   "label": "Minutes of the Stated Meeting - January 29, 2026",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16093419&GUID=F02F2B53-41C4-4296-AD30-1B8862DF0134"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 1-29-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15252176&GUID=AE354BA4-5EBB-47AE-B157-79A5906869B4"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15175269&GUID=CF4B6FE2-4AD4-42FD-96C3-ADF04CC6D983"
+  },
+  {
+   "label": "Committee Report 2/9/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15175224&GUID=75154A48-D4F3-4B35-801A-72E3E1FDE985"
+  },
+  {
+   "label": "Hearing Testimony 2/9/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15314667&GUID=59D4CC0E-18F7-4144-96B0-8C0974809B72"
+  },
+  {
+   "label": "Hearing Transcript 2/9/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15253398&GUID=C53A01D2-04E9-4F93-BDCA-DB40CF3CDC86"
+  },
+  {
+   "label": "Proposed Int. No. 124-A - 11/25/26",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16167699&GUID=AFC6F67E-F046-4278-80D7-F987AC45CEAC"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 250000,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 250000,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2026",
+  "omb_estimate": "OMB did not provide an estimate.",
+  "omb_declined": true,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15175269&GUID=CF4B6FE2-4AD4-42FD-96C3-ADF04CC6D983"
+ },
+ "history": [
+  {
+   "date": "2026-02-09",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-02-09",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-01-29",
+   "body": "City Council",
+   "action": "Referred to Comm by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-01-29",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7861695&GUID=6A518AFE-C5E8-401D-9254-D523C66D2393"
+}

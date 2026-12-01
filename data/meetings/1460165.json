@@ -4,7 +4,7 @@
  "body": "Committee on Immigration",
  "location": "Council Chambers - City Hall Jointly with the Committee on Health and the Committee on Women and Gender Equity.",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460165&GUID=47F8FE5E-2B09-4CA7-88D2-E7ACB2819FA0&Search=",
  "items": [
   {
@@ -13,7 +13,18 @@
    "name": "Oversight – Addressing the Pregnancy- and Birth-Related Health Outcomes of Immigrants in NYC.",
    "sponsor": "",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8278173",
+   "legistar_guid": "C2CE7303-89FA-45F4-8717-7DA8D97ABCB3"
+  },
+  {
+   "file_number": "T2026-2659",
+   "type": "Oversight",
+   "name": "Oversight – Addressing the Pregnancy- and Birth-Related Health Outcomes of Immigrants in NYC.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Filed, by Committee",
    "result": "",
    "legistar_id": "8278173",
    "legistar_guid": "C2CE7303-89FA-45F4-8717-7DA8D97ABCB3"
@@ -24,7 +35,18 @@
    "name": "Prohibiting the use of city resources to enforce restrictions on reproductive care.",
    "sponsor": "Gale A. Brewer",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8325267",
+   "legistar_guid": "2457395C-F5D4-435C-A175-3A43716C536C"
+  },
+  {
+   "file_number": "Int 1185-2026",
+   "type": "Introduction",
+   "name": "Prohibiting the use of city resources to enforce restrictions on reproductive care.",
+   "sponsor": "Gale A. Brewer",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "8325267",
    "legistar_guid": "2457395C-F5D4-435C-A175-3A43716C536C"

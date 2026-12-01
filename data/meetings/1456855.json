@@ -1,0 +1,77 @@
+{
+ "event_id": "1456855",
+ "date": "2026-12-02",
+ "body": "Committee on Contracts",
+ "location": "250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Committee on Transportation and Infrastructure.",
+ "agenda_status": "Final",
+ "minutes_status": "Draft",
+ "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1456855&GUID=98481FE3-9B57-439A-B7A5-FD249E5D01D3&Search=",
+ "items": [
+  {
+   "file_number": "T2026-2743",
+   "type": "Oversight",
+   "name": "Oversight - Monitoring Compliance with the DOT’s Citibike Contract.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8309849",
+   "legistar_guid": "224D2E68-19F5-417C-A3B7-3EE860609AD8"
+  },
+  {
+   "file_number": "Int 0294-2026",
+   "type": "Introduction",
+   "name": "Discounted bike share rate for public school students aged 16 or older.",
+   "sponsor": "Farah N. Louis",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "7862239",
+   "legistar_guid": "1B9D3730-CCAE-4B6E-B68A-ED34C02F4724"
+  },
+  {
+   "file_number": "Int 0309-2026",
+   "type": "Introduction",
+   "name": "Discounted bike share rate for seniors.",
+   "sponsor": "Christopher Marte",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "7862314",
+   "legistar_guid": "E91E0E2A-B2FB-436E-9AD9-0A6BC86258A7"
+  },
+  {
+   "file_number": "Int 0656-2026",
+   "type": "Introduction",
+   "name": "Setting maximum amounts for certain member usage fees charged by a bike share operator.",
+   "sponsor": "Lincoln Restler",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "7879417",
+   "legistar_guid": "2F540582-120A-4728-AC05-5F3100BB1FCD"
+  },
+  {
+   "file_number": "Int 0944-2026",
+   "type": "Introduction",
+   "name": "Discounted bike share rate for CUNY students.",
+   "sponsor": "Christopher Marte",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8067831",
+   "legistar_guid": "FA9B00F6-32A0-4A70-B56D-30AA0532C2C8"
+  },
+  {
+   "file_number": "Int 1200-2026",
+   "type": "Introduction",
+   "name": "Requiring bike share operator verification of rider age.",
+   "sponsor": "Carl Wilson",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8325312",
+   "legistar_guid": "32B8F0C4-0BCF-49E4-89B0-47D861582E6D"
+  }
+ ]
+}

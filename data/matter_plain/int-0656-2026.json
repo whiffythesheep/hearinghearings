@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 0656-2026",
+ "title": "Law to cap Citi Bike per-trip fees for members",
+ "summary": "This bill would prohibit Citi Bike and other bike share operators from charging members more than the base subway fare for using an e-bike for one hour or less or a regular bicycle for two hours or less. It would take effect 120 days after becoming law and would apply to new or renewed contracts where it conflicts with existing agreements.",
+ "model": "claude-sonnet-5",
+ "input_hash": "1592dd1fa1119d4e"
+}

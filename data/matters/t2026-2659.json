@@ -4,7 +4,7 @@
  "legistar_id": "8278173",
  "type": "Oversight",
  "title": "Oversight – Addressing the Pregnancy- and Birth-Related Health Outcomes of Immigrants in NYC.",
- "status": "Committee",
+ "status": "Filed",
  "sponsors": [],
  "by_request_of_mayor": false,
  "attachments": [
@@ -15,6 +15,19 @@
   }
  ],
  "fiscal": null,
- "history": [],
+ "history": [
+  {
+   "date": "2026-11-30",
+   "body": "Committee on Immigration",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-11-30",
+   "body": "Committee on Immigration",
+   "action": "Filed, by Committee",
+   "result": ""
+  }
+ ],
  "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8278173&GUID=C2CE7303-89FA-45F4-8717-7DA8D97ABCB3"
 }

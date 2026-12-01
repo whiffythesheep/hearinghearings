@@ -1,7 +1,7 @@
 {
  "file_number": "Int 0184-2026",
- "title": "Law to require notice before quitting BID boards",
- "summary": "This bill would require board members of business improvement district management associations to give at least 30 days' notice before resigning. The requirement would be written into each district's governing plan. The law would take effect immediately.",
+ "title": "Law to require 30 days notice before business district board members resign",
+ "summary": "This bill would require any board member of a business improvement district management association to give at least 30 days notice before resigning. The requirement would be written into each BID's district plan. The law would take effect immediately upon enactment.",
  "model": "claude-sonnet-5",
- "input_hash": "b0478cac2323eeb7"
+ "input_hash": "ca4811c56f52010b"
 }

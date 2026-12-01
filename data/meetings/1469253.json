@@ -1,0 +1,33 @@
+{
+ "event_id": "1469253",
+ "date": "2026-12-02",
+ "body": "Committee on Consumer and Worker Protection",
+ "location": "250 Broadway - 8th Floor - Hearing Room 2 VOTE*",
+ "agenda_status": "Final",
+ "minutes_status": "Draft",
+ "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1469253&GUID=3540B771-8E64-4D6C-8542-9C84006D2D54&Search=",
+ "items": [
+  {
+   "file_number": "Int 0244-2026",
+   "type": "Introduction",
+   "name": "Requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist.",
+   "sponsor": "Crystal Hudson",
+   "agenda_note": "Proposed Int. No. 244-A",
+   "action": "",
+   "result": "",
+   "legistar_id": "7862032",
+   "legistar_guid": "FBA3B7D2-B295-4991-826B-B622192AAD5C"
+  },
+  {
+   "file_number": "Int 0389-2026",
+   "type": "Introduction",
+   "name": "Requiring delivery services to verify the use of compliant mopeds by contracted delivery workers.",
+   "sponsor": "Lincoln Restler",
+   "agenda_note": "Proposed Int. No. 389-A",
+   "action": "",
+   "result": "",
+   "legistar_id": "7862713",
+   "legistar_guid": "D3AC8AFD-D4CD-4426-88D3-954A39C58493"
+  }
+ ]
+}

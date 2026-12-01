@@ -1,0 +1,66 @@
+{
+ "event_id": "1469252",
+ "date": "2026-12-03",
+ "body": "Committee on Transportation and Infrastructure",
+ "location": "250 Broadway - 8th Floor - Hearing Room 2 VOTE*",
+ "agenda_status": "Final",
+ "minutes_status": "Draft",
+ "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1469252&GUID=3B6E98EF-9608-4B46-9F4F-3DB7F8ADC76C&Search=",
+ "items": [
+  {
+   "file_number": "Int 0124-2026",
+   "type": "Introduction",
+   "name": "Establishment of a task force to study options for legislation and policy relating to making street design and infrastructure safer in consideration of the increased use of, and number of collisions involving, electric bicycles and electric scooters.",
+   "sponsor": "Selvena N. Brooks-Powers",
+   "agenda_note": "Proposed Int. No. 124-A",
+   "action": "",
+   "result": "",
+   "legistar_id": "7861695",
+   "legistar_guid": "6A518AFE-C5E8-401D-9254-D523C66D2393"
+  },
+  {
+   "file_number": "Int 0985-2026",
+   "type": "Introduction",
+   "name": "Establishment of a trade-in program concerning powered bicycles.",
+   "sponsor": "Shaun Abreu",
+   "agenda_note": "Proposed Int. No. 985-B",
+   "action": "",
+   "result": "",
+   "legistar_id": "8169793",
+   "legistar_guid": "7256449B-55C5-4D87-9091-532B603AD741"
+  },
+  {
+   "file_number": "Int 0988-2026",
+   "type": "Introduction",
+   "name": "Prohibiting the advertisement of limited use motorcycles, motorcycles, and motorized scooters as powered bicycles or powered mobility devices and related outreach.",
+   "sponsor": "Shaun Abreu",
+   "agenda_note": "Proposed Int. No. 988-A",
+   "action": "",
+   "result": "",
+   "legistar_id": "8169801",
+   "legistar_guid": "F85BB03C-20E9-4677-A632-1FDFAFC1397B"
+  },
+  {
+   "file_number": "Int 1110-2026",
+   "type": "Introduction",
+   "name": "Prohibiting the operation of class three bicycles with electric assist.",
+   "sponsor": "Crystal Hudson",
+   "agenda_note": "Proposed Int. No. 1110-A",
+   "action": "",
+   "result": "",
+   "legistar_id": "8223710",
+   "legistar_guid": "E603FDD2-B465-44EE-9D59-762B0BE124A8"
+  },
+  {
+   "file_number": "Res 0044-2026",
+   "type": "Resolution",
+   "name": "Increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation. (A.1679/S.561)",
+   "sponsor": "Gale A. Brewer",
+   "agenda_note": "Proposed Res. No. 44-A",
+   "action": "",
+   "result": "",
+   "legistar_id": "7861526",
+   "legistar_guid": "416F84E3-B9E2-49FC-9BE8-195ECDB00B7E"
+  }
+ ]
+}
