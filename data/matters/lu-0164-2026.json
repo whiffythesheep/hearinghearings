@@ -4,7 +4,7 @@
  "legistar_id": "8325317",
  "type": "Land Use Application",
  "title": "Application number G 260008 SCQ (New, Approximately 972-Seat Intermediate School) pursuant to Section 1732 of the New York School Authority Act, concerning the proposed site selection for a new, approximately 972-seat intermediate school facility, located at 43-58 11th Street (Block 453, Lot 1), Borough of Queens, Community District 2, Council District 26, Community School District 30.",
- "status": "Laid Over in Committee",
+ "status": "Companion Pending Approval by Council",
  "sponsors": [
   "Kevin C. Riley"
  ],
@@ -16,6 +16,11 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16152261&GUID=1567358F-BA2F-49DA-A768-CC4FE1CEFDD8"
   },
   {
+   "label": "Appearance Cards - Landmarks 11/24/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16173439&GUID=EC32F9F6-B1D9-4CE6-A47F-392C23202336"
+  },
+  {
    "label": "November 19, 2026 - Stated Meeting Agenda",
    "kind": "Agenda",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16154453&GUID=BCA4FF91-90AD-4716-A93B-D56769BCAC30"
@@ -24,10 +29,44 @@
    "label": "Calendar of the Landmarks Subcommittee Meeting and Land Use Meeting – December 1, 2026",
    "kind": "Other",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16169863&GUID=05BF21D6-172F-4C76-8C4B-3CF21BC4831F"
+  },
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176024&GUID=63355C2E-AAF8-460A-BFEC-0262E5184290"
+  },
+  {
+   "label": "Res. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176025&GUID=458069BE-643D-46DC-9E45-6D2270A4B5FC"
   }
  ],
  "fiscal": null,
  "history": [
+  {
+   "date": "2026-12-01",
+   "body": "Committee on Land Use",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-01",
+   "body": "Committee on Land Use",
+   "action": "Approved by Committee with Companion Resolution",
+   "result": "Pass"
+  },
+  {
+   "date": "2026-12-01",
+   "body": "Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-01",
+   "body": "Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions",
+   "action": "Approved by Subcommittee",
+   "result": "Pass"
+  },
   {
    "date": "2026-11-24",
    "body": "Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions",

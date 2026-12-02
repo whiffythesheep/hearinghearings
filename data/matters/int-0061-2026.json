@@ -4,7 +4,7 @@
  "legistar_id": "7861450",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to creating a business directory for New York city housing authority tenant-owned businesses and establishing a marketing campaign to highlight the New York city housing authority tenant-owned business directory",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Chris Banks",
   "Farah N. Louis",
@@ -50,10 +50,48 @@
    "label": "Committee Report 12/1/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16170621&GUID=E7B5E75E-E63C-441F-9CF2-B3DCD77E5F87"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16171776&GUID=270409A4-BEE7-48F0-A213-4E31878949B4"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 3562,
+   "succeeding": 50000,
+   "full": 50000
+  },
+  "net": {
+   "effective": -3562,
+   "succeeding": -50000,
+   "full": -50000
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16171776&GUID=270409A4-BEE7-48F0-A213-4E31878949B4"
+ },
  "history": [
+  {
+   "date": "2026-12-01",
+   "body": "Committee on Small Business",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-01",
+   "body": "Committee on Small Business",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
   {
    "date": "2026-01-29",
    "body": "City Council",

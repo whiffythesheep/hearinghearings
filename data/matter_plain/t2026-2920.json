@@ -1,7 +1,7 @@
 {
  "file_number": "T2026-2920",
- "title": "Tax exemption for Forest Preservation housing project, Queens",
- "summary": "The Council would approve a real property tax exemption for the Forest Preservation housing project on several parcels in Queens Community Districts 4 and 6, requested by the Department of Housing Preservation and Development. The exemption, under Section 577 of the Private Housing Finance Law, would last up to 40 years and require the owner to pay a tax equal to 5 percent of gross rent instead of full property taxes. The exemption would end if the project is not operated according to its regulatory agreement or if ownership changes without HPD's approval.",
+ "title": "Application for tax break for Forest Preservation housing, Queens",
+ "summary": "The Council would approve a property tax exemption for a housing project on several lots in Queens Community Districts 4 and 6, owned by a housing development fund company under Article XI of the Private Housing Finance Law. The exemption would run for up to 40 years from its effective date, with the owner paying a reduced tax based on 5 percent of gross rent. The exemption can be terminated early if the property is not operated according to HPD's regulatory agreement.",
  "model": "claude-sonnet-5",
- "input_hash": "5bcb13060e3cf965"
+ "input_hash": "38989a79e32cb112"
 }

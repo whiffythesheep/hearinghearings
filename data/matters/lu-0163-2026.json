@@ -11,14 +11,24 @@
  "by_request_of_mayor": false,
  "attachments": [
   {
+   "label": "November 19, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16154452&GUID=A6BD102D-E743-4EC5-A0A0-10193F3133CA"
+  },
+  {
    "label": "Calendar of the Landmarks Subcommittee Meeting - November 24, 2026",
    "kind": "Other",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16152260&GUID=2535542D-6114-47EC-AB61-74CE4907C910"
   },
   {
-   "label": "November 19, 2026 - Stated Meeting Agenda",
-   "kind": "Agenda",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16154452&GUID=A6BD102D-E743-4EC5-A0A0-10193F3133CA"
+   "label": "Hearing Testimony - Landmarks 11/24/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16173435&GUID=83EAFB93-AF00-4785-BD76-CE09BDFAB449"
+  },
+  {
+   "label": "Appearance Cards - Landmarks 11/24/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16173438&GUID=D58209E5-1889-49A1-9B53-ACA3550240BE"
   }
  ],
  "fiscal": null,

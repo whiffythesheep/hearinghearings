@@ -4,7 +4,7 @@
  "legistar_id": "7862413",
  "type": "Introduction",
  "title": "A Local Law in relation to a pilot program requiring the department of small business services to implement and report on small business incubators located within public housing facilities",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Mercedes Narcisse",
   "Farah N. Louis",
@@ -41,10 +41,48 @@
    "label": "Committee Report 12/1/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16170623&GUID=66B853DB-E582-42FC-BC6B-15A359AAEC82"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16171778&GUID=12FB291E-9444-426F-8ACE-88F10B5D247B"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 158904,
+   "succeeding": 400000,
+   "full": 400000
+  },
+  "net": {
+   "effective": -158904,
+   "succeeding": -400000,
+   "full": -400000
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16171778&GUID=12FB291E-9444-426F-8ACE-88F10B5D247B"
+ },
  "history": [
+  {
+   "date": "2026-12-01",
+   "body": "Committee on Small Business",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-01",
+   "body": "Committee on Small Business",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
   {
    "date": "2026-01-29",
    "body": "City Council",

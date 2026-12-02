@@ -4,7 +4,7 @@
  "legistar_id": "7862713",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring delivery services to verify the use of compliant mopeds by contracted delivery workers",
- "status": "Laid Over in Committee",
+ "status": "Reported from Committee",
  "sponsors": [
   "Lincoln Restler",
   "Farah N. Louis",
@@ -83,6 +83,11 @@
    "label": "Proposed Int. No. 389-A - 11/25/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16166606&GUID=ED0646A2-7F0A-47A9-A4CA-73DA0A95A903"
+  },
+  {
+   "label": "Proposed Int. No. 389-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16174937&GUID=67260524-68B9-4860-8E4F-DB7C53E46380"
   }
  ],
  "fiscal": {
@@ -104,11 +109,35 @@
   "effective_fy": "2027",
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15965875&GUID=E3EF8EBA-5B6B-41F9-80EA-39D0515F1FE3"
+  "label": "Proposed Int. No. 389-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16174937&GUID=67260524-68B9-4860-8E4F-DB7C53E46380"
  },
  "history": [
   {
+   "date": "2026-12-02",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-02",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-02",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-02",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
+  {
    "date": "2026-09-30",
    "body": "Committee on Public Safety",
    "action": "Laid Over by Committee",
@@ -128,20 +157,20 @@
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Transportation and Infrastructure",
-   "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-30",
-   "body": "Committee on Consumer and Worker Protection",
-   "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-30",
    "body": "Committee on Consumer and Worker Protection",
    "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-30",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-30",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Laid Over by Committee",
    "result": ""
   },
   {

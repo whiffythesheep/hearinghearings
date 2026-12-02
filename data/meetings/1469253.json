@@ -4,7 +4,7 @@
  "body": "Committee on Consumer and Worker Protection",
  "location": "250 Broadway - 8th Floor - Hearing Room 2 VOTE*",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1469253&GUID=3540B771-8E64-4D6C-8542-9C84006D2D54&Search=",
  "items": [
   {
@@ -13,10 +13,92 @@
    "name": "Requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist.",
    "sponsor": "Crystal Hudson",
    "agenda_note": "Proposed Int. No. 244-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "7862032",
    "legistar_guid": "FBA3B7D2-B295-4991-826B-B622192AAD5C"
+  },
+  {
+   "file_number": "Int 0244-2026",
+   "type": "Introduction",
+   "name": "Requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist.",
+   "sponsor": "Crystal Hudson",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "7862032",
+   "legistar_guid": "FBA3B7D2-B295-4991-826B-B622192AAD5C"
+  },
+  {
+   "file_number": "Int 0244-2026",
+   "type": "Introduction",
+   "name": "Requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist.",
+   "sponsor": "Crystal Hudson",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "7862032",
+   "legistar_guid": "FBA3B7D2-B295-4991-826B-B622192AAD5C"
+  },
+  {
+   "file_number": "Int 0244-2026",
+   "type": "Introduction",
+   "name": "Requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist.",
+   "sponsor": "Crystal Hudson",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "7862032",
+   "legistar_guid": "FBA3B7D2-B295-4991-826B-B622192AAD5C",
+   "tally": {
+    "Affirmative": 11
+   },
+   "roll_call": [
+    {
+     "name": "Harvey D. Epstein",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Joann Ariola",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Chris Banks",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Gale A. Brewer",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Carmen N. De La Rosa",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Kamillah Hanks",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shekar Krishnan",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Chi A. Ossé",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lynn C. Schulman",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Carl Wilson",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "Int 0389-2026",
@@ -24,10 +106,93 @@
    "name": "Requiring delivery services to verify the use of compliant mopeds by contracted delivery workers.",
    "sponsor": "Lincoln Restler",
    "agenda_note": "Proposed Int. No. 389-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "7862713",
    "legistar_guid": "D3AC8AFD-D4CD-4426-88D3-954A39C58493"
+  },
+  {
+   "file_number": "Int 0389-2026",
+   "type": "Introduction",
+   "name": "Requiring delivery services to verify the use of compliant mopeds by contracted delivery workers.",
+   "sponsor": "Lincoln Restler",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "7862713",
+   "legistar_guid": "D3AC8AFD-D4CD-4426-88D3-954A39C58493"
+  },
+  {
+   "file_number": "Int 0389-2026",
+   "type": "Introduction",
+   "name": "Requiring delivery services to verify the use of compliant mopeds by contracted delivery workers.",
+   "sponsor": "Lincoln Restler",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "7862713",
+   "legistar_guid": "D3AC8AFD-D4CD-4426-88D3-954A39C58493"
+  },
+  {
+   "file_number": "Int 0389-2026",
+   "type": "Introduction",
+   "name": "Requiring delivery services to verify the use of compliant mopeds by contracted delivery workers.",
+   "sponsor": "Lincoln Restler",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "7862713",
+   "legistar_guid": "D3AC8AFD-D4CD-4426-88D3-954A39C58493",
+   "tally": {
+    "Affirmative": 10,
+    "Abstain": 1
+   },
+   "roll_call": [
+    {
+     "name": "Harvey D. Epstein",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Joann Ariola",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Chris Banks",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Gale A. Brewer",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Carmen N. De La Rosa",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Kamillah Hanks",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shekar Krishnan",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Chi A. Ossé",
+     "vote": "Abstain"
+    },
+    {
+     "name": "Lynn C. Schulman",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Carl Wilson",
+     "vote": "Affirmative"
+    }
+   ]
   }
  ]
 }

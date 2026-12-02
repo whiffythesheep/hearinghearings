@@ -4,7 +4,7 @@
  "legistar_id": "7862032",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist",
- "status": "Laid Over in Committee",
+ "status": "Reported from Committee",
  "sponsors": [
   "Crystal Hudson",
   "Selvena N. Brooks-Powers",
@@ -34,6 +34,7 @@
   "Shirley Aldebol",
   "Eric Dinowitz",
   "Linda Lee",
+  "Carmen N. De La Rosa",
   "Frank Morano",
   "Vickie Paladino",
   "(in conjunction with the Manhattan Borough Preside"
@@ -104,6 +105,11 @@
    "label": "Proposed Int. No. 244-A - 11/25/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16166285&GUID=FABF4515-A938-404E-9B31-704D5B45FC49"
+  },
+  {
+   "label": "Proposed Int. No. 244-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16174936&GUID=BA6DB519-3598-424C-BD05-0F3183B50009"
   }
  ],
  "fiscal": {
@@ -122,14 +128,38 @@
    "succeeding": 0,
    "full": 0
   },
-  "effective_fy": "2027",
+  "effective_fy": "2028",
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15965874&GUID=4455222B-D773-499B-AE21-87DED6E1BBAA"
+  "label": "Proposed Int. No. 244-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16174936&GUID=BA6DB519-3598-424C-BD05-0F3183B50009"
  },
  "history": [
   {
+   "date": "2026-12-02",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-02",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-02",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-02",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
+  {
    "date": "2026-09-30",
    "body": "Committee on Public Safety",
    "action": "Laid Over by Committee",
@@ -149,20 +179,20 @@
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Transportation and Infrastructure",
-   "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-30",
-   "body": "Committee on Consumer and Worker Protection",
-   "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-30",
    "body": "Committee on Consumer and Worker Protection",
    "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-30",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-30",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Laid Over by Committee",
    "result": ""
   },
   {

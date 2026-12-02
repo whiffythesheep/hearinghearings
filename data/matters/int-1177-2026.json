@@ -41,6 +41,11 @@
    "label": "Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16158761&GUID=624A5BA3-1E9F-4A1A-BC6D-C2A8CFC10335"
+  },
+  {
+   "label": "Hearing Testimony 11/24/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175682&GUID=B75566FE-F6FD-4BA2-8775-8501F1EBCACB"
   }
  ],
  "fiscal": {
@@ -70,6 +75,12 @@
   },
   {
    "date": "2026-11-24",
+   "body": "Committee on Disabilities",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-11-24",
    "body": "Committee on Parks and Recreation",
    "action": "Laid Over by Committee",
    "result": ""
@@ -78,12 +89,6 @@
    "date": "2026-11-24",
    "body": "Committee on Disabilities",
    "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-11-24",
-   "body": "Committee on Disabilities",
-   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

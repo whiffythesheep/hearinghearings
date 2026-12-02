@@ -34,7 +34,9 @@
   "Elsie Encarnación",
   "Eric Dinowitz",
   "Linda Lee",
-  "Shanel Thomas-Henry"
+  "Shanel Thomas-Henry",
+  "Carmen N. De La Rosa",
+  "Mercedes Narcisse"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -107,6 +109,11 @@
    "label": "Committee Report 12/3/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16169819&GUID=E140869F-25BE-429F-98D1-7B790E1C0F8B"
+  },
+  {
+   "label": "Proposed Int. No. 953-B Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175221&GUID=F0E2D2F9-4BB8-4DAB-8547-9A88D0CD0B00"
   }
  ],
  "fiscal": {
@@ -117,11 +124,11 @@
   },
   "expenditures": null,
   "net": null,
-  "effective_fy": "2027",
-  "omb_estimate": "The Office of Management and Budget (OMB) did not provide an estimate.",
+  "effective_fy": "2028",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement- City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15584104&GUID=0C00CF53-ACC3-4FC0-8D39-CABEC2620C31"
+  "label": "Proposed Int. No. 953-B Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175221&GUID=F0E2D2F9-4BB8-4DAB-8547-9A88D0CD0B00"
  },
  "history": [
   {

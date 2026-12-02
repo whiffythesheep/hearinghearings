@@ -4,7 +4,7 @@
  "legistar_id": "8067818",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to establishing a program to provide small businesses with technology literacy training",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Virginia Maloney",
   "Kevin C. Riley",
@@ -12,6 +12,7 @@
   "Lincoln Restler",
   "Lynn C. Schulman",
   "Shirley Aldebol",
+  "Amanda C. Farías",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
@@ -40,10 +41,48 @@
    "label": "Committee Report 12/1/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16170625&GUID=27A34563-9439-4AB6-B0EE-4564E312A743"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16171780&GUID=2133E89B-748F-48B1-8ECA-8D4964C66F42"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 150000,
+   "full": 150000
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": -150000,
+   "full": -150000
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16171780&GUID=2133E89B-748F-48B1-8ECA-8D4964C66F42"
+ },
  "history": [
+  {
+   "date": "2026-12-01",
+   "body": "Committee on Small Business",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-01",
+   "body": "Committee on Small Business",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
   {
    "date": "2026-06-11",
    "body": "City Council",

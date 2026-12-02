@@ -1,7 +1,7 @@
 {
  "file_number": "T2026-2921",
- "title": "Application for tax break on affordable housing in Manhattan and Brooklyn",
- "summary": "The Council would approve a 40-year property tax exemption for housing sites at Block 2070 Lot 47 and Block 2071 Lot 21 in Manhattan and Block 1210 Lot 10 and Block 5351 Lots 1 and 4 in Brooklyn, to be owned by the Greenacre HPO Cluster Housing Development Fund Corporation. The exemption supports affordable housing under the Private Housing Finance Law and would end if the property is not operated as required or is transferred without the Department of Housing Preservation and Development's consent.",
+ "title": "Tax break for affordable housing in Manhattan and Brooklyn",
+ "summary": "The Council would approve a real property tax exemption for a housing development fund company project at sites in Manhattan and Brooklyn, under Section 577 of the state Private Housing Finance Law. The exemption would last up to 40 years and applies only while the property is used for affordable housing under a regulatory agreement with the city Department of Housing Preservation and Development.",
  "model": "claude-sonnet-5",
- "input_hash": "dd0ce8bc00e73376"
+ "input_hash": "d167449fac6c839d"
 }

@@ -9,7 +9,28 @@
   "Linda Lee"
  ],
  "by_request_of_mayor": false,
- "attachments": [],
+ "attachments": [
+  {
+   "label": "Committee Report 12/3/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16172575&GUID=CFDEAB96-434D-485D-BADD-380EBF622B2A"
+  },
+  {
+   "label": "Housing Preservation and Development Letter",
+   "kind": "Message or letter",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175777&GUID=DF4D7643-0377-4E62-9C07-EB5B91074361"
+  },
+  {
+   "label": "Memorandum",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175778&GUID=D4DCB78F-BCBF-460D-8D32-F0A1D1083ACA"
+  },
+  {
+   "label": "Res. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175779&GUID=50B11558-6413-487B-BDD2-7F46587A150B"
+  }
+ ],
  "fiscal": null,
  "history": [
   {

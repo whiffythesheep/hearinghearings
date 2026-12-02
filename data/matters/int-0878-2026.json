@@ -4,7 +4,7 @@
  "legistar_id": "7998420",
  "type": "Introduction",
  "title": "A Local Law in relation to requiring the department of small business services to conduct a study on the economic impact of film and television production on local businesses and develop a plan to mitigate lost revenue attributable to filming",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Christopher Marte",
   "Farah N. Louis"
@@ -50,10 +50,48 @@
    "label": "Committee Report 12/1/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16170624&GUID=0465E1CF-A69F-4919-9A6B-DE452190954D"
+  },
+  {
+   "label": "Proposed Int. No. 878-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16171779&GUID=857042AF-F422-4963-AF5B-9C0F2AE5604B"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 90959,
+   "succeeding": 109041,
+   "full": 109041
+  },
+  "net": {
+   "effective": -90959,
+   "succeeding": -109041,
+   "full": -109041
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Proposed Int. No. 878-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16171779&GUID=857042AF-F422-4963-AF5B-9C0F2AE5604B"
+ },
  "history": [
+  {
+   "date": "2026-12-01",
+   "body": "Committee on Small Business",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-01",
+   "body": "Committee on Small Business",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
   {
    "date": "2026-04-30",
    "body": "City Council",

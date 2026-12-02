@@ -3,7 +3,7 @@
  "slug": "res-0044-2026",
  "legistar_id": "7861526",
  "type": "Resolution",
- "title": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1679/S.561, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
+ "title": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, A.1699A/S.9804, in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation",
  "status": "Laid Over in Committee",
  "sponsors": [
   "Gale A. Brewer",
@@ -40,6 +40,11 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15252151&GUID=F25E8C2C-E1AB-4735-8174-3ABDAB61ECD6"
   },
   {
+   "label": "Minutes of the Stated Meeting - January 29, 2026",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16093394&GUID=8B4DBE17-24E6-4286-87C6-E0CD76C52591"
+  },
+  {
    "label": "Committee Report 9/30/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15937505&GUID=76341DEF-8037-4297-8C57-80208AB434B1"
@@ -60,9 +65,9 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16076987&GUID=020A6DFF-E59F-4B73-AAC3-F82469E3C944"
   },
   {
-   "label": "Minutes of the Stated Meeting - January 29, 2026",
-   "kind": "Other",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16093394&GUID=8B4DBE17-24E6-4286-87C6-E0CD76C52591"
+   "label": "Proposed Res. No. 44-A - 12/1/26",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16173403&GUID=7725B4F5-1F3F-4D25-BD10-5FB54D14348B"
   }
  ],
  "fiscal": null,
@@ -87,12 +92,6 @@
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Transportation and Infrastructure",
-   "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-30",
    "body": "Committee on Consumer and Worker Protection",
    "action": "Hearing Held by Committee",
    "result": ""
@@ -100,6 +99,12 @@
   {
    "date": "2026-09-30",
    "body": "Committee on Consumer and Worker Protection",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-30",
+   "body": "Committee on Transportation and Infrastructure",
    "action": "Laid Over by Committee",
    "result": ""
   },
