@@ -1,0 +1,41 @@
+{
+ "file_number": "Int 1222-2026",
+ "slug": "int-1222-2026",
+ "legistar_id": "8337300",
+ "type": "Introduction",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to shelter sleeping areas",
+ "status": "Committee",
+ "sponsors": [
+  "Lincoln Restler",
+  "Crystal Hudson"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 1222",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16179372&GUID=1AD7B031-36A9-43B1-B2AD-24A814F505CD"
+  },
+  {
+   "label": "Int. No. 1222",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16179373&GUID=A4F6BA5C-4845-4C3D-9D51-2FF286F0FB1B"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8337300&GUID=BC20FB0C-B97D-4B22-A4B0-6020845549B7"
+}

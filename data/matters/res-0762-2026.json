@@ -1,0 +1,35 @@
+{
+ "file_number": "Res 0762-2026",
+ "slug": "res-0762-2026",
+ "legistar_id": "8337325",
+ "type": "Resolution",
+ "title": "Resolution calling on the United States Congress to restore and increase funding for the Transit Security Grant Program",
+ "status": "Committee",
+ "sponsors": [
+  "Carl Wilson"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Res. No. 762",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16179439&GUID=C534D857-9236-4F3E-B58F-784DD5202BB7"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8337325&GUID=A4E72F5E-B831-44F1-AB6E-79B587A86EF1"
+}

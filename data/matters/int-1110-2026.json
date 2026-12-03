@@ -4,7 +4,7 @@
  "legistar_id": "8223710",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to prohibiting the operation of class three bicycles with electric assist",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Crystal Hudson",
   "Shaun Abreu",
@@ -20,6 +20,7 @@
   "James F. Gennaro",
   "Chris Banks",
   "Carl Wilson",
+  "Amanda C. Farías",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
@@ -83,6 +84,21 @@
    "label": "Proposed Int. No. 1110-A - 11/25/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16167782&GUID=824137AD-10D1-4C42-A435-2BE7588AC6A4"
+  },
+  {
+   "label": "Proposed Int. No. 1110-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176869&GUID=3594094A-A336-4456-84B0-E934A0DF6518"
+  },
+  {
+   "label": "Committee Report 12/3/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16178150&GUID=EA355FC1-216C-412C-897F-D100F3614DB8"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16180022&GUID=E2134683-DDF9-4323-97A9-F106DB0FCFA0"
   }
  ],
  "fiscal": {
@@ -104,10 +120,40 @@
   "effective_fy": "2029",
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15966098&GUID=D1439E2C-A6E0-4052-AC31-8E3731AF008F"
+  "label": "Proposed Int. No. 1110-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176869&GUID=3594094A-A336-4456-84B0-E934A0DF6518"
  },
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
   {
    "date": "2026-10-08",
    "body": "City Council",

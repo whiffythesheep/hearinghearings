@@ -1,0 +1,33 @@
+{
+ "event_id": "1464562",
+ "date": "2026-12-09",
+ "body": "Committee on Mental Health and Substance Use",
+ "location": "250 Broadway - 8th Floor - Hearing Room 1",
+ "agenda_status": "Final",
+ "minutes_status": "Draft",
+ "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1464562&GUID=6439ADC1-3641-455D-8935-56E18887029A&Search=",
+ "items": [
+  {
+   "file_number": "T2026-2841",
+   "type": "Oversight",
+   "name": "Oversight - Perinatal Mental Health and Substance Use.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8322915",
+   "legistar_guid": "75DB98B6-A730-4D86-8B55-11DFD2BBB47A"
+  },
+  {
+   "file_number": "Res 0444-2026",
+   "type": "Resolution",
+   "name": "Requiring State University of New York and City University of New York institutions which offer a master of social work degree program to offer a maternal mental health elective course to students. (S.10462/A.11315)",
+   "sponsor": "Linda Lee",
+   "agenda_note": "Proposed 444-A",
+   "action": "",
+   "result": "",
+   "legistar_id": "7998391",
+   "legistar_guid": "133A7F42-E526-40A6-B306-FB0091B5622B"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+{
+ "file_number": "T2026-2956",
+ "title": "Zoning map change for 50-01 Queens Boulevard, Queens",
+ "summary": "This application would amend the zoning map for a site at 50-01 Queens Boulevard in Queens Community District 2, replacing existing R6 and R7X districts with an R8A district and adjusting commercial overlay areas. The change would allow denser development than currently permitted at the site.",
+ "model": "claude-sonnet-5",
+ "input_hash": "5f75d75dcf45209a"
+}

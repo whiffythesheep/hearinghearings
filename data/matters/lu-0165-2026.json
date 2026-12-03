@@ -4,7 +4,7 @@
  "legistar_id": "8325318",
  "type": "Land Use Application",
  "title": "Application number G 260009 SCQ (New, Approximately 676-Seat High School With District 75 Program) pursuant to Section 1732 of the New York School Authority Act, concerning the proposed site selection for a new, approximately 676-seat high school facility, located at 47-51 33rd Street (Block 251, Lot 1), Borough of Queens, Community District 2, Council District 26, Community School District 24.",
- "status": "Companion Pending Approval by Council",
+ "status": "Adopted",
  "sponsors": [
   "Kevin C. Riley"
  ],
@@ -36,13 +36,19 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176020&GUID=9E48FD4B-9D56-4144-9C19-D64577E3537A"
   },
   {
-   "label": "Res. No.",
+   "label": "Res. No. 767",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176021&GUID=EF0E6E8D-279F-4FF7-B63F-6FDE46F84E26"
   }
  ],
  "fiscal": null,
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
   {
    "date": "2026-12-01",
    "body": "Committee on Land Use",

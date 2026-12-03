@@ -4,7 +4,7 @@
  "legistar_id": "7988957",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to reporting on efforts to combat sexual harassment and equal employment opportunity violations at city agencies, and to repeal local law number 101 for the year 2018, relating to the climate surveys and action plans to combat sexual harassment and equal employment opportunity violations at city agencies",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Nantasha M. Williams",
   "Farah N. Louis",
@@ -12,7 +12,8 @@
   "Chris Banks",
   "Linda Lee",
   "Carmen N. De La Rosa",
-  "Amanda C. Farías"
+  "Amanda C. Farías",
+  "James F. Gennaro"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -59,16 +60,72 @@
   {
    "label": "Proposed Int. No. 884-A - 11/25/26",
    "kind": "Bill text",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16166710&GUID=575FAE71-2F56-4484-8451-F5F6E3B2CA0B"
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16179580&GUID=F5D15894-06E8-4E8B-9E8C-4940DB940BEF"
   },
   {
    "label": "Committee Report 12/3/26",
    "kind": "Committee Report",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175780&GUID=92302290-9A84-4879-A436-78D99A67F134"
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16180025&GUID=BE2CA626-728B-4939-AE06-4F81CBAC6EBC"
+  },
+  {
+   "label": "Proposed Int. No. 884-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176801&GUID=0FF93492-4A8E-444A-966D-AA8DC91687E0"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Proposed Int. No. 884-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176801&GUID=0FF93492-4A8E-444A-966D-AA8DC91687E0"
+ },
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Women and Gender Equity",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Women and Gender Equity",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Women and Gender Equity",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Women and Gender Equity",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
   {
    "date": "2026-04-30",
    "body": "City Council",

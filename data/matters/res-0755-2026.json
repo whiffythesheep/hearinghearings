@@ -1,0 +1,35 @@
+{
+ "file_number": "Res 0755-2026",
+ "slug": "res-0755-2026",
+ "legistar_id": "8337260",
+ "type": "Resolution",
+ "title": "Resolution calling on the New York State Legislature to draft and pass, and the governor to sign, legislation prohibiting health insurers operating in the State of New York from denying coverage of infusion treatment due to site of care restrictions",
+ "status": "Committee",
+ "sponsors": [
+  "Frank Morano"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Res. No. 755",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16179266&GUID=7D7403AA-4128-4B4B-9D06-C8C6FC849FDD"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8337260&GUID=998DE31B-9621-40E4-B46A-A49A7E57FA2E"
+}

@@ -1,7 +1,7 @@
 {
  "file_number": "Int 0389-2026",
- "title": "Law to make delivery apps verify moped registration",
- "summary": "This bill would require third-party food delivery services to verify that mopeds used by contracted delivery workers are properly registered with the state before allowing their use for deliveries. It would take effect 60 days after becoming law. The requirement targets apps that rely on moped-riding delivery workers in New York City.",
+ "title": "Law to require food delivery apps verify moped registration",
+ "summary": "This bill would require third-party food delivery services to verify that mopeds used by their contracted delivery workers are properly registered under state vehicle and traffic law before letting them make deliveries. It adds a definition of \"moped\" to the city's administrative code and bars delivery services from permitting unregistered mopeds to be used for deliveries. The law would take effect 60 days after enactment, and was heard alongside other micromobility bills at a September 30, 2026 committee hearing.",
  "model": "claude-sonnet-5",
- "input_hash": "71f61a8366b6e8f8"
+ "input_hash": "244b637997827bf3"
 }

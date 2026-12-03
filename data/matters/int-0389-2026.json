@@ -3,8 +3,8 @@
  "slug": "int-0389-2026",
  "legistar_id": "7862713",
  "type": "Introduction",
- "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring delivery services to verify the use of compliant mopeds by contracted delivery workers",
- "status": "Reported from Committee",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring third-party food delivery services to verify the registration of mopeds used by food delivery workers",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Lincoln Restler",
   "Farah N. Louis",
@@ -18,6 +18,7 @@
   "Linda Lee",
   "Chris Banks",
   "Sandra Ung",
+  "Amanda C. Farías",
   "Frank Morano",
   "Joann Ariola",
   "Vickie Paladino"
@@ -85,6 +86,11 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16166606&GUID=ED0646A2-7F0A-47A9-A4CA-73DA0A95A903"
   },
   {
+   "label": "Committee Report 12/2/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16177175&GUID=3C424E59-CCB0-4B23-81B0-0F73910E71B9"
+  },
+  {
    "label": "Proposed Int. No. 389-A Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16174937&GUID=67260524-68B9-4860-8E4F-DB7C53E46380"
@@ -113,6 +119,12 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16174937&GUID=67260524-68B9-4860-8E4F-DB7C53E46380"
  },
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
   {
    "date": "2026-12-02",
    "body": "Committee on Consumer and Worker Protection",
@@ -163,13 +175,13 @@
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Consumer and Worker Protection",
+   "body": "Committee on Transportation and Infrastructure",
    "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Transportation and Infrastructure",
+   "body": "Committee on Consumer and Worker Protection",
    "action": "Laid Over by Committee",
    "result": ""
   },

@@ -1,7 +1,7 @@
 {
  "file_number": "Int 1047-2026",
  "title": "Law to speed up payments on human services contracts",
- "summary": "This bill would require City agencies to complete budget and system approvals needed for invoicing human services contracts by the contract start date or registration date. If an agency misses that deadline, it would have to notify the contractor and the city chief procurement officer of what remains outstanding and when it will be resolved. The city chief procurement officer would also have to report quarterly to the Mayor and Council Speaker on contracts that missed the deadline.",
+ "summary": "This bill would require city agencies to complete budget approvals and system setup so nonprofit human services contractors can be paid by the contract start date. If an agency misses that deadline, it must notify the contractor within 10 business days about what remains outstanding and when payment will be possible. The city's chief procurement officer would also report quarterly to the Mayor and Council Speaker on contracts that missed these deadlines.",
  "model": "claude-sonnet-5",
- "input_hash": "15e992bc8f9f95e5"
+ "input_hash": "e5424bed9eeef1e5"
 }

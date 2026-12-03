@@ -1,0 +1,41 @@
+{
+ "file_number": "Int 1221-2026",
+ "slug": "int-1221-2026",
+ "legistar_id": "8337298",
+ "type": "Introduction",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to establishing a job training program for shelter residents",
+ "status": "Committee",
+ "sponsors": [
+  "Lincoln Restler",
+  "Crystal Hudson"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 1221",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16179363&GUID=94D2062D-A091-42A9-940C-CB20E889474D"
+  },
+  {
+   "label": "Int. No. 1221",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16179364&GUID=E8C1FECD-A458-4A72-BA52-68C4A669ADE7"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8337298&GUID=2905D1CF-A30D-4945-8D2F-E5AEA5754A82"
+}

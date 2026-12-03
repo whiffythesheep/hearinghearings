@@ -4,7 +4,7 @@
  "body": "Committee on Women and Gender Equity",
  "location": "250 Broadway - 8th Floor - Hearing Room 3 VOTE*",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1469251&GUID=4462DC81-038A-40A1-B985-BC45C0709B8F&Search=",
  "items": [
   {
@@ -13,10 +13,68 @@
    "name": "Reporting on efforts to combat sexual harassment and equal employment opportunity violations at city agencies, and to repeal local law number 101 for the year 2018.",
    "sponsor": "Nantasha M. Williams",
    "agenda_note": "Proposed Int. No. 884-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "7988957",
    "legistar_guid": "FB1EC321-90CE-47E8-87C0-F5BAEDBB8A66"
+  },
+  {
+   "file_number": "Int 0884-2026",
+   "type": "Introduction",
+   "name": "Reporting on efforts to combat sexual harassment and equal employment opportunity violations at city agencies, and to repeal local law number 101 for the year 2018.",
+   "sponsor": "Nantasha M. Williams",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "7988957",
+   "legistar_guid": "FB1EC321-90CE-47E8-87C0-F5BAEDBB8A66"
+  },
+  {
+   "file_number": "Int 0884-2026",
+   "type": "Introduction",
+   "name": "Reporting on efforts to combat sexual harassment and equal employment opportunity violations at city agencies, and to repeal local law number 101 for the year 2018.",
+   "sponsor": "Nantasha M. Williams",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "7988957",
+   "legistar_guid": "FB1EC321-90CE-47E8-87C0-F5BAEDBB8A66"
+  },
+  {
+   "file_number": "Int 0884-2026",
+   "type": "Introduction",
+   "name": "Reporting on efforts to combat sexual harassment and equal employment opportunity violations at city agencies, and to repeal local law number 101 for the year 2018.",
+   "sponsor": "Nantasha M. Williams",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "7988957",
+   "legistar_guid": "FB1EC321-90CE-47E8-87C0-F5BAEDBB8A66",
+   "tally": {
+    "Affirmative": 5
+   },
+   "roll_call": [
+    {
+     "name": "Amanda C. Farías",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Jennifer Gutiérrez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Kayla Santosuosso",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lynn C. Schulman",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "Int 1079-2026",
@@ -24,10 +82,68 @@
    "name": "Reporting on a hotline for survivors of gender-based violence.",
    "sponsor": "Amanda C. Farías",
    "agenda_note": "Proposed Int. No. 1079-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "8219720",
    "legistar_guid": "5F19750C-E875-4E56-9915-E78BF37361BB"
+  },
+  {
+   "file_number": "Int 1079-2026",
+   "type": "Introduction",
+   "name": "Reporting on a hotline for survivors of gender-based violence.",
+   "sponsor": "Amanda C. Farías",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "8219720",
+   "legistar_guid": "5F19750C-E875-4E56-9915-E78BF37361BB"
+  },
+  {
+   "file_number": "Int 1079-2026",
+   "type": "Introduction",
+   "name": "Reporting on a hotline for survivors of gender-based violence.",
+   "sponsor": "Amanda C. Farías",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "8219720",
+   "legistar_guid": "5F19750C-E875-4E56-9915-E78BF37361BB"
+  },
+  {
+   "file_number": "Int 1079-2026",
+   "type": "Introduction",
+   "name": "Reporting on a hotline for survivors of gender-based violence.",
+   "sponsor": "Amanda C. Farías",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "8219720",
+   "legistar_guid": "5F19750C-E875-4E56-9915-E78BF37361BB",
+   "tally": {
+    "Affirmative": 5
+   },
+   "roll_call": [
+    {
+     "name": "Amanda C. Farías",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Jennifer Gutiérrez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Kayla Santosuosso",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lynn C. Schulman",
+     "vote": "Affirmative"
+    }
+   ]
   }
  ]
 }

@@ -4,7 +4,7 @@
  "legistar_id": "8169793",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to the establishment of a trade-in program concerning powered bicycles",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Shaun Abreu",
   "Crystal Hudson",
@@ -16,7 +16,9 @@
   "Mercedes Narcisse",
   "Carl Wilson",
   "Chris Banks",
-  "Sandra Ung"
+  "Sandra Ung",
+  "Amanda C. Farías",
+  "James F. Gennaro"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -89,6 +91,21 @@
    "label": "Proposed Int. No. 985-B - 11/25/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16167757&GUID=62DC6F33-B990-46D5-9416-8B10FECF187D"
+  },
+  {
+   "label": "Proposed Int. No. 985-B Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176804&GUID=E72D55FF-7759-4535-81EB-B4032BE7CCB2"
+  },
+  {
+   "label": "Committee Report 12/3/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16178148&GUID=B84F29E0-7CDE-4A0A-BB0C-92533EA8F729"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16180020&GUID=647FB039-F54F-4C72-B3C7-A5988AEA955A"
   }
  ],
  "fiscal": {
@@ -97,24 +114,46 @@
    "succeeding": 0,
    "full": 0
   },
-  "expenditures": {
-   "effective": 0,
-   "succeeding": 3200000,
-   "full": 3200000
-  },
-  "net": {
-   "effective": 0,
-   "succeeding": -3200000,
-   "full": -3200000
-  },
-  "effective_fy": "2027",
+  "expenditures": null,
+  "net": null,
+  "effective_fy": "2028",
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15966096&GUID=C843D89F-8FAF-428A-8036-7382F90C973A"
+  "label": "Proposed Int. No. 985-B Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176804&GUID=E72D55FF-7759-4535-81EB-B4032BE7CCB2"
  },
  "history": [
   {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
+  {
    "date": "2026-09-30",
    "body": "Committee on Public Safety",
    "action": "Laid Over by Committee",
@@ -140,24 +179,6 @@
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Public Safety",
-   "action": "Amendment Proposed by Comm",
-   "result": ""
-  },
-  {
-   "date": "2026-09-30",
-   "body": "Committee on Public Safety",
-   "action": "Amended by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-30",
-   "body": "Committee on Consumer and Worker Protection",
-   "action": "Amendment Proposed by Comm",
-   "result": ""
-  },
-  {
-   "date": "2026-09-30",
    "body": "Committee on Transportation and Infrastructure",
    "action": "Amendment Proposed by Comm",
    "result": ""
@@ -177,6 +198,12 @@
   {
    "date": "2026-09-30",
    "body": "Committee on Consumer and Worker Protection",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-09-30",
+   "body": "Committee on Consumer and Worker Protection",
    "action": "Amended by Committee",
    "result": ""
   },
@@ -184,6 +211,18 @@
    "date": "2026-09-30",
    "body": "Committee on Consumer and Worker Protection",
    "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-30",
+   "body": "Committee on Public Safety",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-09-30",
+   "body": "Committee on Public Safety",
+   "action": "Amended by Committee",
    "result": ""
   },
   {

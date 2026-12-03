@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1223-2026",
+ "title": "Law to give prosecutors access to police electronic records",
+ "summary": "This bill would require the Police Commissioner to give each of the five district attorneys at least one set of login credentials to access NYPD electronic records systems containing evidence needed for criminal discovery. The Police Department would need to keep these records systems updated so prosecutors can meet state discovery deadlines. The law would take effect 120 days after being enacted.",
+ "model": "claude-sonnet-5",
+ "input_hash": "7b3961b75c672b94"
+}

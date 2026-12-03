@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1220-2026",
+ "title": "Law to cap single adult shelters at 100 people",
+ "summary": "This bill would limit single adult homeless shelters to a maximum of 100 people, down from the current 200-person cap, with the Department of Social Services phasing in compliance so 50 percent of shelters comply within five years and 100 percent within ten years. It repeals a provision allowing certain large shelters to be replaced with equally large ones, except for Bellevue Shelter, which keeps its exemption. It also requires at least 5 supervisory staff whenever a shelter exceeds the 100-person limit.",
+ "model": "claude-sonnet-5",
+ "input_hash": "9cdc7a44fbd757a9"
+}

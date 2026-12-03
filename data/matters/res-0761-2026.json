@@ -1,0 +1,36 @@
+{
+ "file_number": "Res 0761-2026",
+ "slug": "res-0761-2026",
+ "legistar_id": "8337322",
+ "type": "Resolution",
+ "title": "Resolution calling on Congress to pass, and the President to sign, S.3813, which requires companies to disclose when they use copyrighted works to build and train generative artificial intelligence models",
+ "status": "Committee",
+ "sponsors": [
+  "Carl Wilson",
+  "Lynn C. Schulman"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Res. No. 761",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16179433&GUID=71A52ADF-43D5-4DD8-B7E1-D937FDA18246"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8337322&GUID=D07CA564-F65A-4A40-B177-16638967FBD8"
+}

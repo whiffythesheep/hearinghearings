@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1217-2026",
+ "title": "Law to block merging apartments into fewer units",
+ "summary": "This bill would require the Department of Buildings to deny permits for alterations that combine multiple apartments into a single-family home or merge more than two apartments into one in multi-family buildings. Exceptions apply for work tied to the city's fair housing plan or certain minor alteration categories. The law would take effect 180 days after becoming law.",
+ "model": "claude-sonnet-5",
+ "input_hash": "4dc5f70f95a3575d"
+}

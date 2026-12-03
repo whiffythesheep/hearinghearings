@@ -4,7 +4,7 @@
  "legistar_id": "8059097",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the department of health and mental hygiene to make medication abortion available at no cost to a patient at all of its sexual health clinics",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Nantasha M. Williams",
   "Farah N. Louis",
@@ -36,7 +36,8 @@
   "Linda Lee",
   "Shanel Thomas-Henry",
   "Carmen N. De La Rosa",
-  "Mercedes Narcisse"
+  "Mercedes Narcisse",
+  "Susan Zhuang"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -114,6 +115,11 @@
    "label": "Proposed Int. No. 953-B Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175221&GUID=F0E2D2F9-4BB8-4DAB-8547-9A88D0CD0B00"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16180024&GUID=3F2FC773-0DD5-474E-A159-F333EEF7EA8D"
   }
  ],
  "fiscal": {
@@ -131,6 +137,36 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175221&GUID=F0E2D2F9-4BB8-4DAB-8547-9A88D0CD0B00"
  },
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Health",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Health",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Health",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Health",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
   {
    "date": "2026-06-15",
    "body": "Committee on Hospitals",

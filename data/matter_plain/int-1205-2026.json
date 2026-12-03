@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1205-2026",
+ "title": "Law to hide incarceration status on jail-issued credentials",
+ "summary": "This bill would require the Correction Commissioner to work with other agencies and providers so that diplomas, certificates, licenses or other credentials earned while incarcerated do not reveal, directly or indirectly, that the holder is or was incarcerated. It also directs that such credentials be issued by an outside agency or provider rather than the Department of Correction where feasible. The law would take effect immediately.",
+ "model": "claude-sonnet-5",
+ "input_hash": "f6e04204ff168cfe"
+}

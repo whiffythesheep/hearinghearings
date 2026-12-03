@@ -1,0 +1,40 @@
+{
+ "file_number": "Int 1220-2026",
+ "slug": "int-1220-2026",
+ "legistar_id": "8337296",
+ "type": "Introduction",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to limiting occupancy of single adult shelters to 100 persons and to repeal section 21-315 of such code relating to replacement of single adult shelters operating in excess of 200 persons",
+ "status": "Committee",
+ "sponsors": [
+  "Lincoln Restler"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 1220",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16179362&GUID=0189D0FD-3618-486E-92D9-9957ED5FC60B"
+  },
+  {
+   "label": "Int. No. 1220",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16179360&GUID=AB0251AD-1D2E-49E6-B278-B4FA76F5112D"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8337296&GUID=FCE48CB1-9EC9-47D0-A625-295E9E10C5BD"
+}

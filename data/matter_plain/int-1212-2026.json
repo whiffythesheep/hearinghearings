@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1212-2026",
+ "title": "Law to improve coordination on tow truck enforcement",
+ "summary": "This bill would require city agencies that issue towing-related violations to share that information with the Department of Consumer and Worker Protection, and require DCWP to notify the NYPD when it revokes, suspends or declines to renew a towing license. DCWP and NYPD would also have to jointly identify enforcement challenges each year and recommend fixes in an annual report to the Council. It would take effect 60 days after becoming law.",
+ "model": "claude-sonnet-5",
+ "input_hash": "fb3f8f14d71cf4d0"
+}

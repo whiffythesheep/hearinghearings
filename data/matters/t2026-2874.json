@@ -4,8 +4,10 @@
  "legistar_id": "8324432",
  "type": "N/A",
  "title": "Pursuant to Section 2301 of the New York City Charter, Recommendation to the Mayor by the Council Members representing the Borough of the Bronx of Nivardo Lopez to serve as a member of the Taxi and Limousine Commission.",
- "status": "Introduced",
- "sponsors": [],
+ "status": "Adopted",
+ "sponsors": [
+  "Bronx Delegation of the New York City Council"
+ ],
  "by_request_of_mayor": false,
  "attachments": [],
  "fiscal": null,

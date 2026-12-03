@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1209-2026",
+ "title": "Law to require daily testing of the 911 system",
+ "summary": "This bill would require the city to test the 911 emergency system daily to make sure calls and texts reach dispatchers properly. If the system fails, the city would have to quickly notify the public and explain alternative ways to reach emergency services. The law would take effect 90 days after passage.",
+ "model": "claude-sonnet-5",
+ "input_hash": "1ee85e552f9edb7a"
+}

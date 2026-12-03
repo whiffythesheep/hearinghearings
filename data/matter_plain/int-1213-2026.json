@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1213-2026",
+ "title": "Law to require mail notice before sidewalk tree planting",
+ "summary": "This bill would require the Parks Department to mail written notice to owners and occupants of a residential building at least 30 days before planting a tree on the sidewalk next to their property. The notice must include the tree species, possible allergens and how to request tree maintenance from Parks.",
+ "model": "claude-sonnet-5",
+ "input_hash": "4905ea3e825f9f36"
+}

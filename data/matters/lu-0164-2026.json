@@ -4,7 +4,7 @@
  "legistar_id": "8325317",
  "type": "Land Use Application",
  "title": "Application number G 260008 SCQ (New, Approximately 972-Seat Intermediate School) pursuant to Section 1732 of the New York School Authority Act, concerning the proposed site selection for a new, approximately 972-seat intermediate school facility, located at 43-58 11th Street (Block 453, Lot 1), Borough of Queens, Community District 2, Council District 26, Community School District 30.",
- "status": "Companion Pending Approval by Council",
+ "status": "Adopted",
  "sponsors": [
   "Kevin C. Riley"
  ],
@@ -36,13 +36,19 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176024&GUID=63355C2E-AAF8-460A-BFEC-0262E5184290"
   },
   {
-   "label": "Res. No.",
+   "label": "Res. No. 766",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176025&GUID=458069BE-643D-46DC-9E45-6D2270A4B5FC"
   }
  ],
  "fiscal": null,
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
   {
    "date": "2026-12-01",
    "body": "Committee on Land Use",

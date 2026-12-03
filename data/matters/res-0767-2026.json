@@ -1,0 +1,41 @@
+{
+ "file_number": "Res 0767-2026",
+ "slug": "res-0767-2026",
+ "legistar_id": "8334662",
+ "type": "Resolution",
+ "title": "Resolution approving the site plan for a new, approximately 676-seat High School, with District 75 program, located at 47-51 33rd Street (Block 251, Lot 1), Community District 2, Borough of Queens (Non-ULURP No. G 260009 SCQ; L.U. No. 165).",
+ "status": "Adopted",
+ "sponsors": [
+  "Kevin C. Riley",
+  "Christopher Marte"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176022&GUID=3F16161D-7B10-4C42-83C6-8B2B2649DA39"
+  },
+  {
+   "label": "Res. No. 767",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176023&GUID=B6EC533C-DDDA-44EC-A3F1-ED6CBD571D6A"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-01",
+   "body": "Committee on Land Use",
+   "action": "Approved by Committee",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8334662&GUID=2C261F4C-3C53-4F14-9124-3B3187B04F1C"
+}

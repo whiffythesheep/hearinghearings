@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1218-2026",
+ "title": "Law to add traffic calming when streets are repaved",
+ "summary": "This bill would require the Department of Transportation to install at least one traffic calming device, such as speed humps or raised crosswalks, on each block it resurfaces or reconstructs. The commissioner could skip installation if it conflicts with department guidelines. DOT would report annually by February 1 on devices installed, blocks resurfaced and reasons for any gaps.",
+ "model": "claude-sonnet-5",
+ "input_hash": "10e1f26a0ed0d0d3"
+}

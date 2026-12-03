@@ -4,7 +4,7 @@
  "legistar_id": "7862032",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist",
- "status": "Reported from Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Crystal Hudson",
   "Selvena N. Brooks-Powers",
@@ -35,6 +35,7 @@
   "Eric Dinowitz",
   "Linda Lee",
   "Carmen N. De La Rosa",
+  "Amanda C. Farías",
   "Frank Morano",
   "Vickie Paladino",
   "(in conjunction with the Manhattan Borough Preside"
@@ -107,6 +108,11 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16166285&GUID=FABF4515-A938-404E-9B31-704D5B45FC49"
   },
   {
+   "label": "Committee Report 12/2/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16177174&GUID=0DC36A11-E66A-4FE4-9682-124658DFB38E"
+  },
+  {
    "label": "Proposed Int. No. 244-A Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16174936&GUID=BA6DB519-3598-424C-BD05-0F3183B50009"
@@ -135,6 +141,12 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16174936&GUID=BA6DB519-3598-424C-BD05-0F3183B50009"
  },
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
   {
    "date": "2026-12-02",
    "body": "Committee on Consumer and Worker Protection",
@@ -185,13 +197,13 @@
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Consumer and Worker Protection",
+   "body": "Committee on Transportation and Infrastructure",
    "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Transportation and Infrastructure",
+   "body": "Committee on Consumer and Worker Protection",
    "action": "Laid Over by Committee",
    "result": ""
   },

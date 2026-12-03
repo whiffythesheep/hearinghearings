@@ -1,0 +1,7 @@
+{
+ "file_number": "Res 0761-2026",
+ "title": "Resolution urging Congress to require AI firms to disclose copyrighted training data",
+ "summary": "This resolution urges Congress to pass and the President to sign S.3813, which would require companies to disclose when they use copyrighted works to build and train generative AI models. Under the bill, companies would need to notify the Register of Copyrights at least 30 days before commercially releasing a generative AI model. The Council says this would help protect creators, particularly smaller ones, from unauthorized use of their work.",
+ "model": "claude-sonnet-5",
+ "input_hash": "2b8dded487042186"
+}

@@ -4,7 +4,7 @@
  "legistar_id": "7861695",
  "type": "Introduction",
  "title": "A Local Law in relation to the establishment of a task force to study options for legislation and policy relating to making street design and infrastructure safer in consideration of the increased use of, and number of collisions involving, electric bicycles and electric scooters",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Selvena N. Brooks-Powers",
   "Gale A. Brewer",
@@ -23,6 +23,7 @@
   "Linda Lee",
   "Nantasha M. Williams",
   "Amanda C. Farías",
+  "James F. Gennaro",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
@@ -81,6 +82,21 @@
    "label": "Proposed Int. No. 124-A - 11/25/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16167699&GUID=AFC6F67E-F046-4278-80D7-F987AC45CEAC"
+  },
+  {
+   "label": "Proposed Int. No.124-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176803&GUID=93653EC2-4FD0-40C0-A5AD-D5BACF732028"
+  },
+  {
+   "label": "Committee Report 12/3/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16178147&GUID=9BF1253F-F724-4C94-91A1-589E4D6E6D70"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16180019&GUID=B44B58CE-F303-4DDA-AB4D-1E4D36522821"
   }
  ],
  "fiscal": {
@@ -90,22 +106,52 @@
    "full": 0
   },
   "expenditures": {
-   "effective": 250000,
-   "succeeding": 0,
-   "full": 0
+   "effective": 0,
+   "succeeding": 250000,
+   "full": 250000
   },
   "net": {
-   "effective": 250000,
-   "succeeding": 0,
-   "full": 0
+   "effective": 0,
+   "succeeding": -250000,
+   "full": -250000
   },
-  "effective_fy": "2026",
-  "omb_estimate": "OMB did not provide an estimate.",
-  "omb_declined": true,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15175269&GUID=CF4B6FE2-4AD4-42FD-96C3-ADF04CC6D983"
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Proposed Int. No.124-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176803&GUID=93653EC2-4FD0-40C0-A5AD-D5BACF732028"
  },
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
   {
    "date": "2026-02-09",
    "body": "Committee on Transportation and Infrastructure",

@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1224-2026",
+ "title": "Law to suspend alternate-side parking during bad air quality days",
+ "summary": "This bill would require the Department of Transportation to suspend alternate side of the street parking rules on any day the EPA or state forecasts the air quality index will exceed 150. The department could reinstate the rules after 24 hours if it determines, in consultation with the Sanitation and Emergency Management departments, that the emergency has ended. The law would take effect immediately.",
+ "model": "claude-sonnet-5",
+ "input_hash": "7f615082448aaa7b"
+}

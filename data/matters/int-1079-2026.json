@@ -4,7 +4,7 @@
  "legistar_id": "8219720",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to reporting on a hotline for survivors of gender-based violence",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Amanda C. Farías",
   "Julie Won",
@@ -14,7 +14,8 @@
   "Sandra Ung",
   "Linda Lee",
   "Carmen N. De La Rosa",
-  "Farah N. Louis"
+  "Farah N. Louis",
+  "James F. Gennaro"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -81,7 +82,12 @@
   {
    "label": "Committee Report 12/3/26",
    "kind": "Committee Report",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175781&GUID=70437F39-2351-4B4C-A540-706E203AAF32"
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16180026&GUID=C827BF25-E112-4E39-B9C7-F4DC3C51DE06"
+  },
+  {
+   "label": "Proposed Int. No. 1079-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176802&GUID=69E4B6A1-78B0-4CED-BD40-9516A08C6950"
   }
  ],
  "fiscal": {
@@ -101,12 +107,42 @@
    "full": 0
   },
   "effective_fy": "2027",
-  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_estimate": "The Mayor’s Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15967290&GUID=09AB0F4C-6232-4BD4-980A-2E6767A72A4F"
+  "label": "Proposed Int. No. 1079-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176802&GUID=69E4B6A1-78B0-4CED-BD40-9516A08C6950"
  },
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Women and Gender Equity",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Women and Gender Equity",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Women and Gender Equity",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Women and Gender Equity",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
   {
    "date": "2026-09-30",
    "body": "Committee on Women and Gender Equity",

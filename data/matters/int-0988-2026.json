@@ -4,7 +4,7 @@
  "legistar_id": "8169801",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to prohibiting the advertisement of limited use motorcycles, motorcycles, and motorized scooters as powered bicycles or powered mobility devices and related outreach",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Shaun Abreu",
   "Virginia Maloney",
@@ -16,7 +16,8 @@
   "James F. Gennaro",
   "Linda Lee",
   "Chris Banks",
-  "Sandra Ung"
+  "Sandra Ung",
+  "Amanda C. Farías"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -79,6 +80,21 @@
    "label": "Proposed Int. No. 988-A - 11/25/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16167780&GUID=D7715F5B-D878-40F6-A9DD-3E7A26902F97"
+  },
+  {
+   "label": "Proposed Int. No. 988-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176868&GUID=4DEC6175-6CC2-4F9A-81C5-CE053DD42C38"
+  },
+  {
+   "label": "Committee Report 12/3/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16178149&GUID=FD4FCDB0-2222-4C30-8AEC-5A2CB05A3004"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16180021&GUID=CEF58941-7F40-4AFB-B54D-8513E162C02D"
   }
  ],
  "fiscal": {
@@ -89,22 +105,52 @@
   },
   "expenditures": {
    "effective": 0,
-   "succeeding": 500000,
-   "full": 500000
+   "succeeding": 0,
+   "full": 0
   },
   "net": {
    "effective": 0,
-   "succeeding": -500000,
-   "full": -500000
+   "succeeding": 0,
+   "full": 0
   },
   "effective_fy": "2027",
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15966063&GUID=15B39544-7579-4223-8FA4-75F1C947D3ED"
+  "label": "Proposed Int. No. 988-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176868&GUID=4DEC6175-6CC2-4F9A-81C5-CE053DD42C38"
  },
  "history": [
   {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
+  {
    "date": "2026-09-30",
    "body": "Committee on Public Safety",
    "action": "Laid Over by Committee",
@@ -130,13 +176,13 @@
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Consumer and Worker Protection",
+   "body": "Committee on Transportation and Infrastructure",
    "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Transportation and Infrastructure",
+   "body": "Committee on Consumer and Worker Protection",
    "action": "Laid Over by Committee",
    "result": ""
   },

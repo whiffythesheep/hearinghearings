@@ -4,7 +4,7 @@
  "body": "Committee on Rules, Privileges, Elections, Standards and Ethics",
  "location": "250 Broadway - 8th Floor - Hearing Room 3",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1457072&GUID=D15BA69E-982D-489A-92EF-9BAF2A61F19E&Search=",
  "items": [
   {
@@ -13,7 +13,18 @@
    "name": "Ligia M. Guallpa, New York City Taxi and Limousine Commission.",
    "sponsor": "",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8325319",
+   "legistar_guid": "DB2A593E-20EC-4F22-A5F8-FFD75B7B867B"
+  },
+  {
+   "file_number": "M 0102-2026",
+   "type": "Mayor's Message",
+   "name": "Ligia M. Guallpa, New York City Taxi and Limousine Commission.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "8325319",
    "legistar_guid": "DB2A593E-20EC-4F22-A5F8-FFD75B7B867B"
@@ -24,7 +35,18 @@
    "name": "Felicia Singh, New York City Taxi and Limousine Commission.",
    "sponsor": "",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8325320",
+   "legistar_guid": "356F5C00-B980-4429-9BAA-F933325B05B6"
+  },
+  {
+   "file_number": "M 0103-2026",
+   "type": "Mayor's Message",
+   "name": "Felicia Singh, New York City Taxi and Limousine Commission.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "8325320",
    "legistar_guid": "356F5C00-B980-4429-9BAA-F933325B05B6"
@@ -35,10 +57,65 @@
    "name": "Lorelei Salas, New York City Taxi and Limousine Commission.",
    "sponsor": "",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "8325321",
    "legistar_guid": "FD669A64-B60C-4CE9-A21F-2721F9B40493"
+  },
+  {
+   "file_number": "M 0104-2026",
+   "type": "Mayor's Message",
+   "name": "Lorelei Salas, New York City Taxi and Limousine Commission.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
+   "result": "",
+   "legistar_id": "8325321",
+   "legistar_guid": "FD669A64-B60C-4CE9-A21F-2721F9B40493"
+  },
+  {
+   "file_number": "M 0110-2026",
+   "type": "Communication",
+   "name": "Sara Egendorf, Soil and Water Conservation District Board.",
+   "sponsor": "",
+   "agenda_note": "Preconsidered",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336768",
+   "legistar_guid": "1DBC7C88-69B0-4F3C-8A6D-B8DD92222F4C"
+  },
+  {
+   "file_number": "M 0110-2026",
+   "type": "Communication",
+   "name": "Sara Egendorf, Soil and Water Conservation District Board.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
+   "result": "",
+   "legistar_id": "8336768",
+   "legistar_guid": "1DBC7C88-69B0-4F3C-8A6D-B8DD92222F4C"
+  },
+  {
+   "file_number": "M 0111-2026",
+   "type": "Communication",
+   "name": "Damien Griffin, Soil and Water Conservation District Board.",
+   "sponsor": "",
+   "agenda_note": "Preconsidered",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336769",
+   "legistar_guid": "A14E1657-9829-454B-8F66-AA8DD7C4D172"
+  },
+  {
+   "file_number": "M 0111-2026",
+   "type": "Communication",
+   "name": "Damien Griffin, Soil and Water Conservation District Board.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
+   "result": "",
+   "legistar_id": "8336769",
+   "legistar_guid": "A14E1657-9829-454B-8F66-AA8DD7C4D172"
   }
  ]
 }

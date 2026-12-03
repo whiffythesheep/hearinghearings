@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1214-2026",
+ "title": "Law to ban junk fees on delivery orders",
+ "summary": "This bill would prohibit delivery services from charging customers fees that do not improve service or support for delivery workers. It would also require delivery services to clearly disclose the amount and purpose of each fee charged. The rules would not apply to businesses handling fewer than 50 deliveries per week, and violations would carry a civil penalty of up to $500 per delivery.",
+ "model": "claude-sonnet-5",
+ "input_hash": "94de48c38d273608"
+}

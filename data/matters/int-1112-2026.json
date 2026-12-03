@@ -4,7 +4,7 @@
  "legistar_id": "8281395",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to authorizing an increase in the amount to be expended annually in eight business improvement districts",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Linda Lee",
   "Chris Banks"
@@ -42,11 +42,6 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16146826&GUID=1CEA65BA-2125-4ADE-8ADB-DF3A2CD12F5B"
   },
   {
-   "label": "Proposed Int. No. 1112-A Fiscal Impact Statement - City Council",
-   "kind": "Fiscal Impact Statement",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16149154&GUID=A097B607-8A80-4993-BD3B-6EA6B0A87BD2"
-  },
-  {
    "label": "Committee Report 11/19/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16151241&GUID=28673B53-77A0-487A-B37E-EB2F5F7F23A9"
@@ -60,6 +55,16 @@
    "label": "Committee Report 12/3/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16172574&GUID=7B2AADC1-EC12-471C-989D-3BC84F1B1026"
+  },
+  {
+   "label": "Proposed Int. No. 1112-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16177048&GUID=072EC9E9-C2C6-46AB-9667-107DA9D0A7D8"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16180133&GUID=0F02FC5D-39C2-47B2-90FB-9787F31D6818"
   }
  ],
  "fiscal": {
@@ -82,9 +87,39 @@
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
   "label": "Proposed Int. No. 1112-A Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16149154&GUID=A097B607-8A80-4993-BD3B-6EA6B0A87BD2"
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16177048&GUID=072EC9E9-C2C6-46AB-9667-107DA9D0A7D8"
  },
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Finance",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Finance",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Finance",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Finance",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
   {
    "date": "2026-11-19",
    "body": "Committee on Finance",

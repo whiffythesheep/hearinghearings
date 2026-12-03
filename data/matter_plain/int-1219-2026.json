@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1219-2026",
+ "title": "Law to require 5% vacancy in homeless shelters",
+ "summary": "This bill would require the Department of Homeless Services to maintain a 5 percent vacancy rate for each population it serves, including homeless adults, adult families and families with children. If the vacancy rate drops below that level, the commissioner would have to obtain additional shelter beds to restore it. The law would take effect immediately upon passage.",
+ "model": "claude-sonnet-5",
+ "input_hash": "e348e1041eeb0ef9"
+}
