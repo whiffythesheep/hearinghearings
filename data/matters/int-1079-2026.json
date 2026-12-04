@@ -88,6 +88,11 @@
    "label": "Proposed Int. No. 1079-A Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176802&GUID=69E4B6A1-78B0-4CED-BD40-9516A08C6950"
+  },
+  {
+   "label": "Hearing Testimony 12/3/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16183157&GUID=8D47C490-B75E-4F5C-A302-A642888AAFF9"
   }
  ],
  "fiscal": {
@@ -116,8 +121,8 @@
   {
    "date": "2026-12-03",
    "body": "City Council",
-   "action": "",
-   "result": ""
+   "action": "Approved by Council",
+   "result": "Pass"
   },
   {
    "date": "2026-12-03",

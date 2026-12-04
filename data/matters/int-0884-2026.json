@@ -71,6 +71,11 @@
    "label": "Proposed Int. No. 884-A Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176801&GUID=0FF93492-4A8E-444A-966D-AA8DC91687E0"
+  },
+  {
+   "label": "Hearing Testimony 12/3/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16183156&GUID=EA98D5F5-D3A9-4D82-B36C-BA7DF0A1DD56"
   }
  ],
  "fiscal": {
@@ -99,19 +104,19 @@
   {
    "date": "2026-12-03",
    "body": "City Council",
-   "action": "",
+   "action": "Approved by Council",
+   "result": "Pass"
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Women and Gender Equity",
+   "action": "Amendment Proposed by Comm",
    "result": ""
   },
   {
    "date": "2026-12-03",
    "body": "Committee on Women and Gender Equity",
    "action": "Hearing Held by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-03",
-   "body": "Committee on Women and Gender Equity",
-   "action": "Amendment Proposed by Comm",
    "result": ""
   },
   {

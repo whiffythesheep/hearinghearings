@@ -127,8 +127,8 @@
   {
    "date": "2026-12-03",
    "body": "City Council",
-   "action": "",
-   "result": ""
+   "action": "Approved by Council",
+   "result": "Pass"
   },
   {
    "date": "2026-12-03",
@@ -192,13 +192,13 @@
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Consumer and Worker Protection",
+   "body": "Committee on Transportation and Infrastructure",
    "action": "P-C Item Laid Over by Comm",
    "result": ""
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Transportation and Infrastructure",
+   "body": "Committee on Consumer and Worker Protection",
    "action": "P-C Item Laid Over by Comm",
    "result": ""
   }
