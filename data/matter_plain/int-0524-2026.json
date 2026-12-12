@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 0524-2026",
+ "title": "Law to create a public database of workplace deaths",
+ "summary": "This bill would require the medical examiner to report work-related deaths to the Department of Consumer and Worker Protection, and require employers and contractors to provide additional details about those deaths. The department would maintain a publicly searchable online database of workplace fatalities, though deceased workers' names would not be made public. Employers who fail to report required information would face civil penalties of $1,000 to $2,500 per violation.",
+ "model": "claude-sonnet-5",
+ "input_hash": "016a0bf26caa3a8d"
+}

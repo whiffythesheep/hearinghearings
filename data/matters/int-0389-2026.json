@@ -122,6 +122,12 @@
   {
    "date": "2026-12-03",
    "body": "City Council",
+   "action": "Sent to Mayor by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
    "action": "Approved by Council",
    "result": "Pass"
   },
@@ -169,14 +175,14 @@
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Consumer and Worker Protection",
-   "action": "Hearing Held by Committee",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Transportation and Infrastructure",
-   "action": "Laid Over by Committee",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

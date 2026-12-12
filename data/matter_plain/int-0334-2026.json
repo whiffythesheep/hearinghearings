@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 0334-2026",
+ "title": "Law to give crash victims a case-tracking website and resource guide",
+ "summary": "This bill would require the NYPD to create a secure website where victims of serious motor vehicle collisions, their family members, attorneys or agents can track investigation updates, including whether summonses or arrests have occurred and whether witnesses were identified. It would also require the Department of Transportation to create a guide explaining how to get police reports and access no-fault insurance benefits, which NYPD officers would hand out at collision scenes and post in precincts. The law would take effect 120 days after enactment.",
+ "model": "claude-sonnet-5",
+ "input_hash": "10b7134a8f312e99"
+}

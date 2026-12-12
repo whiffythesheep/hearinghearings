@@ -1,0 +1,77 @@
+{
+ "event_id": "1473481",
+ "date": "2026-12-11",
+ "body": "Committee on Technology",
+ "location": "250 Broadway - 8th Floor - Hearing Room 3 Jointly with the Committee on Health and the Committee on Hospitals",
+ "agenda_status": "Final",
+ "minutes_status": "Final",
+ "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1473481&GUID=907B3062-92FF-4B19-A3DF-200BCB4AC84C&Search=",
+ "items": [
+  {
+   "file_number": "T2026-2980",
+   "type": "Oversight",
+   "name": "Oversight - The Use of Artificial Intelligence in Public Health and Healthcare.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8342480",
+   "legistar_guid": "9BA0FBC9-AEA7-4699-92AA-E19D9A67BE5F"
+  },
+  {
+   "file_number": "T2026-2980",
+   "type": "Oversight",
+   "name": "Oversight - The Use of Artificial Intelligence in Public Health and Healthcare.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Filed, by Committee",
+   "result": "",
+   "legistar_id": "8342480",
+   "legistar_guid": "9BA0FBC9-AEA7-4699-92AA-E19D9A67BE5F"
+  },
+  {
+   "file_number": "T2026-2982",
+   "type": "Resolution",
+   "name": "Centers for Medicare & Medicaid Services to approve New York State's request for a five-year extension of its Medicaid Section 1115 Demonstration Waiver, including continued support for the Social Care Network program.",
+   "sponsor": "Lynn C. Schulman",
+   "agenda_note": "Preconsidered",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8344372",
+   "legistar_guid": "153E2D9F-1416-4DAD-B2FE-2F04A96DA3C2"
+  },
+  {
+   "file_number": "T2026-2982",
+   "type": "Resolution",
+   "name": "Centers for Medicare & Medicaid Services to approve New York State's request for a five-year extension of its Medicaid Section 1115 Demonstration Waiver, including continued support for the Social Care Network program.",
+   "sponsor": "Lynn C. Schulman",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
+   "result": "",
+   "legistar_id": "8344372",
+   "legistar_guid": "153E2D9F-1416-4DAD-B2FE-2F04A96DA3C2"
+  },
+  {
+   "file_number": "T2026-2999",
+   "type": "Resolution",
+   "name": "Patients Before Algorithms Act (H.R. 11193).",
+   "sponsor": "Lynn C. Schulman",
+   "agenda_note": "Preconsidered",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8348289",
+   "legistar_guid": "30A1899B-7866-4906-B63B-F7CF509F1AE2"
+  },
+  {
+   "file_number": "T2026-2999",
+   "type": "Resolution",
+   "name": "Patients Before Algorithms Act (H.R. 11193).",
+   "sponsor": "Lynn C. Schulman",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
+   "result": "",
+   "legistar_id": "8348289",
+   "legistar_guid": "30A1899B-7866-4906-B63B-F7CF509F1AE2"
+  }
+ ]
+}

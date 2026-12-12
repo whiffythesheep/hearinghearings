@@ -12,7 +12,8 @@
   "Frank Morano",
   "Farah N. Louis",
   "Lynn C. Schulman",
-  "Ty Hankerson"
+  "Ty Hankerson",
+  "Virginia Maloney"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -50,6 +51,16 @@
    "label": "Hearing Testimony 11/20/26",
    "kind": "Hearing Testimony",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16166098&GUID=8B705598-874C-443C-9680-A48ED1DE1F38"
+  },
+  {
+   "label": "Appearance Cards 11/20/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16204482&GUID=6D38CDB2-9E31-4732-86FF-854D690D9823"
+  },
+  {
+   "label": "Hearing Transcript 11/20/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196718&GUID=FE3A95A6-0431-4CA2-96C0-53A764B999E6"
   }
  ],
  "fiscal": {
@@ -89,13 +100,13 @@
   },
   {
    "date": "2026-11-20",
-   "body": "Committee on Fire and Emergency Management",
+   "body": "Committee on Housing and Buildings",
    "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-11-20",
-   "body": "Committee on Housing and Buildings",
+   "body": "Committee on Fire and Emergency Management",
    "action": "Laid Over by Committee",
    "result": ""
   },

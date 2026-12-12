@@ -1,7 +1,7 @@
 {
  "file_number": "Int 1010-2026",
- "title": "Law to raise income limits for senior and disabled homeowner tax breaks",
- "summary": "This bill would raise the maximum household income allowed for the Senior Citizen Homeowners' Exemption (SCHE) and the Disabled Homeowners' Exemption (DHE) from $50,000 to $75,000, starting July 1, 2027. It also updates the sliding-scale exemption schedules to match the new threshold and incorporates a planned increase in the top SCHE exemption from 50 percent to 65 percent. Under the new schedule, homeowners earning under $72,000 could get a 65 percent exemption, phasing down to 5 percent for those earning up to $83,400.",
+ "title": "Law to raise income limit for senior and disabled homeowner tax breaks",
+ "summary": "This bill would raise the income threshold for the Senior Citizen Homeowner's Exemption and the Disabled Homeowner's Exemption from $50,000 to $75,000, starting July 1, 2027. It would update the sliding-scale exemption schedules so homeowners earning up to $75,000 could get a 50 percent property tax exemption, with smaller exemptions down to 5 percent for incomes up to $83,400. It also aligns the programs' income definitions with state law.",
  "model": "claude-sonnet-5",
- "input_hash": "05502047c4734c33"
+ "input_hash": "64a79b41a011b9e6"
 }

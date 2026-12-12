@@ -1,0 +1,99 @@
+{
+ "event_id": "1461418",
+ "date": "2026-12-10",
+ "body": "Committee on Environmental Protection and Waterfronts",
+ "location": "250 Broadway - 8th Floor - Hearing Room 1",
+ "agenda_status": "Final",
+ "minutes_status": "Final",
+ "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1461418&GUID=100D8E67-EFC4-43A0-BFC8-E248C6266DA0&Search=",
+ "items": [
+  {
+   "file_number": "T2026-2777",
+   "type": "Oversight",
+   "name": "Oversight - Implementation of the Comprehensive Stormwater Plan.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8306898",
+   "legistar_guid": "92345C9D-BC39-478E-B935-251C2CBC0A15"
+  },
+  {
+   "file_number": "T2026-2777",
+   "type": "Oversight",
+   "name": "Oversight - Implementation of the Comprehensive Stormwater Plan.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Filed, by Committee",
+   "result": "",
+   "legistar_id": "8306898",
+   "legistar_guid": "92345C9D-BC39-478E-B935-251C2CBC0A15"
+  },
+  {
+   "file_number": "Int 1095-2026",
+   "type": "Introduction",
+   "name": "Requiring the department of environmental protection to establish an adopt-a-catch basin program.",
+   "sponsor": "Nantasha M. Williams",
+   "agenda_note": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8237421",
+   "legistar_guid": "3A5F9F29-2F3F-4753-A2B0-189D9FF48EB6"
+  },
+  {
+   "file_number": "Int 1095-2026",
+   "type": "Introduction",
+   "name": "Requiring the department of environmental protection to establish an adopt-a-catch basin program.",
+   "sponsor": "Nantasha M. Williams",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
+   "result": "",
+   "legistar_id": "8237421",
+   "legistar_guid": "3A5F9F29-2F3F-4753-A2B0-189D9FF48EB6"
+  },
+  {
+   "file_number": "Int 1196-2026",
+   "type": "Introduction",
+   "name": "Requiring on-site nonpotable water reuse systems for certain properties.",
+   "sponsor": "Lincoln Restler",
+   "agenda_note": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8325281",
+   "legistar_guid": "383FBBB8-3C8E-411E-A267-A0BA0C378517"
+  },
+  {
+   "file_number": "Int 1196-2026",
+   "type": "Introduction",
+   "name": "Requiring on-site nonpotable water reuse systems for certain properties.",
+   "sponsor": "Lincoln Restler",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
+   "result": "",
+   "legistar_id": "8325281",
+   "legistar_guid": "383FBBB8-3C8E-411E-A267-A0BA0C378517"
+  },
+  {
+   "file_number": "T2024-1760",
+   "type": "Resolution",
+   "name": "Amend the public authorities law, in relation to including stormwater in the definition of sewage for purposes of certain water, sewer, and water and sewer authorities (S. 4071-B/A.7467-B).",
+   "sponsor": "Lincoln Restler",
+   "agenda_note": "Preconsidered",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336355",
+   "legistar_guid": "752D36A8-5173-4C39-8FB7-894E9B68F3DB"
+  },
+  {
+   "file_number": "T2024-1760",
+   "type": "Resolution",
+   "name": "Amend the public authorities law, in relation to including stormwater in the definition of sewage for purposes of certain water, sewer, and water and sewer authorities (S. 4071-B/A.7467-B).",
+   "sponsor": "Lincoln Restler",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
+   "result": "",
+   "legistar_id": "8336355",
+   "legistar_guid": "752D36A8-5173-4C39-8FB7-894E9B68F3DB"
+  }
+ ]
+}

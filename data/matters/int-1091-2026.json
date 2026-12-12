@@ -65,6 +65,11 @@
    "label": "Hearing Transcript 11/17/26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16158408&GUID=66CA45C6-FF46-4B53-A013-EE50BBC99A3C"
+  },
+  {
+   "label": "September 24, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16211009&GUID=92C98CAD-6841-42BA-B19D-ADE54BEFBEB8"
   }
  ],
  "fiscal": {
@@ -100,13 +105,13 @@
   },
   {
    "date": "2026-11-17",
-   "body": "Committee on Finance",
+   "body": "Committee on Housing and Buildings",
    "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-11-17",
-   "body": "Committee on Housing and Buildings",
+   "body": "Committee on Finance",
    "action": "Laid Over by Committee",
    "result": ""
   },

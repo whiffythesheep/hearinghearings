@@ -61,6 +61,11 @@
    "label": "Hearing Transcript - Stated Meeting 9-24-26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16127407&GUID=C46E0B7B-1BB3-4D31-BAAC-3D7D3CB1C11E"
+  },
+  {
+   "label": "September 24, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210963&GUID=A91E8FB8-9F9F-4ECF-AC11-46A3485EFEF2"
   }
  ],
  "fiscal": {
@@ -106,12 +111,6 @@
   },
   {
    "date": "2026-09-30",
-   "body": "Committee on Consumer and Worker Protection",
-   "action": "Hearing Held by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-30",
    "body": "Committee on Transportation and Infrastructure",
    "action": "Laid Over by Committee",
    "result": ""
@@ -120,6 +119,12 @@
    "date": "2026-09-30",
    "body": "Committee on Consumer and Worker Protection",
    "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-30",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

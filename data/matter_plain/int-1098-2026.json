@@ -1,7 +1,7 @@
 {
  "file_number": "Int 1098-2026",
- "title": "Law to require pet clinics to post prices",
- "summary": "This bill would require veterinary care facilities to display standard prices or price ranges for common services and fees, and to give written estimates on request before charges exceeding $500. It would also require itemized receipts and require the Department of Consumer and Worker Protection to publish aggregated average prices for common procedures on a public website, updated quarterly. Violations would carry civil penalties up to $1,500 per violation.",
+ "title": "Law to require veterinary clinics to post prices",
+ "summary": "This bill would require veterinary care facilities to display standard charges or price ranges for common services, disclose factors that could change the price, and provide written estimates for services likely to cost more than $500 upon request. It would also require itemized receipts and require the Department of Consumer and Worker Protection to publish a public website with quarterly updated average prices for common procedures, without naming individual facilities. Violations would carry civil penalties of $500 to $1,500 per violation, and the law would take effect 120 days after enactment.",
  "model": "claude-sonnet-5",
- "input_hash": "183269e7761f1260"
+ "input_hash": "223ac933342042e7"
 }

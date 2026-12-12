@@ -20,7 +20,9 @@
   "Farah N. Louis",
   "Kayla Santosuosso",
   "Alexa Avilés",
-  "Chris Banks"
+  "Chris Banks",
+  "Elsie Encarnación",
+  "Gale A. Brewer"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -38,9 +40,40 @@
    "label": "November 19, 2026 - Stated Meeting Agenda",
    "kind": "Agenda",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16154431&GUID=4FD33C16-8D42-490F-89F7-7584C857C4E2"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16205689&GUID=7791DCB4-AEFB-450E-9E22-FE29A2028468"
+  },
+  {
+   "label": "Committee Report 12/11/16",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210605&GUID=3C9DDC9B-A2AB-459B-A6E6-907CB6D5354D"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2028",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16205689&GUID=7791DCB4-AEFB-450E-9E22-FE29A2028468"
+ },
  "history": [
   {
    "date": "2026-11-19",

@@ -20,6 +20,9 @@
   "Lynn C. Schulman",
   "Harvey D. Epstein",
   "Phil Wong",
+  "Oswald J. Feliz",
+  "Shaun Abreu",
+  "Elsie Encarnación",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
@@ -48,9 +51,45 @@
    "label": "Hearing Transcript - Stated Meeting 9-24-26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16127448&GUID=136D3229-EC76-4C8A-83E1-C586BE270C84"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16205688&GUID=A58A2E04-272A-46AB-98AF-032EDEACE19E"
+  },
+  {
+   "label": "Committee Report 12/11/16",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210603&GUID=159D6B63-8874-4E04-98A7-FBA147FEFC82"
+  },
+  {
+   "label": "September 24, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16211028&GUID=202C9716-2D17-4DB0-BF4F-18F2FF68FC5F"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16205688&GUID=A58A2E04-272A-46AB-98AF-032EDEACE19E"
+ },
  "history": [
   {
    "date": "2026-09-24",

@@ -62,6 +62,11 @@
    "label": "Hearing Transcript 10/20/26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16144155&GUID=75D62961-0029-4298-8563-7EB6F7C19CB6"
+  },
+  {
+   "label": "Minutes of the Stated Meeting - February 24, 2026",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16212260&GUID=F8AC8CB5-2F83-4B37-A65E-9E571697F3B8"
   }
  ],
  "fiscal": {
@@ -91,12 +96,6 @@
   },
   {
    "date": "2026-10-20",
-   "body": "Committee on Transportation and Infrastructure",
-   "action": "Hearing Held by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-10-20",
    "body": "Committee on Economic Development",
    "action": "Laid Over by Committee",
    "result": ""
@@ -105,6 +104,12 @@
    "date": "2026-10-20",
    "body": "Committee on Transportation and Infrastructure",
    "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-10-20",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

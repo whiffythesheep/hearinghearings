@@ -1,0 +1,63 @@
+{
+ "file_number": "Int 0169-2026",
+ "slug": "int-0169-2026",
+ "legistar_id": "7861906",
+ "type": "Introduction",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to creating a mobile application to support the efficient handling of 311 service requests by city employees",
+ "status": "Committee",
+ "sponsors": [
+  "Eric Dinowitz",
+  "Farah N. Louis",
+  "Nantasha M. Williams",
+  "Frank Morano"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 169",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15184120&GUID=D310E9E2-9A11-4CB8-9A9F-E4147B30A218"
+  },
+  {
+   "label": "Int. No. 169",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15184122&GUID=158DBAD2-FCCC-4ADB-B587-A7F837410F02"
+  },
+  {
+   "label": "January 29, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15251554&GUID=32A5CBA5-C6A5-4F37-9192-E7E5209AB47E"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 1-29-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15252249&GUID=8222D1D9-8E81-4D23-8E40-AD469D89D102"
+  },
+  {
+   "label": "Memorandum in Support",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15330301&GUID=A3111203-BA6F-401D-9722-2514C78EC9A9"
+  },
+  {
+   "label": "Minutes of the Stated Meeting - January 29, 2026",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16093517&GUID=BB9068CA-7F51-4C5E-84A9-7AD7A0736F84"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-01-29",
+   "body": "City Council",
+   "action": "Referred to Comm by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-01-29",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7861906&GUID=0CFB1D30-4C9C-4466-BB5C-66599D244D83"
+}

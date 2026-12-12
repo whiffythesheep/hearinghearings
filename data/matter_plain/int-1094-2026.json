@@ -1,7 +1,7 @@
 {
  "file_number": "Int 1094-2026",
- "title": "Law to require faster reporting of Legionella test results",
- "summary": "This bill would require building owners to notify the Department of Health and Mental Hygiene within 24 hours if a Legionella test in a cooling tower shows a level of 10 colony-forming units per milliliter or more. Owners would also have to take corrective action following department rules. The change applies immediately upon enactment.",
+ "title": "Law to pilot Legionella test reporting in high-risk ZIP codes",
+ "summary": "This bill would start a two-year pilot requiring building owners in four designated ZIP codes to report cooling tower Legionella test results of 100 colony-forming units per milliliter or more to the city Health Department within 24 hours. The designated ZIP codes would be areas that previously had community clusters of Legionnaires' disease since January 1, 2015. The Health Department would have to report within one year on whether the reporting threshold improved compliance and reduced Legionnaires' disease cases, and the law would expire after two years.",
  "model": "claude-sonnet-5",
- "input_hash": "884e0b8674319239"
+ "input_hash": "1763ef899d9efd45"
 }

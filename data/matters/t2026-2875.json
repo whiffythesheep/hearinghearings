@@ -4,11 +4,30 @@
  "legistar_id": "8324707",
  "type": "Oversight",
  "title": "Oversight - Supporting Veteran Entrepreneurship.",
- "status": "Committee",
+ "status": "Filed",
  "sponsors": [],
  "by_request_of_mayor": false,
- "attachments": [],
+ "attachments": [
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196729&GUID=8070CD6A-D767-4B1D-9976-4A2019FDEEA2"
+  }
+ ],
  "fiscal": null,
- "history": [],
+ "history": [
+  {
+   "date": "2026-12-09",
+   "body": "Committee on Veterans",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-09",
+   "body": "Committee on Veterans",
+   "action": "Filed, by Committee",
+   "result": ""
+  }
+ ],
  "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8324707&GUID=261B9F86-C265-4078-8C2A-6309A7CDA83D"
 }

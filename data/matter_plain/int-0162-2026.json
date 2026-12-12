@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 0162-2026",
+ "title": "Law to add a 311 category for dog run complaints",
+ "summary": "This bill would require the city's 311 system to add a specific category for complaints, service requests and information requests about dog runs in parks. The category would appear on 311's website, mobile apps and other platforms. The law would take effect 30 days after being signed.",
+ "model": "claude-sonnet-5",
+ "input_hash": "503893712d6ba43d"
+}

@@ -11,10 +11,17 @@
   "Shaun Abreu",
   "Virginia Maloney",
   "Mercedes Narcisse",
-  "Nantasha M. Williams"
+  "Nantasha M. Williams",
+  "Crystal Hudson",
+  "Amanda C. Farías"
  ],
  "by_request_of_mayor": false,
  "attachments": [
+  {
+   "label": "Summary of Int. No. 1017-A",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16209317&GUID=1F307E40-A677-4C8E-94A2-B80D975D49AB"
+  },
   {
    "label": "Summary of Int. No. 1017",
    "kind": "Summary",
@@ -59,6 +66,11 @@
    "label": "Hearing Transcript 9/2/26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15834810&GUID=5F0D8092-58DF-4AEE-BE33-AF246C9AD438"
+  },
+  {
+   "label": "Proposed Int. No. 1017-A - 12/10/26",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16209316&GUID=DF011CF8-3AFC-46D7-90AA-3785F483DB78"
   }
  ],
  "fiscal": {

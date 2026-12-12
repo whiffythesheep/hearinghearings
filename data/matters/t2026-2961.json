@@ -1,0 +1,79 @@
+{
+ "file_number": "T2026-2961",
+ "slug": "t2026-2961",
+ "legistar_id": "8338558",
+ "type": "Introduction",
+ "title": "A Local Law to amend the New York city charter, in relation to civil penalties for violations of independent expenditure requirements",
+ "status": "Committee",
+ "sponsors": [
+  "Carl Wilson",
+  "Gale A. Brewer"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No.",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16182343&GUID=4457E49D-C397-4CEB-8383-8553676754C9"
+  },
+  {
+   "label": "Int. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16182344&GUID=B3DD33EA-BC8B-45EE-9B65-90AACF80C504"
+  },
+  {
+   "label": "Memorandum in Support",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16189253&GUID=DE5A4D58-521B-4FE5-9353-6CC5019A4BE1"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16204481&GUID=B2ACE2E1-14A2-4C28-84DD-C950E1B639A9"
+  },
+  {
+   "label": "Committee Report 12/11/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210327&GUID=2CBB5228-88E9-400B-A820-30099E87C818"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": null,
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16204481&GUID=B2ACE2E1-14A2-4C28-84DD-C950E1B639A9"
+ },
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Governmental Operations, State & Federal Legislation",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Governmental Operations, State & Federal Legislation",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8338558&GUID=C61FBC82-523B-45C1-BE21-6C2C9E693075"
+}

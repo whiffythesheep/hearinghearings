@@ -17,7 +17,9 @@
   "Kevin C. Riley",
   "Ty Hankerson",
   "Harvey D. Epstein",
-  "Carmen N. De La Rosa"
+  "Carmen N. De La Rosa",
+  "Kayla Santosuosso",
+  "Phil Wong"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -65,6 +67,11 @@
    "label": "Hearing Transcript 9/18/26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15973372&GUID=5527761E-C90F-47FF-8E3B-D0C5D116346E"
+  },
+  {
+   "label": "Proposed Int. No. 1011-A - 12/11/26",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16211686&GUID=4063BD83-9E13-40D3-BF57-4C21B3304CAD"
   }
  ],
  "fiscal": {
@@ -104,12 +111,6 @@
   },
   {
    "date": "2026-09-18",
-   "body": "Committee on Finance",
-   "action": "Hearing Held by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-18",
    "body": "Committee on Disabilities",
    "action": "Laid Over by Committee",
    "result": ""
@@ -124,6 +125,12 @@
    "date": "2026-09-18",
    "body": "Committee on Finance",
    "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-18",
+   "body": "Committee on Finance",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

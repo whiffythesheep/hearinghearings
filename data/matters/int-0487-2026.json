@@ -1,0 +1,57 @@
+{
+ "file_number": "Int 0487-2026",
+ "slug": "int-0487-2026",
+ "legistar_id": "7866322",
+ "type": "Introduction",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring human translation of the 311 app",
+ "status": "Committee",
+ "sponsors": [
+  "Sandra Ung",
+  "Linda Lee",
+  "Farah N. Louis"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 487",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15163292&GUID=F292EB42-1EFE-4F6F-B494-0337925BC1C9"
+  },
+  {
+   "label": "Int. No. 487",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15163291&GUID=AFFF7FF8-96A0-43EF-92BB-7866B5E6EAA6"
+  },
+  {
+   "label": "January 29, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15251955&GUID=9E3BF5D0-AED7-4057-A5A9-5CCE2A5096BD"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 1-29-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15252647&GUID=54B33542-D1A3-4B21-A78A-9C11D506A6D0"
+  },
+  {
+   "label": "Minutes of the Stated Meeting - January 29, 2026",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16093936&GUID=AC91E1E9-CC21-42B5-B8EC-59542D415A4E"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-01-29",
+   "body": "City Council",
+   "action": "Referred to Comm by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-01-29",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7866322&GUID=47DA5671-8CE3-44E4-8E3F-EAB67EC59A36"
+}

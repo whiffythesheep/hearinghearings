@@ -17,10 +17,17 @@
   "Carl Wilson",
   "Chris Banks",
   "Carmen N. De La Rosa",
+  "Crystal Hudson",
+  "Amanda C. Farías",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
  "attachments": [
+  {
+   "label": "Summary of Int. No. 934-A",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16203126&GUID=48A3424E-8714-41A5-BBE2-37CB5E56583C"
+  },
   {
    "label": "Summary of Int. No. 934",
    "kind": "Summary",
@@ -60,6 +67,11 @@
    "label": "Hearing Transcript 9/18/26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15973345&GUID=D1220514-0FB9-43E5-BBBD-3BEADEC14D5A"
+  },
+  {
+   "label": "Proposed Int. No. 934-A - 12/10/26",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16203124&GUID=90FB40AF-24DF-4593-8002-8BD26792905F"
   }
  ],
  "fiscal": {

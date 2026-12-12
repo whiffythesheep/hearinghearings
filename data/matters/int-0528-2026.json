@@ -1,0 +1,112 @@
+{
+ "file_number": "Int 0528-2026",
+ "slug": "int-0528-2026",
+ "legistar_id": "7879106",
+ "type": "Introduction",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to increasing the fines for the unlawful use of all-terrain vehicles and dirt bikes",
+ "status": "Laid Over in Committee",
+ "sponsors": [
+  "Carmen N. De La Rosa",
+  "Farah N. Louis",
+  "Lynn C. Schulman"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 528",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15286205&GUID=C3461B7F-D3A9-490E-AB56-332A3B527E85"
+  },
+  {
+   "label": "Int. No. 528",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15286208&GUID=6261104A-60D9-4375-B865-DC7FD5BCD29A"
+  },
+  {
+   "label": "February 12, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15729330&GUID=59A453E2-D028-4F51-BC87-21CD6E23A041"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 2-12-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15302381&GUID=BC63F766-690F-472B-8AC9-35A617E5A03E"
+  },
+  {
+   "label": "Minutes of the Stated Meeting - February 12, 2026",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16092168&GUID=4DF19B57-A05D-4216-958E-BA9DB91AA926"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16197194&GUID=30AB51BC-A9EB-4F7A-B59B-0B0834AFE1B4"
+  },
+  {
+   "label": "Committee Report 12/10/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16198459&GUID=43BCC2D2-F409-48E1-9F1B-C9622BAEE0CE"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16197194&GUID=30AB51BC-A9EB-4F7A-B59B-0B0834AFE1B4"
+ },
+ "history": [
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Public Safety",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Public Safety",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-02-12",
+   "body": "City Council",
+   "action": "Referred to Comm by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-02-12",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7879106&GUID=1E33212A-BDE3-4316-8ADA-C416BE6E2481"
+}

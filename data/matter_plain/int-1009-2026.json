@@ -1,7 +1,7 @@
 {
  "file_number": "Int 1009-2026",
- "title": "Law to require ticket-selling businesses, not sellers, to get licensed",
- "summary": "This bill would remove the requirement that individual ticket sellers working in public spaces be personally licensed, and instead require the businesses that employ or engage them to hold a ticket-selling business license from the Department of Consumer and Worker Protection. Violations by a ticket seller could affect the business's license, including denial or non-renewal in certain cases such as repeated unpaid fines or crimes connected to ticket sales. It would also raise the license fee from $45 annually to $90 for a two-year license and add related sight-seeing bus licensing provisions.",
+ "title": "Law to license ticket-selling businesses instead of individual sellers",
+ "summary": "This bill would eliminate the requirement that individual ticket sellers in public spaces obtain their own license and instead require the businesses that employ or engage them to be licensed by the Department of Consumer and Worker Protection. It would raise the license fee and make it biennial, and violations by a ticket seller could jeopardize the employing business's license. The change follows a 2026 Council investigation finding widespread unlicensed and deceptive ticket sales in Battery Park.",
  "model": "claude-sonnet-5",
- "input_hash": "481e2eea4048eaba"
+ "input_hash": "258d280ba58537ef"
 }

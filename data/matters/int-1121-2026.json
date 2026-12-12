@@ -4,7 +4,7 @@
  "legistar_id": "8281416",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to a program to support youth in entering education or obtaining employment after release from the custody of the administration for children’s services or criminal incarceration",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Kevin C. Riley",
   "Amanda C. Farías",
@@ -52,10 +52,105 @@
    "label": "Hearing Transcript - Stated Meeting 10-8-26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16091891&GUID=5C2D09A5-0EEB-42B5-9057-27AB64A489EA"
+  },
+  {
+   "label": "Proposed Int. No. 1121-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16202747&GUID=4764F164-4B86-486D-9CE7-61544BA0B0F1"
+  },
+  {
+   "label": "Committee Report 12/10/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16202752&GUID=3694F8B2-8FC3-4FF8-82FF-BFB05EF4EA42"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": null,
+  "net": null,
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Proposed Int. No. 1121-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16202747&GUID=4764F164-4B86-486D-9CE7-61544BA0B0F1"
+ },
  "history": [
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Children and Youth",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Children and Youth",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Children and Youth",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Children and Youth",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Civil Service and Labor",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Workforce Development",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Workforce Development",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Civil Service and Labor",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Civil Service and Labor",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Civil Service and Labor",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Workforce Development",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Workforce Development",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
   {
    "date": "2026-10-08",
    "body": "City Council",

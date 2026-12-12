@@ -93,6 +93,16 @@
    "label": "Hearing Testimony 12/3/26",
    "kind": "Hearing Testimony",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16183157&GUID=8D47C490-B75E-4F5C-A302-A642888AAFF9"
+  },
+  {
+   "label": "Hearing Transcript 12/3/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16197065&GUID=B4D67864-AEEE-4D6C-A1D1-32872F76A02D"
+  },
+  {
+   "label": "September 24, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210977&GUID=99238C01-A62F-4CB2-93FB-4188C1B17AD3"
   }
  ],
  "fiscal": {
@@ -118,6 +128,12 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16176802&GUID=69E4B6A1-78B0-4CED-BD40-9516A08C6950"
  },
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "Sent to Mayor by Council",
+   "result": ""
+  },
   {
    "date": "2026-12-03",
    "body": "City Council",

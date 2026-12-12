@@ -117,6 +117,11 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175221&GUID=F0E2D2F9-4BB8-4DAB-8547-9A88D0CD0B00"
   },
   {
+   "label": "Hearing Transcript 12/3/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16197130&GUID=E78A0515-76E6-4D64-A684-E1E536193F65"
+  },
+  {
    "label": "Committee Report - Stated Meeting",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16180024&GUID=3F2FC773-0DD5-474E-A159-F333EEF7EA8D"
@@ -137,6 +142,12 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175221&GUID=F0E2D2F9-4BB8-4DAB-8547-9A88D0CD0B00"
  },
  "history": [
+  {
+   "date": "2026-12-03",
+   "body": "City Council",
+   "action": "Sent to Mayor by Council",
+   "result": ""
+  },
   {
    "date": "2026-12-03",
    "body": "City Council",

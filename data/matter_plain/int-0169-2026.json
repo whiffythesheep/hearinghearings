@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 0169-2026",
+ "title": "Law to require app for city workers handling 311 requests",
+ "summary": "This bill would require the Department of Information Technology and Telecommunications to create a mobile app for city employees handling 311 service requests. The app would give workers the information needed to complete requests and mark them as done, within 180 days of the law taking effect. It includes privacy limits, barring access to device data, microphones, cameras and location features, and capping data retention at six months.",
+ "model": "claude-sonnet-5",
+ "input_hash": "e1ce09b18a1845cd"
+}

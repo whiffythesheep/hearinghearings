@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 0729-2026",
+ "title": "Law to require staffed self-checkout and 15-item limit",
+ "summary": "This bill would require pharmacies and large food retail stores offering self-service checkout to staff one employee for every three checkout kiosks and limit self-checkout purchases to 15 items. Stores that fail to comply would face civil penalties starting at $100 per employee per violation, rising up to $1,000 per employee per day if uncured. The Department of Consumer and Worker Protection would enforce the law, which takes effect one year after passage.",
+ "model": "claude-sonnet-5",
+ "input_hash": "13012558b829e215"
+}

@@ -1,0 +1,77 @@
+{
+ "event_id": "1468641",
+ "date": "2026-12-10",
+ "body": "Committee on Public Safety",
+ "location": "Council Chambers - City Hall Jointly with Committee on Transportation and Infrastructure.",
+ "agenda_status": "Final",
+ "minutes_status": "Final",
+ "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1468641&GUID=259321F3-2615-4206-B16E-9D2E46EB46EB&Search=",
+ "items": [
+  {
+   "file_number": "T2026-2833",
+   "type": "Oversight",
+   "name": "Oversight - Dangerous Misuse of Public Space: Teen Takeovers, Car Meetups, and Drag Racing.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8320656",
+   "legistar_guid": "C33D4F92-9DA2-44D7-8DBB-11375B58C1A3"
+  },
+  {
+   "file_number": "T2026-2833",
+   "type": "Oversight",
+   "name": "Oversight - Dangerous Misuse of Public Space: Teen Takeovers, Car Meetups, and Drag Racing.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Filed, by Committee",
+   "result": "",
+   "legistar_id": "8320656",
+   "legistar_guid": "C33D4F92-9DA2-44D7-8DBB-11375B58C1A3"
+  },
+  {
+   "file_number": "Int 0334-2026",
+   "type": "Introduction",
+   "name": "Resources for victims of motor vehicle collisions.",
+   "sponsor": "Mercedes Narcisse",
+   "agenda_note": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "7862411",
+   "legistar_guid": "D0BF66F9-CC89-4221-B084-A5F18DE83494"
+  },
+  {
+   "file_number": "Int 0334-2026",
+   "type": "Introduction",
+   "name": "Resources for victims of motor vehicle collisions.",
+   "sponsor": "Mercedes Narcisse",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
+   "result": "",
+   "legistar_id": "7862411",
+   "legistar_guid": "D0BF66F9-CC89-4221-B084-A5F18DE83494"
+  },
+  {
+   "file_number": "Int 0528-2026",
+   "type": "Introduction",
+   "name": "Increasing the fines for the unlawful use of all-terrain vehicles and dirt bikes.",
+   "sponsor": "Carmen N. De La Rosa",
+   "agenda_note": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "7879106",
+   "legistar_guid": "1E33212A-BDE3-4316-8ADA-C416BE6E2481"
+  },
+  {
+   "file_number": "Int 0528-2026",
+   "type": "Introduction",
+   "name": "Increasing the fines for the unlawful use of all-terrain vehicles and dirt bikes.",
+   "sponsor": "Carmen N. De La Rosa",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
+   "result": "",
+   "legistar_id": "7879106",
+   "legistar_guid": "1E33212A-BDE3-4316-8ADA-C416BE6E2481"
+  }
+ ]
+}

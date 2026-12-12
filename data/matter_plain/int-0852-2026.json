@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 0852-2026",
+ "title": "Law to flag unresolved 311 complaints",
+ "summary": "This bill would require NYC311 to note when an agency cannot act on a service request or complaint within 24 hours, and require agencies to tell 311 if they are unable to respond. It would also direct NYC311 to create protocols for agencies to provide proof of action once a complaint is resolved.",
+ "model": "claude-sonnet-5",
+ "input_hash": "3dfbe8997762538c"
+}

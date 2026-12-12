@@ -4,7 +4,7 @@
  "legistar_id": "8336574",
  "type": "Land Use Application",
  "title": "Application number C 260269 ZMK (150 Noll Street) submitted by Noll Street Realty USA LLC, pursuant to Sections 197-c and 201 of the New York City Charter for an amendment of the Zoning Map, Section No. 13b, establishing within an existing R6 District a C2-4 District, Borough of Brooklyn, Community District 4, Council District 34.",
- "status": "Introduced",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Kevin C. Riley"
  ],
@@ -14,6 +14,11 @@
    "label": "Calendar of the Zoning Subcommittee Meeting - December 8, 2026",
    "kind": "Other",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16178136&GUID=A8A54B84-C1B3-46DE-B2F7-E69534C4D3C2"
+  },
+  {
+   "label": "Appearance Cards - Zoning 12/8/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16203767&GUID=4A60BAA1-4728-4A57-93D8-B414DCF309A7"
   }
  ],
  "fiscal": null,
@@ -22,6 +27,18 @@
    "date": "2026-12-17",
    "body": "City Council",
    "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-08",
+   "body": "Subcommittee on Zoning and Franchises",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-08",
+   "body": "Subcommittee on Zoning and Franchises",
+   "action": "P-C Item Laid Over by Comm",
    "result": ""
   }
  ],

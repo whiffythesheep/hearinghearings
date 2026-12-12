@@ -1,0 +1,82 @@
+{
+ "file_number": "T2026-2945",
+ "slug": "t2026-2945",
+ "legistar_id": "8336356",
+ "type": "Introduction",
+ "title": "A Local Law to amend the New York city charter and the administrative code of the city of New York, in relation to the composition of the campaign finance board and the abolition of the voter assistance advisory committee",
+ "status": "Committee",
+ "sponsors": [
+  "Gale A. Brewer"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No.",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16177313&GUID=0266BE0E-7876-427B-83BB-BD465A5F6A0E"
+  },
+  {
+   "label": "Int. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16177314&GUID=160B8ECC-E57E-4CCA-8D15-B8A5E556A2E8"
+  },
+  {
+   "label": "Memorandum in Support",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16177317&GUID=B4AF0FAE-77A1-4556-958B-54F10573D01F"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16204471&GUID=20AE2554-16FB-4711-8244-C0F5FF8DE2DF"
+  },
+  {
+   "label": "Committee Report 12/11/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210325&GUID=84416836-7B6A-4617-BE7C-BBB8A7B86D39"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 8745,
+   "succeeding": 30000,
+   "full": 30000
+  },
+  "net": {
+   "effective": 8745,
+   "succeeding": 30000,
+   "full": 30000
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16204471&GUID=20AE2554-16FB-4711-8244-C0F5FF8DE2DF"
+ },
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Governmental Operations, State & Federal Legislation",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Governmental Operations, State & Federal Legislation",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8336356&GUID=29136AEC-6EEB-427C-B47F-A1445CCA85BA"
+}

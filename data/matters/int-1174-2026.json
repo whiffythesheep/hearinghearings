@@ -64,6 +64,16 @@
    "label": "Hearing Testimony 11/20/26",
    "kind": "Hearing Testimony",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16166094&GUID=0587FFB6-7397-4133-BFC0-0A0692770C36"
+  },
+  {
+   "label": "Appearance Cards 11/20/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16204472&GUID=3EBA7A84-BA9A-452F-9A2B-D4CA6F158184"
+  },
+  {
+   "label": "Hearing Transcript 11/20/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196714&GUID=043ABD53-8299-4E33-B49F-50378CF17BC5"
   }
  ],
  "fiscal": {
@@ -103,13 +113,13 @@
   },
   {
    "date": "2026-11-20",
-   "body": "Committee on Fire and Emergency Management",
+   "body": "Committee on Housing and Buildings",
    "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-11-20",
-   "body": "Committee on Housing and Buildings",
+   "body": "Committee on Fire and Emergency Management",
    "action": "Laid Over by Committee",
    "result": ""
   },

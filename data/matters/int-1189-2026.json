@@ -8,6 +8,7 @@
  "sponsors": [
   "James F. Gennaro",
   "Farah N. Louis",
+  "Virginia Maloney",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
@@ -41,6 +42,16 @@
    "label": "Hearing Testimony 11/20/26",
    "kind": "Hearing Testimony",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16166097&GUID=94C1CF5C-E28A-478B-BD9E-31A4965C964C"
+  },
+  {
+   "label": "Appearance Cards 11/20/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16204479&GUID=366891AE-EF93-4188-B650-E2703E4737D6"
+  },
+  {
+   "label": "Hearing Transcript 11/20/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196717&GUID=C4087EA8-AAF2-419B-B10D-447FB58D5A43"
   }
  ],
  "fiscal": {
@@ -80,13 +91,13 @@
   },
   {
    "date": "2026-11-20",
-   "body": "Committee on Fire and Emergency Management",
+   "body": "Committee on Housing and Buildings",
    "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-11-20",
-   "body": "Committee on Housing and Buildings",
+   "body": "Committee on Fire and Emergency Management",
    "action": "Laid Over by Committee",
    "result": ""
   },

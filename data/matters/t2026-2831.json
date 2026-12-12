@@ -4,11 +4,30 @@
  "legistar_id": "8318925",
  "type": "Oversight",
  "title": "Oversight - Examining Colleges' Responses to Sexual Assault.",
- "status": "Committee",
+ "status": "Filed",
  "sponsors": [],
  "by_request_of_mayor": false,
- "attachments": [],
+ "attachments": [
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196721&GUID=CF7F3822-47D7-4154-AB5D-A4F7832C2EFA"
+  }
+ ],
  "fiscal": null,
- "history": [],
+ "history": [
+  {
+   "date": "2026-12-08",
+   "body": "Committee on Higher Education",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-08",
+   "body": "Committee on Higher Education",
+   "action": "Filed, by Committee",
+   "result": ""
+  }
+ ],
  "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8318925&GUID=96DAE7F0-9E93-4ED8-8688-9E32A103CF20"
 }

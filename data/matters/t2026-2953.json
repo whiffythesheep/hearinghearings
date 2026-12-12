@@ -4,7 +4,7 @@
  "legistar_id": "8336660",
  "type": "Land Use Application",
  "title": "Application number N 260133 ZRK (364 Coney Island Avenue Rezoning) submitted by 364 Coney Island Avenue LLC, pursuant to Section 201 of the New York City Charter, for an amendment of the Zoning Resolution of the City of New York, amending APPENDIX F for the purpose of establishing a Mandatory Inclusionary Housing Area, Borough of Brooklyn, Community District 7, Council District 40.",
- "status": "Introduced",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Kevin C. Riley"
  ],
@@ -14,6 +14,11 @@
    "label": "Calendar of the Zoning Subcommittee Meeting - December 8, 2026",
    "kind": "Other",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16178140&GUID=78FCE8AA-37D9-4529-959B-0B24CFA7BF51"
+  },
+  {
+   "label": "Appearance Cards - Zoning 12/8/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16203787&GUID=76F858A3-8F23-46AA-A8AD-276A7363B4A6"
   }
  ],
  "fiscal": null,
@@ -22,6 +27,18 @@
    "date": "2026-12-17",
    "body": "City Council",
    "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-08",
+   "body": "Subcommittee on Zoning and Franchises",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-08",
+   "body": "Subcommittee on Zoning and Franchises",
+   "action": "P-C Item Laid Over by Comm",
    "result": ""
   }
  ],

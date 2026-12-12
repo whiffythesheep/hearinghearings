@@ -32,9 +32,40 @@
    "label": "Hearing Transcript - Stated Meeting 8-13-26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15969327&GUID=E1E9B503-40CC-489C-9F11-CF2C51B1199C"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16205686&GUID=F0C24B2C-DCCE-4161-8FBF-3C688A8810D3"
+  },
+  {
+   "label": "Committee Report 12/11/16",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210601&GUID=8659CA97-B63B-41F8-8667-8F22F1C4B55F"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16205686&GUID=F0C24B2C-DCCE-4161-8FBF-3C688A8810D3"
+ },
  "history": [
   {
    "date": "2026-08-13",

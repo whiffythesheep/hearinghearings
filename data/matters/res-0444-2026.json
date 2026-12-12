@@ -4,7 +4,7 @@
  "legistar_id": "7998391",
  "type": "Resolution",
  "title": "Resolution calling upon the New York State Legislature to pass, and the Governor to sign, S.10462/A.11315, in relation to requiring State University of New York and City University of New York institutions which offer a master of social work degree program to offer a maternal mental health elective course to students",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Linda Lee",
   "Farah N. Louis",
@@ -54,10 +54,39 @@
    "label": "Proposed Res. No. 444-A",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16150515&GUID=81B72D01-BFFD-4207-9A70-F4384A9AE02C"
+  },
+  {
+   "label": "Committee Report 12/9/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196742&GUID=F7C47204-F463-4E2A-A832-3AEB35FB496C"
   }
  ],
  "fiscal": null,
  "history": [
+  {
+   "date": "2026-12-09",
+   "body": "Committee on Mental Health and Substance Use",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-09",
+   "body": "Committee on Mental Health and Substance Use",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-09",
+   "body": "Committee on Mental Health and Substance Use",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-09",
+   "body": "Committee on Mental Health and Substance Use",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
   {
    "date": "2026-04-30",
    "body": "City Council",

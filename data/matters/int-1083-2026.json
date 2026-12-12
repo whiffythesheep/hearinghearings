@@ -57,6 +57,11 @@
    "label": "Hearing Transcript 10/27/26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16168393&GUID=0C00FA47-485D-463E-B58D-CE6149CB7BB5"
+  },
+  {
+   "label": "September 24, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210988&GUID=A6983BAB-DE72-4F43-A1CC-F6F3F87CCFB1"
   }
  ],
  "fiscal": {
@@ -82,12 +87,6 @@
   },
   {
    "date": "2026-10-27",
-   "body": "Committee on Public Housing",
-   "action": "Hearing Held by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-10-27",
    "body": "Committee on Aging",
    "action": "Laid Over by Committee",
    "result": ""
@@ -96,6 +95,12 @@
    "date": "2026-10-27",
    "body": "Committee on Public Housing",
    "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-10-27",
+   "body": "Committee on Public Housing",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

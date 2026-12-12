@@ -1,7 +1,7 @@
 {
  "file_number": "Int 1095-2026",
- "title": "Law to create a volunteer adopt-a-catch basin program",
- "summary": "This bill would require the Department of Environmental Protection to set up a citywide program letting volunteers adopt catch basins and clear debris from them monthly to help prevent street flooding. Volunteers would sign one-year agreements, get clearing instructions and a way to report problems. DEP would publish an annual report on the program starting September 17, 2027.",
+ "title": "Law to create a citywide adopt-a-catch basin volunteer program",
+ "summary": "This bill would require the Department of Environmental Protection to establish a citywide program allowing volunteers to adopt catch basins and clear debris from their grates at least once a month. DEP would set up an application and agreement process, provide instructions and a reporting tool, and publish an annual report on the program's locations and effect on flooding, starting September 17, 2027. The bill follows a 2025 pilot program in Greenpoint, Brooklyn, where 25 volunteers adopted over 90 catch basins in its first month.",
  "model": "claude-sonnet-5",
- "input_hash": "22942b694ab393d7"
+ "input_hash": "6bd539064afa3aee"
 }

@@ -4,7 +4,7 @@
  "body": "Subcommittee on Zoning and Franchises",
  "location": "250 Broadway - 8th Floor - Hearing Room 3",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1461286&GUID=A5886F0E-AC43-4072-AE08-DE430E6A96E7&Search=",
  "items": [
   {
@@ -13,7 +13,18 @@
    "name": "Zoning, Cozy Corner, Queens (D 2650082809 SWQ).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8317578",
+   "legistar_guid": "049CB133-60E2-4C6E-80F4-B646F7F7FEB7"
+  },
+  {
+   "file_number": "LU 0158-2026",
+   "type": "Land Use Application",
+   "name": "Zoning, Cozy Corner, Queens (D 2650082809 SWQ).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "Laid Over by Subcommittee",
    "result": "",
    "legistar_id": "8317578",
    "legistar_guid": "049CB133-60E2-4C6E-80F4-B646F7F7FEB7"
@@ -24,7 +35,18 @@
    "name": "Zoning, 150 Noll Street, Brooklyn (C 260269 ZMK).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336574",
+   "legistar_guid": "BDD01E60-F43D-4D13-9690-768AC7045574"
+  },
+  {
+   "file_number": "T2026-2949",
+   "type": "Land Use Application",
+   "name": "Zoning, 150 Noll Street, Brooklyn (C 260269 ZMK).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8336574",
    "legistar_guid": "BDD01E60-F43D-4D13-9690-768AC7045574"
@@ -35,7 +57,18 @@
    "name": "Zoning, 9818 Fort Hamilton Parkway Rezoning, Brooklyn (C 260115 ZMK).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336575",
+   "legistar_guid": "9631F865-EDBF-42E9-BE56-C8FD674148CF"
+  },
+  {
+   "file_number": "T2026-2950",
+   "type": "Land Use Application",
+   "name": "Zoning, 9818 Fort Hamilton Parkway Rezoning, Brooklyn (C 260115 ZMK).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8336575",
    "legistar_guid": "9631F865-EDBF-42E9-BE56-C8FD674148CF"
@@ -46,7 +79,18 @@
    "name": "Zoning, 9818 Fort Hamilton Parkway Rezoning, Brooklyn (N 260116 ZRK).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336658",
+   "legistar_guid": "882514E7-1B03-4B66-A54C-353963263873"
+  },
+  {
+   "file_number": "T2026-2951",
+   "type": "Land Use Application",
+   "name": "Zoning, 9818 Fort Hamilton Parkway Rezoning, Brooklyn (N 260116 ZRK).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8336658",
    "legistar_guid": "882514E7-1B03-4B66-A54C-353963263873"
@@ -57,7 +101,18 @@
    "name": "Zoning, 364 Coney Island Avenue Rezoning, Brooklyn (C 260132 ZMK).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336659",
+   "legistar_guid": "19792FFD-E755-44E7-812A-C96A8E45E4F5"
+  },
+  {
+   "file_number": "T2026-2952",
+   "type": "Land Use Application",
+   "name": "Zoning, 364 Coney Island Avenue Rezoning, Brooklyn (C 260132 ZMK).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8336659",
    "legistar_guid": "19792FFD-E755-44E7-812A-C96A8E45E4F5"
@@ -68,7 +123,18 @@
    "name": "Zoning, 364 Coney Island Avenue Rezoning, Brooklyn (N 260133 ZRK).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336660",
+   "legistar_guid": "D885DE3C-6B65-4773-B5EF-9D281DD92FF2"
+  },
+  {
+   "file_number": "T2026-2953",
+   "type": "Land Use Application",
+   "name": "Zoning, 364 Coney Island Avenue Rezoning, Brooklyn (N 260133 ZRK).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8336660",
    "legistar_guid": "D885DE3C-6B65-4773-B5EF-9D281DD92FF2"
@@ -76,10 +142,21 @@
   {
    "file_number": "T2026-2954",
    "type": "Land Use Application",
-   "name": "Zoning, 44-17 Greenpoint Avenue Rezoning, Queens (C 260348 ZMQ ).",
+   "name": "Zoning, 44-17 Greenpoint Avenue Rezoning, Queens (C 260348 ZMQ).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336661",
+   "legistar_guid": "C0E8653A-BB08-47DE-A2E5-50B0CBEFA1B2"
+  },
+  {
+   "file_number": "T2026-2954",
+   "type": "Land Use Application",
+   "name": "Zoning, 44-17 Greenpoint Avenue Rezoning, Queens (C 260348 ZMQ).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8336661",
    "legistar_guid": "C0E8653A-BB08-47DE-A2E5-50B0CBEFA1B2"
@@ -87,10 +164,21 @@
   {
    "file_number": "T2026-2955",
    "type": "Land Use Application",
-   "name": "Zoning, 44-17 Greenpoint Avenue Rezoning, Queens (N 260349 ZRQ ).",
+   "name": "Zoning, 44-17 Greenpoint Avenue Rezoning, Queens (N 260349 ZRQ).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336691",
+   "legistar_guid": "95852BA4-E7B2-4B46-9751-27375B356F23"
+  },
+  {
+   "file_number": "T2026-2955",
+   "type": "Land Use Application",
+   "name": "Zoning, 44-17 Greenpoint Avenue Rezoning, Queens (N 260349 ZRQ).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8336691",
    "legistar_guid": "95852BA4-E7B2-4B46-9751-27375B356F23"
@@ -98,10 +186,21 @@
   {
    "file_number": "T2026-2956",
    "type": "Land Use Application",
-   "name": "Zoning, 50-01 Queens Boulevard Rezoning, Queens ( C 260267 ZMQ).",
+   "name": "Zoning, 50-01 Queens Boulevard Rezoning, Queens (C 260267 ZMQ).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336692",
+   "legistar_guid": "B9270962-E20B-429E-BF74-A76F142411C3"
+  },
+  {
+   "file_number": "T2026-2956",
+   "type": "Land Use Application",
+   "name": "Zoning, 50-01 Queens Boulevard Rezoning, Queens (C 260267 ZMQ).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8336692",
    "legistar_guid": "B9270962-E20B-429E-BF74-A76F142411C3"
@@ -112,7 +211,18 @@
    "name": "Zoning, 50-01 Queens Boulevard Rezoning, Queens (N 260268 ZRQ).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336693",
+   "legistar_guid": "CBCC3CB9-F875-43A5-B69D-A4919A797045"
+  },
+  {
+   "file_number": "T2026-2957",
+   "type": "Land Use Application",
+   "name": "Zoning, 50-01 Queens Boulevard Rezoning, Queens (N 260268 ZRQ).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8336693",
    "legistar_guid": "CBCC3CB9-F875-43A5-B69D-A4919A797045"
@@ -120,10 +230,21 @@
   {
    "file_number": "T2026-2958",
    "type": "Land Use Application",
-   "name": "Zoning, 50-02 Queens Boulevard Rezoning, Queens (C 240316 ZMQ ).",
+   "name": "Zoning, 50-02 Queens Boulevard Rezoning, Queens (C 240316 ZMQ).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336723",
+   "legistar_guid": "5B18726E-50D4-47B2-8E45-07A902F396B3"
+  },
+  {
+   "file_number": "T2026-2958",
+   "type": "Land Use Application",
+   "name": "Zoning, 50-02 Queens Boulevard Rezoning, Queens (C 240316 ZMQ).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8336723",
    "legistar_guid": "5B18726E-50D4-47B2-8E45-07A902F396B3"
@@ -134,7 +255,18 @@
    "name": "Zoning, 50-02 Queens Boulevard Rezoning, Queens (N 240317 ZRQ).",
    "sponsor": "Kevin C. Riley",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8336724",
+   "legistar_guid": "E1A879A1-4AF1-4891-9F96-B9CD135DB874"
+  },
+  {
+   "file_number": "T2026-2959",
+   "type": "Land Use Application",
+   "name": "Zoning, 50-02 Queens Boulevard Rezoning, Queens (N 240317 ZRQ).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8336724",
    "legistar_guid": "E1A879A1-4AF1-4891-9F96-B9CD135DB874"

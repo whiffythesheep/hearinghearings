@@ -1,7 +1,7 @@
 {
  "file_number": "Int 1007-2026",
- "title": "Law to limit weight and backpack rules for grocery delivery workers",
- "summary": "This bill would stop third-party grocery delivery services from requiring delivery workers to carry more than 22 pounds of goods in a single trip. It would also bar these services from requiring workers to wear backpacks when delivering by bicycle, scooter or moped, and would prohibit retaliation against workers who exercise these rights. Violations could bring civil penalties and worker remedies, and the law would take effect 90 days after becoming law, applying only to agreements made afterward.",
+ "title": "Law to cap delivery weight and ban backpack rule for grocery couriers",
+ "summary": "This bill would stop third-party grocery delivery services from requiring delivery workers to carry more than 22 pounds of goods in a single trip or to wear a backpack when delivering by bicycle, scooter or moped. Workers could still choose to do either if they want. The bill bans retaliation against workers who assert these rights and sets civil penalties, plus a private right to sue, with the law taking effect 90 days after passage.",
  "model": "claude-sonnet-5",
- "input_hash": "8f495e6785ec3411"
+ "input_hash": "a9c4b302563c30d2"
 }

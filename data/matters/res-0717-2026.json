@@ -4,12 +4,14 @@
  "legistar_id": "8317571",
  "type": "Resolution",
  "title": "Resolution calling on the New York State Assembly to pass, and for the Governor to sign, A.9646A, whose companion bill S.9113A, has already been passed by the New York State Senate, to establish an insurance risk pool ensuring foster care agencies can obtain the required liability insurance to provide assistance with rapidly rising insurance costs, and, to update the State reimbursement rates to better reflect current insurance expenses, and to create the voluntary foster care agency insurance bridge fund",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Gale A. Brewer",
   "Althea V. Stevens",
   "Lincoln Restler",
-  "Nantasha M. Williams"
+  "Nantasha M. Williams",
+  "Mercedes Narcisse",
+  "Amanda C. Farías"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -22,10 +24,51 @@
    "label": "November 12, 2026 - Stated Meeting Agenda",
    "kind": "Agenda",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16151129&GUID=40E5E9D1-8FCF-4C9A-A941-44C2070E0638"
+  },
+  {
+   "label": "Committee Report 12/10/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16202753&GUID=9232ECF7-54C6-44D2-A4F8-190F07758C5B"
   }
  ],
  "fiscal": null,
  "history": [
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Civil Service and Labor",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Children and Youth",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Children and Youth",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Civil Service and Labor",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Workforce Development",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Workforce Development",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
   {
    "date": "2026-11-12",
    "body": "City Council",

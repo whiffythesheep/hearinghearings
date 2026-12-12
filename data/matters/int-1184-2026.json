@@ -8,6 +8,7 @@
  "sponsors": [
   "Joann Ariola",
   "Farah N. Louis",
+  "Virginia Maloney",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
@@ -41,6 +42,16 @@
    "label": "Hearing Testimony 11/20/26",
    "kind": "Hearing Testimony",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16166096&GUID=E3BD8793-2A6D-40AA-81AD-FEAC37A7EBE6"
+  },
+  {
+   "label": "Appearance Cards 11/20/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16204477&GUID=3DF8289D-87AF-4A2B-82D2-449438B94C10"
+  },
+  {
+   "label": "Hearing Transcript 11/20/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196716&GUID=ECC7654F-9C3E-4272-B368-81CAC2DA7E6A"
   }
  ],
  "fiscal": {
@@ -80,13 +91,13 @@
   },
   {
    "date": "2026-11-20",
-   "body": "Committee on Fire and Emergency Management",
+   "body": "Committee on Housing and Buildings",
    "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-11-20",
-   "body": "Committee on Housing and Buildings",
+   "body": "Committee on Fire and Emergency Management",
    "action": "Laid Over by Committee",
    "result": ""
   },

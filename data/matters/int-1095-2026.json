@@ -4,7 +4,7 @@
  "legistar_id": "8237421",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the department of environmental protection to establish an adopt-a-catch basin program",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Nantasha M. Williams",
   "Chi A. Ossé",
@@ -37,10 +37,58 @@
    "label": "Hearing Transcript - Stated Meeting 9-24-26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16127444&GUID=CBCE9A88-793B-49DD-A16F-41941397C8D5"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16202617&GUID=0D722CAF-F733-40FB-B637-64D49B3044AE"
+  },
+  {
+   "label": "Committee Report 12/10/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210607&GUID=EEA4DB42-37BE-4357-A50B-2EF57859448F"
+  },
+  {
+   "label": "September 24, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16211016&GUID=6327042F-09D8-4E22-8375-A1C5AF2B19B0"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16202617&GUID=0D722CAF-F733-40FB-B637-64D49B3044AE"
+ },
  "history": [
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Environmental Protection and Waterfronts",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Environmental Protection and Waterfronts",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
   {
    "date": "2026-09-24",
    "body": "City Council",

@@ -1,0 +1,65 @@
+{
+ "file_number": "T2026-2981",
+ "slug": "t2026-2981",
+ "legistar_id": "8344371",
+ "type": "Introduction",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to preventing deceptive statements made by prediction markets to promote the buying, selling, and trading of certain types of event contracts and providing an enforcement mechanism against such practices",
+ "status": "Introduced",
+ "sponsors": [
+  "Nantasha M. Williams"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No.",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196689&GUID=B4A7E109-2494-4123-812E-07CA714D808B"
+  },
+  {
+   "label": "Int. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196687&GUID=ABF22BA0-9FCD-46BC-BFF0-619993E10AB1"
+  },
+  {
+   "label": "Committee Report 12/14/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16211281&GUID=E51F9316-34B0-4062-AFD0-CEB4850C34BF"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16212064&GUID=298CBD2F-2468-4453-9F1E-93BDB977B2FA"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16212064&GUID=298CBD2F-2468-4453-9F1E-93BDB977B2FA"
+ },
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8344371&GUID=1F351011-A6D1-4C77-9E9D-6CB9B1ECB6E6"
+}

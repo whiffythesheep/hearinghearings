@@ -8,7 +8,8 @@
  "sponsors": [
   "Christopher Marte",
   "Harvey D. Epstein",
-  "Lynn C. Schulman"
+  "Lynn C. Schulman",
+  "Gale A. Brewer"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -36,9 +37,40 @@
    "label": "Hearing Transcript - Stated Meeting 8-13-26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15969329&GUID=04F82EDD-1F0F-4FB3-BBD5-2B704FB21105"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16205687&GUID=9B3F9EAF-E34A-4C59-AD11-B0D0A7AB5D5E"
+  },
+  {
+   "label": "Committee Report 12/11/16",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210602&GUID=10190E4C-2780-40B2-8438-3E05FC6D8B7F"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16205687&GUID=9B3F9EAF-E34A-4C59-AD11-B0D0A7AB5D5E"
+ },
  "history": [
   {
    "date": "2026-08-13",

@@ -21,12 +21,18 @@
   "Lincoln Restler",
   "Chris Banks",
   "Carmen N. De La Rosa",
+  "Amanda C. Farías",
   "Frank Morano",
   "Joann Ariola",
   "Public Advocate Jumaane Williams"
  ],
  "by_request_of_mayor": false,
  "attachments": [
+  {
+   "label": "Summary of Int. No. 1010-A",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16203131&GUID=A5C6D088-BB1F-4822-A9F9-1DFF6A2B7B38"
+  },
   {
    "label": "Summary of Int. No. 1010",
    "kind": "Summary",
@@ -66,6 +72,11 @@
    "label": "Hearing Transcript 9/18/26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15973371&GUID=685032FF-D6B0-42B6-924B-6AF17A9B4BBD"
+  },
+  {
+   "label": "Proposed Int. No. 1010-A - 12/10/26",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16203130&GUID=A6899B1E-1A8C-4D2B-9000-5CDAD94A2BDC"
   }
  ],
  "fiscal": {
@@ -105,14 +116,14 @@
   },
   {
    "date": "2026-09-18",
-   "body": "Committee on Aging",
-   "action": "Hearing Held by Committee",
+   "body": "Committee on Disabilities",
+   "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-09-18",
-   "body": "Committee on Disabilities",
-   "action": "Laid Over by Committee",
+   "body": "Committee on Aging",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

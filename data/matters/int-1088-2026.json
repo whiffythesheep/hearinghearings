@@ -20,6 +20,7 @@
   "Linda Lee",
   "Carmen N. De La Rosa",
   "Nantasha M. Williams",
+  "Phil Wong",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
@@ -78,6 +79,11 @@
    "label": "Proposed Int. No. 1088-A - 11/25/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16166203&GUID=F972DDAB-F833-4066-AC6F-8BDB5FA18980"
+  },
+  {
+   "label": "September 24, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210994&GUID=F8146794-AA89-4FB7-87B3-11BFAB843DB5"
   }
  ],
  "fiscal": {
@@ -135,14 +141,14 @@
   },
   {
    "date": "2026-09-18",
-   "body": "Committee on Aging",
-   "action": "P-C Item Laid Over by Comm",
+   "body": "Committee on Disabilities",
+   "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-09-18",
-   "body": "Committee on Disabilities",
-   "action": "Laid Over by Committee",
+   "body": "Committee on Aging",
+   "action": "P-C Item Laid Over by Comm",
    "result": ""
   },
   {

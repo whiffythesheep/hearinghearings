@@ -4,7 +4,7 @@
  "legistar_id": "8034434",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to waiving permit fees for mobile food unit commissaries that reserve space for veteran vendors",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Frank Morano",
   "Farah N. Louis",
@@ -48,6 +48,11 @@
    "label": "Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16191909&GUID=32D5BA68-28E2-4104-BCBC-CC98D377E242"
+  },
+  {
+   "label": "Committee Report 12/9/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196728&GUID=636C6BE1-AF12-44A6-BFC2-3116D16D8899"
   }
  ],
  "fiscal": {
@@ -73,6 +78,30 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16191909&GUID=32D5BA68-28E2-4104-BCBC-CC98D377E242"
  },
  "history": [
+  {
+   "date": "2026-12-09",
+   "body": "Committee on Veterans",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-09",
+   "body": "Committee on Veterans",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-09",
+   "body": "Committee on Small Business",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-09",
+   "body": "Committee on Small Business",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
   {
    "date": "2026-06-02",
    "body": "City Council",

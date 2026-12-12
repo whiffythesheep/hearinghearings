@@ -1,0 +1,112 @@
+{
+ "file_number": "Int 0334-2026",
+ "slug": "int-0334-2026",
+ "legistar_id": "7862411",
+ "type": "Introduction",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to resources for victims of motor vehicle collisions",
+ "status": "Laid Over in Committee",
+ "sponsors": [
+  "Mercedes Narcisse",
+  "Farah N. Louis",
+  "Lynn C. Schulman"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 334",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15255851&GUID=4306CE4B-7B58-45FD-B191-DB373B4F23E5"
+  },
+  {
+   "label": "Int. No. 334",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15255853&GUID=EB4A638C-8C84-4D06-A05A-87661070493C"
+  },
+  {
+   "label": "January 29, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15251758&GUID=8AE90A5C-D9E5-4BFC-A531-0E2D9ECEEE5C"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 1-29-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15252450&GUID=6ED6D16E-5873-4F33-946D-862C56B890FE"
+  },
+  {
+   "label": "Minutes of the Stated Meeting - January 29, 2026",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16093735&GUID=CCF775C3-8577-4B58-ADBD-A2941EF64DF8"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16197178&GUID=366FB243-47C1-4D46-A0E4-86F835F0081A"
+  },
+  {
+   "label": "Committee Report 12/10/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16198458&GUID=6DD7A96F-A2AC-418A-B26A-38484EEE8E9D"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16197178&GUID=366FB243-47C1-4D46-A0E4-86F835F0081A"
+ },
+ "history": [
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Public Safety",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Public Safety",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-01-29",
+   "body": "City Council",
+   "action": "Referred to Comm by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-01-29",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7862411&GUID=D0BF66F9-CC89-4221-B084-A5F18DE83494"
+}

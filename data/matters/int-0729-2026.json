@@ -1,0 +1,116 @@
+{
+ "file_number": "Int 0729-2026",
+ "slug": "int-0729-2026",
+ "legistar_id": "7944739",
+ "type": "Introduction",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring pharmacies and food retail stores to staff self-service checkout areas and impose a 15-item maximum for self-service checkout purchases to help combat retail theft",
+ "status": "Committee",
+ "sponsors": [
+  "Amanda C. Farías",
+  "Gale A. Brewer",
+  "Harvey D. Epstein",
+  "Shirley Aldebol",
+  "Tiffany L. Cabán",
+  "Shanel Thomas-Henry",
+  "Shahana K. Hanif",
+  "Jennifer Gutiérrez",
+  "Althea V. Stevens",
+  "Nantasha M. Williams",
+  "Oswald J. Feliz",
+  "Carl Wilson",
+  "Shekar Krishnan",
+  "Sandy Nurse",
+  "Carmen N. De La Rosa",
+  "Kevin C. Riley",
+  "Phil Wong",
+  "Mercedes Narcisse",
+  "Susan Zhuang",
+  "Rita C. Joseph",
+  "Kayla Santosuosso",
+  "Christopher Marte",
+  "Chi A. Ossé",
+  "Justin E. Sanchez",
+  "James F. Gennaro",
+  "Crystal Hudson",
+  "Lynn C. Schulman",
+  "Chris Banks",
+  "Elsie Encarnación",
+  "Alexa Avilés",
+  "Frank Morano"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 729",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15303673&GUID=C09EB6CF-78DF-4238-B06D-7A0CB3111C22"
+  },
+  {
+   "label": "Int. No. 729",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15303674&GUID=8040CB6A-89A3-4495-AC20-2821DAB595FC"
+  },
+  {
+   "label": "March 10, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15304949&GUID=BF1020EF-4B44-4C64-89D6-D79CEAE6449A"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 3-10-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15433201&GUID=589A555A-0587-4010-A2B2-2409654C7780"
+  },
+  {
+   "label": "Memorandum in Support",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15548850&GUID=2E452E24-6117-46EE-BAA0-BB7E636650D9"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16205561&GUID=0CB34D17-B431-478D-A596-9890A74D90B3"
+  },
+  {
+   "label": "Committee Report 12/11/16",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210600&GUID=D35DB5CF-5E5E-42C2-A0DC-CA1730BD1021"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2028",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16205561&GUID=0CB34D17-B431-478D-A596-9890A74D90B3"
+ },
+ "history": [
+  {
+   "date": "2026-03-10",
+   "body": "City Council",
+   "action": "Referred to Comm by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-03-10",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7944739&GUID=319FB1CA-3233-4F79-992F-E554E2D8D38A"
+}

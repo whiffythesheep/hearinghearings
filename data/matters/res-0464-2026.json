@@ -28,6 +28,7 @@
   "Jennifer Gutiérrez",
   "Kayla Santosuosso",
   "Carmen N. De La Rosa",
+  "Phil Wong",
   "Frank Morano",
   "Public Advocate Jumaane Williams"
  ],
@@ -57,6 +58,11 @@
    "label": "Hearing Testimony 10/27/26",
    "kind": "Hearing Testimony",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16118367&GUID=5032FBF2-4F65-40B6-ACBF-F53641E077BE"
+  },
+  {
+   "label": "Hearing Transcript 10/27/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16200113&GUID=9F241F97-4587-46B7-865C-ECF2EED4C96C"
   }
  ],
  "fiscal": null,

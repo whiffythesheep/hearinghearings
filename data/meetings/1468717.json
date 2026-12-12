@@ -1,0 +1,55 @@
+{
+ "event_id": "1468717",
+ "date": "2026-12-14",
+ "body": "Committee on Consumer and Worker Protection",
+ "location": "Council Chambers - City Hall Jointly with the Committee on Oversight and Investigations.",
+ "agenda_status": "Final",
+ "minutes_status": "Draft",
+ "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1468717&GUID=913CBF56-6A2A-43B0-A7CD-8D9EF9BCAEA2&Search=",
+ "items": [
+  {
+   "file_number": "T2026-2915",
+   "type": "Oversight",
+   "name": "Oversight - The Costs of Prediction Markets.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8329890",
+   "legistar_guid": "E91634F5-269E-4686-963D-43AB231E9BAC"
+  },
+  {
+   "file_number": "T2026-2976",
+   "type": "Introduction",
+   "name": "A public awareness and education campaign on prediction market trading addiction, and to repeal such local law upon the expiration thereof.",
+   "sponsor": "Virginia Maloney",
+   "agenda_note": "Preconsidered",
+   "action": "",
+   "result": "",
+   "legistar_id": "8344369",
+   "legistar_guid": "76779E6D-849F-42D6-ADDF-5650B38B9C52"
+  },
+  {
+   "file_number": "T2026-2977",
+   "type": "Introduction",
+   "name": "Requiring the department of health and mental hygiene to study the disparate impacts of prediction market trading.",
+   "sponsor": "Shanel Thomas-Henry",
+   "agenda_note": "Preconsidered",
+   "action": "",
+   "result": "",
+   "legistar_id": "8344370",
+   "legistar_guid": "03A48C4D-6952-45BB-94AD-D6FC3DC9D937"
+  },
+  {
+   "file_number": "T2026-2981",
+   "type": "Introduction",
+   "name": "Preventing deceptive statements made by prediction markets to promote the buying, selling, and trading of certain types of event contracts and providing an enforcement mechanism against such practices.",
+   "sponsor": "Nantasha M. Williams",
+   "agenda_note": "Preconsidered",
+   "action": "",
+   "result": "",
+   "legistar_id": "8344371",
+   "legistar_guid": "1F351011-A6D1-4C77-9E9D-6CB9B1ECB6E6"
+  }
+ ]
+}

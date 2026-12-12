@@ -1,7 +1,7 @@
 {
  "file_number": "Int 1121-2026",
- "title": "Law to help youth find jobs or schooling after detention",
- "summary": "This bill would require the Mayor's Office of Criminal Justice to create a program helping young people ages 13 to 24 find education or employment after leaving custody of the Administration for Children's Services or incarceration. The office would try to enroll eligible youth before release, coordinate with city agencies to track outcomes, and report annually to the Council on the program's enrollment and effectiveness.",
+ "title": "Law to help system-involved youth find jobs or school",
+ "summary": "This bill would require the Mayor's Office of Criminal Justice to create a program helping young people ages 13 to 24 find education or employment after leaving custody of the Administration for Children's Services or incarceration. The office would try to enroll eligible youth while they are still in custody, coordinate with the Department of Correction and ACS to track outcomes, and report annually to the Council on the program's enrollment and effectiveness starting each January 1. The law would take effect 180 days after enactment.",
  "model": "claude-sonnet-5",
- "input_hash": "b46d97942aeb7e41"
+ "input_hash": "3bf93bb0dbfd148f"
 }

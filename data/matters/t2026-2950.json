@@ -4,7 +4,7 @@
  "legistar_id": "8336575",
  "type": "Land Use Application",
  "title": "Application number C 260115 ZMK (9818 Fort Hamilton Parkway Rezoning) submitted by Bay Ridge Community Development Center Inc., pursuant to Sections 197-c and 201 of the New York City Charter for an amendment of the Zoning Map, Section No. 22b, changing from an R4B District to an R6A District, Borough of Brooklyn, Community District 10, Council District 47.",
- "status": "Introduced",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Kevin C. Riley"
  ],
@@ -14,6 +14,11 @@
    "label": "Calendar of the Zoning Subcommittee Meeting - December 8, 2026",
    "kind": "Other",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16178137&GUID=4735605F-067E-49E5-A143-F42504DFC292"
+  },
+  {
+   "label": "Appearance Cards - Zoning 12/8/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16203772&GUID=28AD3300-F83C-489B-982B-AC1359FA1C88"
   }
  ],
  "fiscal": null,
@@ -22,6 +27,18 @@
    "date": "2026-12-17",
    "body": "City Council",
    "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-08",
+   "body": "Subcommittee on Zoning and Franchises",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-08",
+   "body": "Subcommittee on Zoning and Franchises",
+   "action": "P-C Item Laid Over by Comm",
    "result": ""
   }
  ],

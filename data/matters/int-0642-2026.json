@@ -1,0 +1,100 @@
+{
+ "file_number": "Int 0642-2026",
+ "slug": "int-0642-2026",
+ "legistar_id": "7879396",
+ "type": "Introduction",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the campaign finance board to promulgate rules for candidate disclosure responses",
+ "status": "Laid Over in Committee",
+ "sponsors": [
+  "Lincoln Restler",
+  "Gale A. Brewer",
+  "Farah N. Louis"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 642",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15292900&GUID=1646A556-7F32-4333-8633-701BAE9BBA3B"
+  },
+  {
+   "label": "Int. No. 642",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15299064&GUID=30972919-1BB2-46D1-8E11-22EAEF34AAF6"
+  },
+  {
+   "label": "February 12, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15729580&GUID=2076A9AB-CCDC-41B8-B5EC-7D670036C15E"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 2-12-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15302578&GUID=9834A81B-FB40-4806-8B02-2318D40E57FF"
+  },
+  {
+   "label": "Minutes of the Stated Meeting - February 12, 2026",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16092381&GUID=55D27C5B-A6E7-4EDC-A69C-8F5599328C5B"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16204450&GUID=C8E2B257-C273-451C-B515-DE4C6B2D59BF"
+  },
+  {
+   "label": "Committee Report 12/11/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210324&GUID=CC974C1A-0060-4230-9281-E6D2ABBDC2C8"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16204450&GUID=C8E2B257-C273-451C-B515-DE4C6B2D59BF"
+ },
+ "history": [
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Governmental Operations, State & Federal Legislation",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Governmental Operations, State & Federal Legislation",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-02-12",
+   "body": "City Council",
+   "action": "Referred to Comm by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-02-12",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=7879396&GUID=C7A7F3C0-7EAB-4E77-87DD-33A94345D74A"
+}

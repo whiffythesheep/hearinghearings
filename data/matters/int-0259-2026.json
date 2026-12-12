@@ -76,6 +76,11 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16109922&GUID=B2B28724-2FDC-40E9-AD6D-83EA9E5FEA6F"
   },
   {
+   "label": "Hearing Transcript 10/20/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196699&GUID=7331CD49-D1CF-4519-A555-485D81EBCED6"
+  },
+  {
    "label": "Proposed Int. No. 259-A - 11/10/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16132350&GUID=90A9AB21-BFEF-411F-82B3-900A7B6398C6"
@@ -174,13 +179,13 @@
   },
   {
    "date": "2026-10-20",
-   "body": "Committee on Higher Education",
+   "body": "Committee on Education",
    "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-10-20",
-   "body": "Committee on Education",
+   "body": "Committee on Higher Education",
    "action": "Laid Over by Committee",
    "result": ""
   },
