@@ -1,0 +1,7 @@
+{
+ "file_number": "T2026-2999",
+ "title": "Resolution urging Congress to require human review of AI insurance denials",
+ "summary": "This resolution calls on the U.S. Congress to pass and the President to sign H.R. 11193, the Patients Before Algorithms Act, which would require a human to review any health insurance prior authorization denial initially generated or assisted by artificial intelligence. It would also require insurers to notify patients and providers whenever AI is used to review a claim, whether approved or denied. The resolution cites survey data showing most health insurers use AI and that many fail to disclose its use or monitor it for bias.",
+ "model": "claude-sonnet-5",
+ "input_hash": "52091aed2d6386a1"
+}

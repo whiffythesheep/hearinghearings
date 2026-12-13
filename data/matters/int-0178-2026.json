@@ -4,7 +4,9 @@
  "legistar_id": "7865498",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to providing support for the conversion of buildings to a residential use",
- "status": "Enacted (Mayor's Desk for Signature)",
+ "status": "Enacted",
+ "law_number": "2026/173",
+ "enactment_date": "2026-12-12",
  "sponsors": [
   "Harvey D. Epstein",
   "Farah N. Louis",
@@ -138,6 +140,12 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16129611&GUID=6BABA8B8-D5F4-4015-BB50-83E34E92D066"
  },
  "history": [
+  {
+   "date": "2026-12-12",
+   "body": "Administration",
+   "action": "City Charter Rule Adopted",
+   "result": ""
+  },
   {
    "date": "2026-11-12",
    "body": "City Council",

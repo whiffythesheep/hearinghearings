@@ -4,7 +4,9 @@
  "legistar_id": "8206845",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to the alternative exemption for permanently and totally disabled veterans",
- "status": "Enacted (Mayor's Desk for Signature)",
+ "status": "Enacted",
+ "law_number": "2026/178",
+ "enactment_date": "2026-12-12",
  "sponsors": [
   "Frank Morano",
   "Phil Wong",
@@ -149,6 +151,12 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16133394&GUID=BE0B9434-482B-4CBF-829E-29CA1D87CB0E"
  },
  "history": [
+  {
+   "date": "2026-12-12",
+   "body": "Administration",
+   "action": "City Charter Rule Adopted",
+   "result": ""
+  },
   {
    "date": "2026-11-12",
    "body": "City Council",
