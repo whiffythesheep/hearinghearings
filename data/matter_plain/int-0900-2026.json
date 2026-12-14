@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 0900-2026",
+ "title": "Law to require faster payment of undisputed city invoices",
+ "summary": "This bill would require city agencies to notify contractors in writing within ten business days if any part of an invoice is disputed or lacks proper documentation. Agencies would still have to pay the undisputed portion of an invoice by its required payment date. The law would take effect 180 days after being signed.",
+ "model": "claude-sonnet-5",
+ "input_hash": "d66a2d28a86b8a27"
+}

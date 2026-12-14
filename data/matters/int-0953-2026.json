@@ -157,6 +157,12 @@
   {
    "date": "2026-12-03",
    "body": "Committee on Health",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-03",
+   "body": "Committee on Health",
    "action": "Amendment Proposed by Comm",
    "result": ""
   },
@@ -164,12 +170,6 @@
    "date": "2026-12-03",
    "body": "Committee on Health",
    "action": "Amended by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-03",
-   "body": "Committee on Health",
-   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

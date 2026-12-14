@@ -1,0 +1,77 @@
+{
+ "event_id": "1465729",
+ "date": "2026-12-16",
+ "body": "Committee on Contracts",
+ "location": "250 Broadway - 8th Floor - Hearing Room 1",
+ "agenda_status": "Final",
+ "minutes_status": "Draft",
+ "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1465729&GUID=DE77A841-A3BE-4B9A-9FB7-E3E027209A11&Search=",
+ "items": [
+  {
+   "file_number": "Int 0516-2026",
+   "type": "Introduction",
+   "name": "Creating uniform contract and invoice templates for all city agencies.",
+   "sponsor": "Gale A. Brewer",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "7879092",
+   "legistar_guid": "902D7A13-B5F1-48D5-A78D-1160386C6656"
+  },
+  {
+   "file_number": "Int 0900-2026",
+   "type": "Introduction",
+   "name": "Requiring payment of undisputed invoice amounts under city contracts.",
+   "sponsor": "Linda Lee",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8027966",
+   "legistar_guid": "CC1DA1A8-E719-43C0-A6FD-33771D0730F8"
+  },
+  {
+   "file_number": "Int 0901-2026",
+   "type": "Introduction",
+   "name": "Payment of invoices during pending contract modifications on human services contracts.",
+   "sponsor": "Linda Lee",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8027979",
+   "legistar_guid": "2D1837A0-04A7-4BAC-BAF0-22E3B43D8FEA"
+  },
+  {
+   "file_number": "Int 1045-2026",
+   "type": "Introduction",
+   "name": "Requiring alternative invoicing methods during invoicing disruptions.",
+   "sponsor": "Linda Lee",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8206812",
+   "legistar_guid": "1BCEE585-0A48-4D4D-80BD-3855E99815EC"
+  },
+  {
+   "file_number": "Int 1047-2026",
+   "type": "Introduction",
+   "name": "Establishing budget-readiness and invoiceability standards for human services contracts.",
+   "sponsor": "Linda Lee",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8206813",
+   "legistar_guid": "CABCB9CF-2C91-47E3-A290-53DF1D3841F6"
+  },
+  {
+   "file_number": "Int 1053-2026",
+   "type": "Introduction",
+   "name": "Development of model procurement staffing plans for human services agencies and a report on feedback from human services agencies about such plans.",
+   "sponsor": "Lincoln Restler",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8206855",
+   "legistar_guid": "0BF644E4-B4AD-4C23-AA81-B9C7433EB949"
+  }
+ ]
+}
