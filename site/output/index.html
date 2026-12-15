@@ -211,7 +211,7 @@
         <input type="search" id="hearing-search" class="hearing-controls__search bevel-in"
                placeholder="search" autocomplete="off">
         <span class="hearing-controls__status">
-            <span id="hearing-count" aria-live="polite">Showing 234 of 234</span>
+            <span id="hearing-count" aria-live="polite">Showing 235 of 235</span>
             <button type="button" id="hearing-clear" class="hearing-controls__clear-link" hidden><span aria-hidden="true">×</span> Clear</button>
         </span>
     </header>
@@ -687,6 +687,22 @@
                     </time>
                     <span class="hearing-row__committee">Committee on Hospitals</span>
                     <span class="hearing-row__title">Hearing on the Maimonides and NYC Health + Hospitals merger</span>
+                </a>
+            </li>
+        
+            <li class="hearing-row"
+                data-committees='["Committee on Education"]'
+                data-title="School Construction Authority"
+                data-month="2026-12"
+                data-kind="Hearing"
+                data-slug="committee-on-education-school-construction-authority-2026-12-14"
+                data-items="T2026-2888 Hearing on the School Construction Authority">
+                <a href="/hearings/committee-on-education-school-construction-authority-2026-12-14/">
+                    <time class="hearing-row__date" datetime="2026-12-14">
+                        December 14, 2026
+                    </time>
+                    <span class="hearing-row__committee">Committee on Education</span>
+                    <span class="hearing-row__title">School Construction Authority</span>
                 </a>
             </li>
         
@@ -4382,7 +4398,7 @@
 <script>
     (function () {
         var PAGE_SIZE = 20;
-        var totalHearings = 234;
+        var totalHearings = 235;
         var searchInput = document.getElementById('hearing-search');
         var clearBtn = document.getElementById('hearing-clear');
         var countEl = document.getElementById('hearing-count');
