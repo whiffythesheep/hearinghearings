@@ -4,7 +4,7 @@
  "legistar_id": "8344371",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to preventing deceptive statements made by prediction markets to promote the buying, selling, and trading of certain types of event contracts and providing an enforcement mechanism against such practices",
- "status": "Introduced",
+ "status": "Committee",
  "sponsors": [
   "Nantasha M. Williams"
  ],
@@ -23,12 +23,17 @@
   {
    "label": "Committee Report 12/14/26",
    "kind": "Committee Report",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16211281&GUID=E51F9316-34B0-4062-AFD0-CEB4850C34BF"
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214594&GUID=5299FF32-9A70-4638-94F4-781E36DC6ED8"
   },
   {
    "label": "Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16212064&GUID=298CBD2F-2468-4453-9F1E-93BDB977B2FA"
+  },
+  {
+   "label": "Exhibit: OID Report",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214662&GUID=6B81B171-FB84-4CD5-B646-0BA416990F45"
   }
  ],
  "fiscal": {
@@ -58,6 +63,30 @@
    "date": "2026-12-17",
    "body": "City Council",
    "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Oversight and Investigations",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Oversight and Investigations",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "P-C Item Laid Over by Comm",
    "result": ""
   }
  ],

@@ -4,7 +4,7 @@
  "legistar_id": "7861906",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to creating a mobile application to support the efficient handling of 311 service requests by city employees",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Eric Dinowitz",
   "Farah N. Louis",
@@ -42,10 +42,45 @@
    "label": "Minutes of the Stated Meeting - January 29, 2026",
    "kind": "Other",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16093517&GUID=BB9068CA-7F51-4C5E-84A9-7AD7A0736F84"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16215694&GUID=DC2AF6BC-94AC-40DC-9E71-CE46836172DA"
+  },
+  {
+   "label": "Committee Report 12/15/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216318&GUID=860F27BD-0DF0-4BEC-9A43-E888936A195E"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": null,
+  "net": null,
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16215694&GUID=DC2AF6BC-94AC-40DC-9E71-CE46836172DA"
+ },
  "history": [
+  {
+   "date": "2026-12-15",
+   "body": "Committee on Technology",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-15",
+   "body": "Committee on Technology",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
   {
    "date": "2026-01-29",
    "body": "City Council",

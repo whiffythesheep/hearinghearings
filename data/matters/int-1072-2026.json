@@ -10,7 +10,8 @@
   "Farah N. Louis",
   "Linda Lee",
   "Carmen N. De La Rosa",
-  "Nantasha M. Williams"
+  "Nantasha M. Williams",
+  "Amanda C. Farías"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -73,6 +74,11 @@
    "label": "September 24, 2026 - Stated Meeting Agenda",
    "kind": "Agenda",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210967&GUID=9D6DE867-CA94-42F9-93A3-6CA585018520"
+  },
+  {
+   "label": "Proposed Int. No. 1072-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216539&GUID=A2F7BD11-E878-453B-AFF3-82EB942FB635"
   }
  ],
  "fiscal": {
@@ -94,8 +100,8 @@
   "effective_fy": "2027",
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15859222&GUID=731AEB7B-4645-413D-849E-11660C5FA20C"
+  "label": "Proposed Int. No. 1072-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216539&GUID=A2F7BD11-E878-453B-AFF3-82EB942FB635"
  },
  "history": [
   {

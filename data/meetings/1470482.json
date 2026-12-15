@@ -4,7 +4,7 @@
  "body": "Committee on Technology",
  "location": "250 Broadway - 8th Floor - Hearing Room 2",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1470482&GUID=30CBBCA5-B480-4B50-89DC-0C51FF5B1AC6&Search=",
  "items": [
   {
@@ -13,7 +13,18 @@
    "name": "Adding a 311 complaint category for dog runs.",
    "sponsor": "Carmen N. De La Rosa",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "7861853",
+   "legistar_guid": "4C7B821E-3C04-4AA5-966A-02E0DDF201A2"
+  },
+  {
+   "file_number": "Int 0162-2026",
+   "type": "Introduction",
+   "name": "Adding a 311 complaint category for dog runs.",
+   "sponsor": "Carmen N. De La Rosa",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "7861853",
    "legistar_guid": "4C7B821E-3C04-4AA5-966A-02E0DDF201A2"
@@ -24,7 +35,18 @@
    "name": "Creating a mobile application to support the efficient handling of 311 service requests by city employees.",
    "sponsor": "Eric Dinowitz",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "7861906",
+   "legistar_guid": "0CFB1D30-4C9C-4466-BB5C-66599D244D83"
+  },
+  {
+   "file_number": "Int 0169-2026",
+   "type": "Introduction",
+   "name": "Creating a mobile application to support the efficient handling of 311 service requests by city employees.",
+   "sponsor": "Eric Dinowitz",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "7861906",
    "legistar_guid": "0CFB1D30-4C9C-4466-BB5C-66599D244D83"
@@ -35,7 +57,18 @@
    "name": "Requiring the 311 customer service center to provide live chat functionality.",
    "sponsor": "Eric Dinowitz",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "7861907",
+   "legistar_guid": "F8E5A306-0C40-4BFA-832B-B5DF119F44F2"
+  },
+  {
+   "file_number": "Int 0170-2026",
+   "type": "Introduction",
+   "name": "Requiring the 311 customer service center to provide live chat functionality.",
+   "sponsor": "Eric Dinowitz",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "7861907",
    "legistar_guid": "F8E5A306-0C40-4BFA-832B-B5DF119F44F2"
@@ -46,7 +79,18 @@
    "name": "Requiring human translation of the 311 app.",
    "sponsor": "Sandra Ung",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "7866322",
+   "legistar_guid": "47DA5671-8CE3-44E4-8E3F-EAB67EC59A36"
+  },
+  {
+   "file_number": "Int 0487-2026",
+   "type": "Introduction",
+   "name": "Requiring human translation of the 311 app.",
+   "sponsor": "Sandra Ung",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "7866322",
    "legistar_guid": "47DA5671-8CE3-44E4-8E3F-EAB67EC59A36"
@@ -57,7 +101,18 @@
    "name": "A top-level domain name requirement for websites maintained by city agencies.",
    "sponsor": "Yusef Salaam",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "7927448",
+   "legistar_guid": "1717A570-2C16-444F-877B-E07D1CA3F5D3"
+  },
+  {
+   "file_number": "Int 0720-2026",
+   "type": "Introduction",
+   "name": "A top-level domain name requirement for websites maintained by city agencies.",
+   "sponsor": "Yusef Salaam",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "7927448",
    "legistar_guid": "1717A570-2C16-444F-877B-E07D1CA3F5D3"
@@ -68,7 +123,18 @@
    "name": "Requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action.",
    "sponsor": "Nantasha M. Williams",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "7984720",
+   "legistar_guid": "23EFE6A2-265E-472E-8108-824574141559"
+  },
+  {
+   "file_number": "Int 0852-2026",
+   "type": "Introduction",
+   "name": "Requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action.",
+   "sponsor": "Nantasha M. Williams",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "7984720",
    "legistar_guid": "23EFE6A2-265E-472E-8108-824574141559"

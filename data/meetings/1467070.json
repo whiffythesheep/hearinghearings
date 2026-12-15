@@ -4,7 +4,7 @@
  "body": "Committee on Education",
  "location": "250 Broadway - 8th Floor - Hearing Room 2",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1467070&GUID=5FED7870-70C4-4374-95C8-9B8F5673CDC7&Search=",
  "items": [
   {
@@ -13,7 +13,18 @@
    "name": "Oversight - The School Construction Authority.",
    "sponsor": "",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8328827",
+   "legistar_guid": "B90E2ACC-6EBE-4877-92BE-4F26A18FFFCC"
+  },
+  {
+   "file_number": "T2026-2888",
+   "type": "Oversight",
+   "name": "Oversight - The School Construction Authority.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Filed, by Committee",
    "result": "",
    "legistar_id": "8328827",
    "legistar_guid": "B90E2ACC-6EBE-4877-92BE-4F26A18FFFCC"

@@ -4,17 +4,35 @@
  "legistar_id": "8329891",
  "type": "Oversight",
  "title": "Oversight - The Costs of Prediction Markets.",
- "status": "Committee",
+ "status": "Filed",
  "sponsors": [],
  "by_request_of_mayor": false,
  "attachments": [
   {
    "label": "Committee Report",
    "kind": "Committee Report",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16211277&GUID=337CFA38-39BE-45A4-BA1C-4591A16295E6"
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214595&GUID=5052EF78-E725-4720-BCAE-F62F5EBCBDF1"
+  },
+  {
+   "label": "Exhibit: OID Report",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214795&GUID=7083DAB9-42E2-4574-B8EB-2697710E5BB5"
   }
  ],
  "fiscal": null,
- "history": [],
+ "history": [
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Oversight and Investigations",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Oversight and Investigations",
+   "action": "Filed, by Committee",
+   "result": ""
+  }
+ ],
  "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8329891&GUID=7D24CC7B-D675-4360-B88C-6B4CAD71B743"
 }

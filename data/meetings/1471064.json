@@ -4,7 +4,7 @@
  "body": "Committee on Consumer and Worker Protection",
  "location": "250 Broadway - 8th Floor - Hearing Room 2",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1471064&GUID=68005029-620C-4800-B529-1A010603514E&Search=",
  "items": [
   {
@@ -13,7 +13,18 @@
    "name": "Records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities.",
    "sponsor": "Carmen N. De La Rosa",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "7879107",
+   "legistar_guid": "46D9B5DF-0463-4CCA-8671-BC8B92B454AC"
+  },
+  {
+   "file_number": "Int 0524-2026",
+   "type": "Introduction",
+   "name": "Records of the chief medical examiner that relate to work-related fatal injuries in the workplace, and to amend the administrative code of the city of New York, in relation to reporting on workplace fatalities.",
+   "sponsor": "Carmen N. De La Rosa",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "7879107",
    "legistar_guid": "46D9B5DF-0463-4CCA-8671-BC8B92B454AC"
@@ -24,7 +35,18 @@
    "name": "Requiring pharmacies and food retail stores to staff self-service checkout areas and impose a 15-item maximum for self-service checkout purchases to help combat retail theft.",
    "sponsor": "Amanda C. Farías",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "7944739",
+   "legistar_guid": "319FB1CA-3233-4F79-992F-E554E2D8D38A"
+  },
+  {
+   "file_number": "Int 0729-2026",
+   "type": "Introduction",
+   "name": "Requiring pharmacies and food retail stores to staff self-service checkout areas and impose a 15-item maximum for self-service checkout purchases to help combat retail theft.",
+   "sponsor": "Amanda C. Farías",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "7944739",
    "legistar_guid": "319FB1CA-3233-4F79-992F-E554E2D8D38A"
@@ -35,7 +57,18 @@
    "name": "Prohibiting third-party grocery delivery services from requiring delivery workers to wear backpacks for deliveries on certain vehicles or to make deliveries of goods weighing more than 22 pounds in a single trip.",
    "sponsor": "Christopher Marte",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8170045",
+   "legistar_guid": "933E4620-E6E5-41C0-90A2-54C28BE421D6"
+  },
+  {
+   "file_number": "Int 1007-2026",
+   "type": "Introduction",
+   "name": "Prohibiting third-party grocery delivery services from requiring delivery workers to wear backpacks for deliveries on certain vehicles or to make deliveries of goods weighing more than 22 pounds in a single trip.",
+   "sponsor": "Christopher Marte",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "8170045",
    "legistar_guid": "933E4620-E6E5-41C0-90A2-54C28BE421D6"
@@ -46,7 +79,18 @@
    "name": "Licensing of businesses that engage individuals to sell tickets in public spaces.",
    "sponsor": "Christopher Marte",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8170041",
+   "legistar_guid": "F7E01A4B-6992-46EE-8A69-06F799281904"
+  },
+  {
+   "file_number": "Int 1009-2026",
+   "type": "Introduction",
+   "name": "Licensing of businesses that engage individuals to sell tickets in public spaces.",
+   "sponsor": "Christopher Marte",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "8170041",
    "legistar_guid": "F7E01A4B-6992-46EE-8A69-06F799281904"
@@ -57,7 +101,18 @@
    "name": "Price disclosures by veterinary care facilities and publication of veterinary care facility price information.",
    "sponsor": "Carl Wilson",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8237428",
+   "legistar_guid": "D390B6A9-4D1E-4B05-9EC0-0680DBB3A67D"
+  },
+  {
+   "file_number": "Int 1098-2026",
+   "type": "Introduction",
+   "name": "Price disclosures by veterinary care facilities and publication of veterinary care facility price information.",
+   "sponsor": "Carl Wilson",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "8237428",
    "legistar_guid": "D390B6A9-4D1E-4B05-9EC0-0680DBB3A67D"
@@ -68,7 +123,18 @@
    "name": "Human staffing at health clubs and certain non-food retail stores.",
    "sponsor": "Harvey D. Epstein",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8325264",
+   "legistar_guid": "207766D0-A00D-47DE-8684-B27E74E7B60F"
+  },
+  {
+   "file_number": "Int 1186-2026",
+   "type": "Introduction",
+   "name": "Human staffing at health clubs and certain non-food retail stores.",
+   "sponsor": "Harvey D. Epstein",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "8325264",
    "legistar_guid": "207766D0-A00D-47DE-8684-B27E74E7B60F"
@@ -79,7 +145,18 @@
    "name": "Requiring large private businesses to enable their customers to connect to a human customer service agent.",
    "sponsor": "Harvey D. Epstein",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8325263",
+   "legistar_guid": "4867E8A2-0E25-4493-8235-5053B5A29A44"
+  },
+  {
+   "file_number": "Int 1187-2026",
+   "type": "Introduction",
+   "name": "Requiring large private businesses to enable their customers to connect to a human customer service agent.",
+   "sponsor": "Harvey D. Epstein",
+   "agenda_note": "",
+   "action": "Laid Over by Committee",
    "result": "",
    "legistar_id": "8325263",
    "legistar_guid": "4867E8A2-0E25-4493-8235-5053B5A29A44"

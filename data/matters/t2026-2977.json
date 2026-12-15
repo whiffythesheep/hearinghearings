@@ -4,7 +4,7 @@
  "legistar_id": "8344370",
  "type": "Introduction",
  "title": "A Local Law in relation to requiring the department of health and mental hygiene to study the disparate impacts of prediction market trading",
- "status": "Introduced",
+ "status": "Committee",
  "sponsors": [
   "Shanel Thomas-Henry"
  ],
@@ -23,12 +23,17 @@
   {
    "label": "Committee Report 12/14/26",
    "kind": "Committee Report",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16211280&GUID=13C13356-2B9D-44A7-9C50-DAE445663EFD"
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214593&GUID=B3F7EE55-CFD0-4141-9108-D7C772F32AF5"
   },
   {
    "label": "Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16212063&GUID=9D553663-65E1-454E-8D57-329642DB273D"
+  },
+  {
+   "label": "Exhibit: OID Report",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214656&GUID=4E07945E-8255-47A2-921F-E46CD9433375"
   }
  ],
  "fiscal": {
@@ -58,6 +63,30 @@
    "date": "2026-12-17",
    "body": "City Council",
    "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Oversight and Investigations",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Oversight and Investigations",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "P-C Item Laid Over by Comm",
    "result": ""
   }
  ],

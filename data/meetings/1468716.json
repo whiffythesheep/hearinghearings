@@ -4,7 +4,7 @@
  "body": "Committee on Oversight and Investigations",
  "location": "Council Chambers - City Hall Jointly with the Committee on Consumer and Worker Protection",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1468716&GUID=49197696-0A04-4703-88FF-D4964E614317&Search=",
  "items": [
   {
@@ -13,7 +13,18 @@
    "name": "Oversight - The Costs of Prediction Markets.",
    "sponsor": "",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8329891",
+   "legistar_guid": "7D24CC7B-D675-4360-B88C-6B4CAD71B743"
+  },
+  {
+   "file_number": "T2026-2916",
+   "type": "Oversight",
+   "name": "Oversight - The Costs of Prediction Markets.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Filed, by Committee",
    "result": "",
    "legistar_id": "8329891",
    "legistar_guid": "7D24CC7B-D675-4360-B88C-6B4CAD71B743"
@@ -24,7 +35,18 @@
    "name": "A public awareness and education campaign on prediction market trading addiction, and to repeal such local law upon the expiration thereof.",
    "sponsor": "Virginia Maloney",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8344369",
+   "legistar_guid": "76779E6D-849F-42D6-ADDF-5650B38B9C52"
+  },
+  {
+   "file_number": "T2026-2976",
+   "type": "Introduction",
+   "name": "A public awareness and education campaign on prediction market trading addiction, and to repeal such local law upon the expiration thereof.",
+   "sponsor": "Virginia Maloney",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8344369",
    "legistar_guid": "76779E6D-849F-42D6-ADDF-5650B38B9C52"
@@ -35,7 +57,18 @@
    "name": "Requiring the department of health and mental hygiene to study the disparate impacts of prediction market trading.",
    "sponsor": "Shanel Thomas-Henry",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8344370",
+   "legistar_guid": "03A48C4D-6952-45BB-94AD-D6FC3DC9D937"
+  },
+  {
+   "file_number": "T2026-2977",
+   "type": "Introduction",
+   "name": "Requiring the department of health and mental hygiene to study the disparate impacts of prediction market trading.",
+   "sponsor": "Shanel Thomas-Henry",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8344370",
    "legistar_guid": "03A48C4D-6952-45BB-94AD-D6FC3DC9D937"
@@ -46,7 +79,18 @@
    "name": "Preventing deceptive statements made by prediction markets to promote the buying, selling, and trading of certain types of event contracts and providing an enforcement mechanism against such practices.",
    "sponsor": "Nantasha M. Williams",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
+   "result": "",
+   "legistar_id": "8344371",
+   "legistar_guid": "1F351011-A6D1-4C77-9E9D-6CB9B1ECB6E6"
+  },
+  {
+   "file_number": "T2026-2981",
+   "type": "Introduction",
+   "name": "Preventing deceptive statements made by prediction markets to promote the buying, selling, and trading of certain types of event contracts and providing an enforcement mechanism against such practices.",
+   "sponsor": "Nantasha M. Williams",
+   "agenda_note": "",
+   "action": "P-C Item Laid Over by Comm",
    "result": "",
    "legistar_id": "8344371",
    "legistar_guid": "1F351011-A6D1-4C77-9E9D-6CB9B1ECB6E6"

@@ -59,6 +59,11 @@
    "label": "Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16174555&GUID=E59EB663-D3C2-423B-8719-5F27E630F0C6"
+  },
+  {
+   "label": "Hearing Transcript 12/2/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214616&GUID=21CF1E81-C7C6-491A-A671-496C6072DBA8"
   }
  ],
  "fiscal": {
@@ -88,6 +93,12 @@
   },
   {
    "date": "2026-12-02",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-02",
    "body": "Committee on Contracts",
    "action": "Laid Over by Committee",
    "result": ""
@@ -96,12 +107,6 @@
    "date": "2026-12-02",
    "body": "Committee on Transportation and Infrastructure",
    "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-02",
-   "body": "Committee on Transportation and Infrastructure",
-   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

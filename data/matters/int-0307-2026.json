@@ -95,6 +95,11 @@
    "label": "Proposed Int. No. 307-A - 11/25/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16166241&GUID=F9F9B953-45DF-42CC-9A1B-2ACE53E68DAD"
+  },
+  {
+   "label": "Proposed Int. No. 307-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216519&GUID=63336009-A1FA-49DF-8CDC-2012B147CFC4"
   }
  ],
  "fiscal": {
@@ -103,21 +108,13 @@
    "succeeding": 0,
    "full": 0
   },
-  "expenditures": {
-   "effective": 0,
-   "succeeding": 0,
-   "full": 0
-  },
-  "net": {
-   "effective": 0,
-   "succeeding": 0,
-   "full": 0
-  },
-  "effective_fy": "2027",
+  "expenditures": null,
+  "net": null,
+  "effective_fy": "2029",
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15859248&GUID=219AA89D-A4BF-4E55-9383-F2EE998EBDCA"
+  "label": "Proposed Int. No. 307-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216519&GUID=63336009-A1FA-49DF-8CDC-2012B147CFC4"
  },
  "history": [
   {

@@ -4,7 +4,7 @@
  "legistar_id": "8317578",
  "type": "Land Use Application",
  "title": "Application number D 2650082809 SWQ (Cozy Corner) pursuant to Section 19-160.2 of the Administrative Code of the City of New York, for a revocable consent to establish, maintain, and operate a sidewalk café located at 60-01 70th Avenue, Ridgewood, NY 11385, Borough of Queens, Community District 5, Council District 30.",
- "status": "Laid Over in Committee",
+ "status": "Committee",
  "sponsors": [
   "Kevin C. Riley"
  ],
@@ -26,13 +26,25 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16203760&GUID=D1CBB871-AECC-4556-B4A2-A01A67F9A8B8"
   },
   {
-   "label": "Calendar of the Landmarks and Zoning Subcommittee Meetings and Land Use Meeting – December 15, 2026",
+   "label": "Calendar of the Subcommittee and Land Use Meetings – December 15, 2026",
    "kind": "Other",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16203107&GUID=7869114C-C492-49E6-B6D0-0A15E437CA56"
   }
  ],
  "fiscal": null,
  "history": [
+  {
+   "date": "2026-12-15",
+   "body": "Subcommittee on Zoning and Franchises",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-15",
+   "body": "Subcommittee on Zoning and Franchises",
+   "action": "Approved by Subcommittee",
+   "result": "Pass"
+  },
   {
    "date": "2026-12-08",
    "body": "Subcommittee on Zoning and Franchises",

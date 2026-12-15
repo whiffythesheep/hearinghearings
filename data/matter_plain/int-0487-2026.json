@@ -1,7 +1,7 @@
 {
  "file_number": "Int 0487-2026",
  "title": "Law to require human translation of the 311 app",
- "summary": "This bill would require the Department of Information Technology and Telecommunications to have the 311 mobile app translated by human translators into the city's designated citywide languages and made available on NYC311's website and app stores. New additions or updates to the app would need to be translated within 30 days of being made. The department would also have to report annually on its compliance with these requirements.",
+ "summary": "This bill would require the Department of Information Technology and Telecommunications to have the 311 mobile app translated by a human translator into the city's designated citywide languages and made available for download. New additions or updates to the app would need to be translated within 30 days, and the department would have to report annually on compliance.",
  "model": "claude-sonnet-5",
- "input_hash": "d98e38221a890f66"
+ "input_hash": "1f321fb40b561013"
 }

@@ -1,7 +1,7 @@
 {
  "file_number": "Int 0720-2026",
- "title": "Law to require city websites use \".gov\" addresses",
- "summary": "This bill would require every city agency that runs a public-facing website to use the \".gov\" domain name, with exceptions for social media and the open data portal. It would also require a report on non-compliant agencies within three months of the law taking effect and again a year later. The law would take effect 180 days after becoming law.",
+ "title": "Law to require city websites use .gov addresses",
+ "summary": "This bill would require every city agency that runs a public-facing website to use the \".gov\" domain in its web address. The Department of Information Technology and Telecommunications, or another agency chosen by the mayor, would report twice to the mayor and Council on which agencies are not complying. Some agencies, including NYPD and the Parks Department, currently use \".org\" domains instead.",
  "model": "claude-sonnet-5",
- "input_hash": "7b67843a2598b517"
+ "input_hash": "021f5efd087ffb15"
 }

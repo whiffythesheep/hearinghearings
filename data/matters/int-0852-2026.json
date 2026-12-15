@@ -4,11 +4,12 @@
  "legistar_id": "7984720",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the 311 customer service center to indicate that an agency is unable to respond to a service request or complaint and implement protocols providing proof of action",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Nantasha M. Williams",
   "Phil Wong",
   "Shirley Aldebol",
+  "Mercedes Narcisse",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
@@ -37,10 +38,53 @@
    "label": "Hearing Transcript - Stated Meeting 4-16-26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15508439&GUID=26A52C92-98B5-476C-893C-4BEF0F30EBD9"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16215690&GUID=85AAE311-F93B-4AE6-84AC-86FE34DD4692"
+  },
+  {
+   "label": "Committee Report 12/15/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216325&GUID=462507EB-9CD0-486F-98D4-0C2B709784D3"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16215690&GUID=85AAE311-F93B-4AE6-84AC-86FE34DD4692"
+ },
  "history": [
+  {
+   "date": "2026-12-15",
+   "body": "Committee on Technology",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-15",
+   "body": "Committee on Technology",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
   {
    "date": "2026-04-16",
    "body": "City Council",

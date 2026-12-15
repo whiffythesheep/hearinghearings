@@ -23,6 +23,7 @@
   "Crystal Hudson",
   "Jennifer Gutiérrez",
   "Selvena N. Brooks-Powers",
+  "Amanda C. Farías",
   "Public Advocate Jumaane Williams"
  ],
  "by_request_of_mayor": false,
@@ -76,6 +77,11 @@
    "label": "Proposed Int. No. 801-A - 12/10/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16208871&GUID=092BA01F-8A67-48C6-8442-593A6F26AC4D"
+  },
+  {
+   "label": "Proposed Int. No. 801-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216711&GUID=841B7799-DC69-4C26-9B3F-48F53CB14087"
   }
  ],
  "fiscal": {
@@ -94,11 +100,11 @@
    "succeeding": 0,
    "full": 0
   },
-  "effective_fy": "",
-  "omb_estimate": "",
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15401927&GUID=2BD7C663-D240-417F-8385-328DA46C92BC"
+  "label": "Proposed Int. No. 801-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216711&GUID=841B7799-DC69-4C26-9B3F-48F53CB14087"
  },
  "history": [
   {

@@ -4,7 +4,7 @@
  "body": "Committee on Aging",
  "location": "250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Committee on General Welfare",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460836&GUID=BAA8B372-6113-476A-A121-988DC3F27B45&Search=",
  "items": [
   {
@@ -13,7 +13,18 @@
    "name": "Oversight - Addressing New York City’s Aging Homeless Population.",
    "sponsor": "",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8303971",
+   "legistar_guid": "49CFC9C0-61C1-48CA-839B-5314641A460F"
+  },
+  {
+   "file_number": "T2026-2742",
+   "type": "Oversight",
+   "name": "Oversight - Addressing New York City’s Aging Homeless Population.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Filed, by Committee",
    "result": "",
    "legistar_id": "8303971",
    "legistar_guid": "49CFC9C0-61C1-48CA-839B-5314641A460F"

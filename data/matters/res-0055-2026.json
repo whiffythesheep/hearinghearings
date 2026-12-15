@@ -16,7 +16,8 @@
   "Sandra Ung",
   "Linda Lee",
   "Carmen N. De La Rosa",
-  "Jennifer Gutiérrez"
+  "Jennifer Gutiérrez",
+  "Kevin C. Riley"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -34,6 +35,11 @@
    "label": "Hearing Transcript - Stated Meeting 1-29-26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15252204&GUID=9C65CE3A-E627-4B5C-8A53-B34D9EE78A07"
+  },
+  {
+   "label": "Minutes of the Stated Meeting - January 29, 2026",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16093447&GUID=25AC27C3-3ADD-4CFF-B514-080365965B18"
   },
   {
    "label": "Proposed Res. No. 55-A - 8/20/26",
@@ -56,9 +62,9 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15973376&GUID=89BDA89B-BCCD-41AD-A291-4822B6250EF3"
   },
   {
-   "label": "Minutes of the Stated Meeting - January 29, 2026",
-   "kind": "Other",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16093447&GUID=25AC27C3-3ADD-4CFF-B514-080365965B18"
+   "label": "Proposed Res. No. 55-A - 12/15/26",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216640&GUID=D97C7137-F8A3-48E7-A99D-6723C144BA50"
   }
  ],
  "fiscal": null,
@@ -77,30 +83,6 @@
   },
   {
    "date": "2026-09-18",
-   "body": "Committee on Aging",
-   "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-18",
-   "body": "Committee on Finance",
-   "action": "Amendment Proposed by Comm",
-   "result": ""
-  },
-  {
-   "date": "2026-09-18",
-   "body": "Committee on Finance",
-   "action": "Amended by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-18",
-   "body": "Committee on Finance",
-   "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-18",
    "body": "Committee on Finance",
    "action": "Hearing Held by Committee",
    "result": ""
@@ -120,6 +102,30 @@
   {
    "date": "2026-09-18",
    "body": "Committee on Disabilities",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-18",
+   "body": "Committee on Aging",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-18",
+   "body": "Committee on Finance",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-09-18",
+   "body": "Committee on Finance",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-18",
+   "body": "Committee on Finance",
    "action": "Laid Over by Committee",
    "result": ""
   },

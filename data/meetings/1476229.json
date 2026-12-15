@@ -1,0 +1,44 @@
+{
+ "event_id": "1476229",
+ "date": "2026-12-17",
+ "body": "Committee on Health",
+ "location": "250 Broadway - 8th Floor - Hearing Room 3 VOTE*",
+ "agenda_status": "Final",
+ "minutes_status": "Draft",
+ "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1476229&GUID=E5717089-1950-4592-83E3-85A0D15E8543&Search=",
+ "items": [
+  {
+   "file_number": "Int 1006-2026",
+   "type": "Introduction",
+   "name": "Cleaning and disinfection requirements for cooling towers.",
+   "sponsor": "Virginia Maloney",
+   "agenda_note": "Proposed Int. No. 1006-A",
+   "action": "",
+   "result": "",
+   "legistar_id": "8170043",
+   "legistar_guid": "884ED11F-6DF0-48AE-9069-4F72ABD1148A"
+  },
+  {
+   "file_number": "Int 1017-2026",
+   "type": "Introduction",
+   "name": "Requiring analyses of cooling towers associated with Legionnaires’ disease clusters.",
+   "sponsor": "Shanel Thomas-Henry",
+   "agenda_note": "Proposed Int. No. 1017-A",
+   "action": "",
+   "result": "",
+   "legistar_id": "8170199",
+   "legistar_guid": "E4653ED3-AA97-4A89-831E-C5A12F99400B"
+  },
+  {
+   "file_number": "Int 1094-2026",
+   "type": "Introduction",
+   "name": "Establishing a pilot program for reporting Legionella test results to the department of health and mental hygiene, and to repeal such amendments upon the expiration thereof.",
+   "sponsor": "Lynn C. Schulman",
+   "agenda_note": "Proposed Int. No. 1094-A",
+   "action": "",
+   "result": "",
+   "legistar_id": "8237419",
+   "legistar_guid": "7698EE05-634E-4EF4-9CB9-C11047E0604C"
+  }
+ ]
+}

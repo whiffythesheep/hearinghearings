@@ -1,7 +1,7 @@
 {
  "file_number": "Int 0170-2026",
  "title": "Law to add live chat to 311",
- "summary": "This bill would require the city's 311 customer service website and app to offer live chat with a real person for all service requests and complaints. The Department of Information Technology and Telecommunications would also have to share chat logs with relevant city agencies and their inspectors. The law would take effect 120 days after enactment.",
+ "summary": "This bill would require the city's 311 customer service center to offer live chat on its website and mobile app, letting residents message a person in real time about complaints or service requests. The Department of Information Technology and Telecommunications would also have to share live chat logs with relevant agencies and make them available to inspectors. The law would take effect 120 days after enactment.",
  "model": "claude-sonnet-5",
- "input_hash": "dd1a2bb8b4bdf30f"
+ "input_hash": "fd03bfa665e64ccd"
 }

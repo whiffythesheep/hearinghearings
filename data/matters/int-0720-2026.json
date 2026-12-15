@@ -4,7 +4,7 @@
  "legistar_id": "7927448",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to a top-level domain name requirement for websites maintained by city agencies",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
   "Yusef Salaam",
   "Julie Won",
@@ -44,10 +44,53 @@
    "label": "Minutes of the Stated Meeting - February 24, 2026",
    "kind": "Other",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16212331&GUID=84C216F2-A850-4406-9DEB-C85BA0D7DC9F"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16215691&GUID=00039871-83E1-4FCA-B0BA-C92889015170"
+  },
+  {
+   "label": "Committee Report 12/15/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216323&GUID=E9BB2C2F-9683-4532-A2B0-59B9AD861B33"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2028",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16215691&GUID=00039871-83E1-4FCA-B0BA-C92889015170"
+ },
  "history": [
+  {
+   "date": "2026-12-15",
+   "body": "Committee on Technology",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-15",
+   "body": "Committee on Technology",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
   {
    "date": "2026-02-24",
    "body": "City Council",

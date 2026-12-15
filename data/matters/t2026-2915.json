@@ -4,17 +4,35 @@
  "legistar_id": "8329890",
  "type": "Oversight",
  "title": "Oversight - The Costs of Prediction Markets.",
- "status": "Committee",
+ "status": "Filed",
  "sponsors": [],
  "by_request_of_mayor": false,
  "attachments": [
   {
    "label": "Committee Report",
    "kind": "Committee Report",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16211388&GUID=150A7EBB-EC86-49EE-ACE9-8C65621B903F"
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214590&GUID=02976E13-5538-40D3-9FD1-43C67D9AA4F1"
+  },
+  {
+   "label": "Exhibit: OID Report",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214796&GUID=F316EBC9-5A75-4787-852F-1F28FF4EE026"
   }
  ],
  "fiscal": null,
- "history": [],
+ "history": [
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Filed, by Committee",
+   "result": ""
+  }
+ ],
  "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8329890&GUID=E91634F5-269E-4686-963D-43AB231E9BAC"
 }

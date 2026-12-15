@@ -74,6 +74,11 @@
    "label": "Hearing Testimony 10/30/26",
    "kind": "Hearing Testimony",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16125260&GUID=6452FEA3-1FEA-471B-8931-2B7E78D4DF3C"
+  },
+  {
+   "label": "Hearing Transcript 10/30/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214623&GUID=9B3E1F5C-21AE-415C-AE88-2B17B142E60C"
   }
  ],
  "fiscal": {
@@ -99,12 +104,6 @@
   },
   {
    "date": "2026-10-30",
-   "body": "Committee on Public Safety",
-   "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-10-30",
    "body": "Committee on Governmental Operations, State & Federal Legislation",
    "action": "Hearing Held by Committee",
    "result": ""
@@ -112,6 +111,12 @@
   {
    "date": "2026-10-30",
    "body": "Committee on Governmental Operations, State & Federal Legislation",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-10-30",
+   "body": "Committee on Public Safety",
    "action": "Laid Over by Committee",
    "result": ""
   },
