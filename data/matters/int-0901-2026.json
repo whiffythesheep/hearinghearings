@@ -42,12 +42,13 @@
   "Carl Wilson",
   "Kayla Santosuosso",
   "Rita C. Joseph",
+  "Shahana K. Hanif",
+  "Chris Banks",
+  "Chi A. Ossé",
   "Frank Morano",
   "Joann Ariola",
   "Inna Vernikov",
-  "Vickie Paladino",
-  "Shahana K. Hanif",
-  "Chris Banks"
+  "Vickie Paladino"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -75,9 +76,35 @@
    "label": "Hearing Transcript - Stated Meeting 5-14-26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15848996&GUID=779C0E7B-4D2D-4B83-9B71-8229661B7861"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217880&GUID=394E3354-D87F-4216-92E9-E29B24B93E95"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2028",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217880&GUID=394E3354-D87F-4216-92E9-E29B24B93E95"
+ },
  "history": [
   {
    "date": "2026-05-14",

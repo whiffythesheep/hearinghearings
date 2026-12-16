@@ -41,6 +41,7 @@
   "Alexa Avilés",
   "Sandy Nurse",
   "Chris Banks",
+  "Chi A. Ossé",
   "Vickie Paladino",
   "Inna Vernikov",
   "Joann Ariola"
@@ -71,9 +72,27 @@
    "label": "Hearing Transcript - Stated Meeting 9-10-26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15862841&GUID=0E521C7F-35D7-4573-ADD1-67086C3804C5"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217883&GUID=CFE8CF35-3C09-49A4-95F1-75F95EDCC028"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": null,
+  "net": null,
+  "effective_fy": "2028",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217883&GUID=CFE8CF35-3C09-49A4-95F1-75F95EDCC028"
+ },
  "history": [
   {
    "date": "2026-09-10",

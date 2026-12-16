@@ -35,9 +35,27 @@
    "label": "Minutes of the Stated Meeting - February 12, 2026",
    "kind": "Other",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16092155&GUID=6B9D3AE3-35C9-48A3-964C-E71B20E492F3"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217878&GUID=3C2F634D-166B-4488-9278-3637AE7DDB6D"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": null,
+  "net": null,
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217878&GUID=3C2F634D-166B-4488-9278-3637AE7DDB6D"
+ },
  "history": [
   {
    "date": "2026-02-12",

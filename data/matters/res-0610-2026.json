@@ -20,6 +20,7 @@
   "Harvey D. Epstein",
   "Virginia Maloney",
   "Amanda C. Farías",
+  "Carl Wilson",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
@@ -58,6 +59,11 @@
    "label": "Hearing Transcript 9/18/26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15973381&GUID=A861A7AE-9690-4499-B231-E4D6BFF8ABFB"
+  },
+  {
+   "label": "Committee Report 12/17/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217132&GUID=AE97E141-BABF-4562-857A-02189F785798"
   }
  ],
  "fiscal": null,

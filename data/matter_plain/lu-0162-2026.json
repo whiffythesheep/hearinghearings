@@ -1,7 +1,7 @@
 {
  "file_number": "LU 0162-2026",
- "title": "Application for housing project at 63 Exterior Street, Bronx",
- "summary": "The city Department of Housing Preservation and Development seeks an Urban Development Action Area designation for property at 63 Exterior Street and 110 East 138th Street in the Bronx. The action would allow the city to dispose of the Exterior Street property to a developer chosen by HPD for a housing project. The site is in Community District 1 and Council District 8.",
+ "title": "Application for affordable housing at 110 East 138th Street, Bronx",
+ "summary": "This application would designate city-owned land at 63 Exterior Street and 110 East 138th Street in Mott Haven, Bronx as an Urban Development Action Area and approve disposing of it to a developer chosen by HPD. It would facilitate construction of two buildings with about 537 income-restricted apartments, plus commercial, community facility and open space. Rents would serve households earning up to 120% of area median income, with some units for formerly homeless tenants paying 30% of income.",
  "model": "claude-sonnet-5",
- "input_hash": "fa6ea1509aba33c7"
+ "input_hash": "bc06af825b71ed0b"
 }

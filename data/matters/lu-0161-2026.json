@@ -34,6 +34,16 @@
    "label": "Calendar of the Subcommittee and Land Use Meetings – December 15, 2026",
    "kind": "Other",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16203109&GUID=13D85964-69FA-48CA-826F-78DE6986222C"
+  },
+  {
+   "label": "Res. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217133&GUID=0E7A793E-F831-42B4-88A7-4A9C887BCEAC"
+  },
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217154&GUID=2060CD01-A5E0-44B1-BD3B-2033F94B4EBF"
   }
  ],
  "fiscal": null,
@@ -43,6 +53,12 @@
    "body": "Committee on Land Use",
    "action": "Hearing Held by Committee",
    "result": ""
+  },
+  {
+   "date": "2026-12-15",
+   "body": "Committee on Land Use",
+   "action": "Approved by Committee with Companion Resolution",
+   "result": "Pass"
   },
   {
    "date": "2026-12-15",

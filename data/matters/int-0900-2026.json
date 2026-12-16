@@ -45,6 +45,7 @@
   "Rita C. Joseph",
   "Shahana K. Hanif",
   "Chris Banks",
+  "Chi A. Ossé",
   "Frank Morano",
   "Joann Ariola",
   "Inna Vernikov",
@@ -76,9 +77,27 @@
    "label": "Hearing Transcript - Stated Meeting 5-14-26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15848995&GUID=F9B78888-B08A-410B-BA2D-6E12688FFA36"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217879&GUID=FC866CA0-D65E-486C-A265-3149C03A1871"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": null,
+  "net": null,
+  "effective_fy": "2028",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217879&GUID=FC866CA0-D65E-486C-A265-3149C03A1871"
+ },
  "history": [
   {
    "date": "2026-05-14",

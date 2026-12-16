@@ -4,7 +4,7 @@
  "body": "Committee on Public Housing",
  "location": "250 Broadway - 8th Floor - Hearing Room 1",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1465477&GUID=FF71AF27-6624-446D-A13C-A26394B1DABA&Search=",
  "items": [
   {
@@ -13,7 +13,18 @@
    "name": "Oversight - Out in the Cold — Preparing for Heat Season at NYCHA.",
    "sponsor": "",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8327515",
+   "legistar_guid": "79C2F387-24C9-42E2-804F-EC001037FE4E"
+  },
+  {
+   "file_number": "T2026-2851",
+   "type": "Oversight",
+   "name": "Oversight - Out in the Cold — Preparing for Heat Season at NYCHA.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Filed, by Committee",
    "result": "",
    "legistar_id": "8327515",
    "legistar_guid": "79C2F387-24C9-42E2-804F-EC001037FE4E"
