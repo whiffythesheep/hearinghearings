@@ -22,9 +22,60 @@
    "label": "November 19, 2026 - Stated Meeting Agenda",
    "kind": "Agenda",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16154459&GUID=0B27DFF0-7A19-425A-8C4C-C9D47015A597"
+  },
+  {
+   "label": "Exhibit A",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218755&GUID=F3ED2FE5-918D-49FB-BFCA-985B3EF5B6D3"
+  },
+  {
+   "label": "Exhibit B",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218758&GUID=C0740EFD-AFA3-4BFF-A91D-44AAB9FDCDE5"
+  },
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218757&GUID=54DAFB45-A260-4A09-8494-65CD563C3450"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218759&GUID=37154D8F-095B-4EC8-BADC-478047AF76F3"
+  },
+  {
+   "label": "Memorandum",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218760&GUID=D5F10A0E-6818-438D-9065-ED105209E829"
+  },
+  {
+   "label": "Res. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218761&GUID=758032E6-B9A3-4C40-A820-A642572644FB"
   }
  ],
- "fiscal": null,
+ "fiscal": {
+  "revenues": {
+   "effective": 1,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 1,
+   "succeeding": 794,
+   "full": 794
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 794,
+   "full": 794
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218759&GUID=37154D8F-095B-4EC8-BADC-478047AF76F3"
+ },
  "history": [
   {
    "date": "2026-11-19",

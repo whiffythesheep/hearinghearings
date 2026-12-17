@@ -4,11 +4,30 @@
  "legistar_id": "8323039",
  "type": "Oversight",
  "title": "Oversight - The Future of Hunts Point.",
- "status": "Committee",
+ "status": "Filed",
  "sponsors": [],
  "by_request_of_mayor": false,
- "attachments": [],
+ "attachments": [
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218159&GUID=BD89C68F-C0D7-4191-8097-B1B4DB1D9643"
+  }
+ ],
  "fiscal": null,
- "history": [],
+ "history": [
+  {
+   "date": "2026-12-16",
+   "body": "Committee on Economic Development",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-16",
+   "body": "Committee on Economic Development",
+   "action": "Filed, by Committee",
+   "result": ""
+  }
+ ],
  "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8323039&GUID=12337C2A-F15B-4111-B3A0-0E5F32AE0384"
 }

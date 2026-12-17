@@ -19,7 +19,9 @@
   "Harvey D. Epstein",
   "Carmen N. De La Rosa",
   "Kayla Santosuosso",
-  "Phil Wong"
+  "Phil Wong",
+  "Julie Won",
+  "Eric Dinowitz"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -77,6 +79,11 @@
    "label": "Committee Report 12/17/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217128&GUID=4F1B1DF5-E091-41BE-A32E-52A42E4759CD"
+  },
+  {
+   "label": "Proposed Int. No. 1011-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219402&GUID=1C3FE6C0-0F34-4CB2-A9A1-0E9BAF943295"
   }
  ],
  "fiscal": {
@@ -98,8 +105,8 @@
   "effective_fy": "2027",
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15858503&GUID=0F83FFCE-0621-4134-A5BD-B860AD330BF3"
+  "label": "Proposed Int. No. 1011-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219402&GUID=1C3FE6C0-0F34-4CB2-A9A1-0E9BAF943295"
  },
  "history": [
   {

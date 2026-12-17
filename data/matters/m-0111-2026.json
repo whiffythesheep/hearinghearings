@@ -7,7 +7,23 @@
  "status": "Laid Over in Committee",
  "sponsors": [],
  "by_request_of_mayor": false,
- "attachments": [],
+ "attachments": [
+  {
+   "label": "Appearance Cards 12/2/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218375&GUID=9E79C734-E1B7-400D-A60E-5D923B5A6DC6"
+  },
+  {
+   "label": "Committee Report 12/2/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218698&GUID=811E92D3-6CD6-4C1A-90C9-C17F3ABB7459"
+  },
+  {
+   "label": "Res. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219400&GUID=23C4D3A9-6C57-4072-8C06-63B811DF2628"
+  }
+ ],
  "fiscal": null,
  "history": [
   {

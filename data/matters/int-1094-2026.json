@@ -80,6 +80,11 @@
    "label": "Committee Report 12/17/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216961&GUID=7FC79F8E-4563-44EB-A59D-15C6BCB3F9E4"
+  },
+  {
+   "label": "Proposed Int. No. 1094-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218055&GUID=67EFEC3C-F472-4697-B910-FF9A0D2B610D"
   }
  ],
  "fiscal": {
@@ -101,8 +106,8 @@
   "effective_fy": "2027",
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16073918&GUID=4591896D-3427-4765-83F7-E93DA0057F3B"
+  "label": "Proposed Int. No. 1094-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218055&GUID=67EFEC3C-F472-4697-B910-FF9A0D2B610D"
  },
  "history": [
   {

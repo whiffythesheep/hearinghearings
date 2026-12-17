@@ -1,7 +1,7 @@
 {
  "file_number": "Int 1053-2026",
- "title": "Law to set staffing plans for human services contract offices",
- "summary": "This law would require the City's chief procurement officer to develop model staffing plans for human services agencies' procurement offices, covering recommended staff numbers, job titles and organizational charts. The plans would be submitted to the Mayor and Council Speaker within 180 days, then shared with agencies for feedback. A follow-up report due 180 days later would summarize agency feedback and compare actual staffing to the model plans.",
+ "title": "Law to create model staffing plans for human services procurement",
+ "summary": "This bill would require the City Chief Procurement Officer to develop model procurement staffing plans for human services agencies, scaled to each agency's contracting workload, within 180 days of the law taking effect. The plans would recommend minimum staff levels, job titles, sample job descriptions and organizational charts, and would be shared with agencies for feedback. The officer would then report to the Mayor and Council Speaker on agency feedback, staffing comparisons and recommendations.",
  "model": "claude-sonnet-5",
- "input_hash": "b40a9754cb681d71"
+ "input_hash": "6cfb50c5c76cf515"
 }

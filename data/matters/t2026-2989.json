@@ -9,7 +9,23 @@
   "Linda Lee"
  ],
  "by_request_of_mayor": false,
- "attachments": [],
+ "attachments": [
+  {
+   "label": "Housing Preservation and Development Letter",
+   "kind": "Message or letter",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218717&GUID=7EE6E121-C082-4899-B1F8-455E57F7151B"
+  },
+  {
+   "label": "Memorandum",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219424&GUID=2A918910-B1FC-4ACE-9E65-1A9E3264C407"
+  },
+  {
+   "label": "Res. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219425&GUID=5C5D78BE-08FD-45E8-885F-48244AE14D3F"
+  }
+ ],
  "fiscal": null,
  "history": [
   {

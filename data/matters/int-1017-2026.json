@@ -76,6 +76,11 @@
    "label": "Committee Report 12/17/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216958&GUID=8986900F-5B5A-4BB2-9FE8-0E9F0821D045"
+  },
+  {
+   "label": "Proposed Int. No. 1017-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218054&GUID=ECE795F1-5680-4329-88FA-FAF38688CFC7"
   }
  ],
  "fiscal": {
@@ -97,8 +102,8 @@
   "effective_fy": "2027",
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15820319&GUID=FBF7A362-F3D7-4CE1-9FB2-564CDE4CEFF6"
+  "label": "Proposed Int. No. 1017-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218054&GUID=ECE795F1-5680-4329-88FA-FAF38688CFC7"
  },
  "history": [
   {

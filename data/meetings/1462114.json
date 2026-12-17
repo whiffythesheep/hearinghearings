@@ -4,7 +4,7 @@
  "body": "Committee on Criminal Justice",
  "location": "250 Broadway - 8th Floor - Hearing Room 3",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1462114&GUID=B5EE2000-4E9F-4B42-BFAB-E391FEFA8E10&Search=",
  "items": [
   {
@@ -13,7 +13,18 @@
    "name": "Oversight - Closing Rikers.",
    "sponsor": "",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
+   "result": "",
+   "legistar_id": "8333789",
+   "legistar_guid": "3CDC730F-1CC4-4266-B293-3BB9D4024393"
+  },
+  {
+   "file_number": "T2026-2786",
+   "type": "Oversight",
+   "name": "Oversight - Closing Rikers.",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Filed, by Committee",
    "result": "",
    "legistar_id": "8333789",
    "legistar_guid": "3CDC730F-1CC4-4266-B293-3BB9D4024393"

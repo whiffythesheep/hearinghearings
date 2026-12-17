@@ -7,7 +7,28 @@
  "status": "Laid Over in Committee",
  "sponsors": [],
  "by_request_of_mayor": false,
- "attachments": [],
+ "attachments": [
+  {
+   "label": "Hearing Testimony 12/2/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218322&GUID=C271A1FA-AB3C-43C7-AADB-9C95AB095AB2"
+  },
+  {
+   "label": "Appearance Cards 12/2/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218374&GUID=0431F2DD-51F2-421C-B561-148FB5B19DDE"
+  },
+  {
+   "label": "Committee Report 12/2/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218697&GUID=2BCCF74E-7A2F-40A4-B75C-2515C1539BB4"
+  },
+  {
+   "label": "Res. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219344&GUID=9FB6E4A0-F98B-4510-B4D8-C8BC0B645D45"
+  }
+ ],
  "fiscal": null,
  "history": [
   {

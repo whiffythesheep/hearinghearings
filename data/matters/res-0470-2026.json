@@ -12,7 +12,9 @@
   "Sandra Ung",
   "Shahana K. Hanif",
   "Farah N. Louis",
-  "Amanda C. Farías"
+  "Amanda C. Farías",
+  "Eric Dinowitz",
+  "Gale A. Brewer"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -50,6 +52,11 @@
    "label": "Proposed Res. No. 470-A - 11/5/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16116548&GUID=378528D5-1B7B-4B80-9114-7739698B1406"
+  },
+  {
+   "label": "Committee Report 12/17/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219217&GUID=57DF5826-5D4D-4294-8666-CAD8A13DDDB1"
   }
  ],
  "fiscal": null,

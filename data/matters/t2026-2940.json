@@ -9,7 +9,18 @@
   "Linda Lee"
  ],
  "by_request_of_mayor": false,
- "attachments": [],
+ "attachments": [
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219218&GUID=13F09407-5535-49C4-8666-4DDA66DB4E47"
+  },
+  {
+   "label": "Res. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219219&GUID=F411F0AF-9D9E-43F7-BC66-941A8A2E9BC4"
+  }
+ ],
  "fiscal": null,
  "history": [
   {

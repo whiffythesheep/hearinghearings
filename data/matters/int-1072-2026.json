@@ -11,7 +11,8 @@
   "Linda Lee",
   "Carmen N. De La Rosa",
   "Nantasha M. Williams",
-  "Amanda C. Farías"
+  "Amanda C. Farías",
+  "Eric Dinowitz"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -79,6 +80,11 @@
    "label": "Proposed Int. No. 1072-A Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216539&GUID=A2F7BD11-E878-453B-AFF3-82EB942FB635"
+  },
+  {
+   "label": "Committee Report 12/17/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219216&GUID=9A1F3506-04AB-4B31-B9BC-2F4EAD6BDC35"
   }
  ],
  "fiscal": {

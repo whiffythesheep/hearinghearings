@@ -22,6 +22,8 @@
   "Nantasha M. Williams",
   "Phil Wong",
   "Carl Wilson",
+  "Julie Won",
+  "Eric Dinowitz",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
@@ -90,6 +92,11 @@
    "label": "Committee Report 12/17/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217129&GUID=FEBEEABE-21A1-4C5B-B6BA-7E34A82D5453"
+  },
+  {
+   "label": "Proposed Int. No. 1088-A Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219423&GUID=9DCE6D9D-7AAB-4EA5-AF46-2EBA85357F08"
   }
  ],
  "fiscal": {
@@ -111,8 +118,8 @@
   "effective_fy": "2027",
   "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
   "omb_declined": false,
-  "label": "Fiscal Impact Statement - City Council",
-  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15858504&GUID=71F50590-51AF-4B3A-8E45-2C2E1BE50F38"
+  "label": "Proposed Int. No. 1088-A Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219423&GUID=9DCE6D9D-7AAB-4EA5-AF46-2EBA85357F08"
  },
  "history": [
   {
