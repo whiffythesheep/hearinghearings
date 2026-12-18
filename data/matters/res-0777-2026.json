@@ -1,0 +1,76 @@
+{
+ "file_number": "Res 0777-2026",
+ "slug": "res-0777-2026",
+ "legistar_id": "8344372",
+ "type": "Resolution",
+ "title": "Resolution calling on the Centers for Medicare & Medicaid Services to approve New York State's request for a five-year extension of its Medicaid Section 1115 Demonstration Waiver, including continued support for the Social Care Network program",
+ "status": "Committee",
+ "sponsors": [
+  "Lynn C. Schulman"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Res. No. 777",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196701&GUID=3BBBCE73-E298-47FC-BBEA-E5698264E111"
+  },
+  {
+   "label": "Committee Report 12/11/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16209933&GUID=CA0533E7-5BA6-4540-9492-B6A0BCD0A931"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Health",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Hospitals",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Technology",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Hospitals",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Technology",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Health",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8344372&GUID=153E2D9F-1416-4DAD-B2FE-2F04A96DA3C2"
+}

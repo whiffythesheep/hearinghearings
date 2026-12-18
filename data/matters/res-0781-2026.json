@@ -1,0 +1,92 @@
+{
+ "file_number": "Res 0781-2026",
+ "slug": "res-0781-2026",
+ "legistar_id": "8355737",
+ "type": "Resolution",
+ "title": "RESOLUTION APPROVING A MODIFICATION (MN-2) PURSUANT TO SECTION 107(e) OF THE CHARTER OF THE CITY OF NEW YORK",
+ "status": "Adopted",
+ "sponsors": [
+  "Linda Lee"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220172&GUID=BB1AEE2A-F07E-42BC-9BF7-20916FAB7861"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220174&GUID=FBB8A5F4-738E-479C-BE6F-45F16AB1ECF8"
+  },
+  {
+   "label": "Memorandum",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220175&GUID=4C40AFC8-0803-47FA-9D54-46809A5FEC52"
+  },
+  {
+   "label": "Res. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220176&GUID=045A53C0-B63A-4D6D-8579-DA4BC7CBE314"
+  },
+  {
+   "label": "Exhibit B",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220173&GUID=227A9A45-BCA9-473A-9C05-86498D05D172"
+  },
+  {
+   "label": "Exhibit A",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220177&GUID=37B05F8A-5964-434F-9B08-49432861C48D"
+  },
+  {
+   "label": "Committee Report 12/17/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220178&GUID=343D7E9C-04BF-421B-B9C8-2CD649DDFAC8"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 1,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 1,
+   "succeeding": 794,
+   "full": 794
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 794,
+   "full": 794
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220174&GUID=FBB8A5F4-738E-479C-BE6F-45F16AB1ECF8"
+ },
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Finance",
+   "action": "Approved by Committee",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8355737&GUID=68B6A898-14C0-42A6-8BB1-8FF8CB2F08EC"
+}

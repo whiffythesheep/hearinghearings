@@ -4,7 +4,7 @@
  "legistar_id": "8067941",
  "type": "Resolution",
  "title": "Resolution calling upon the New York State Legislature to pass, and the Governor to sign, S.4252/A.10721, to provide for a continuation of senior citizen rent increase exemption or disability rent increase exemption benefits after a period of ineligibility due to a head of household’s temporary increase in income",
- "status": "Laid Over in Committee",
+ "status": "Adopted",
  "sponsors": [
   "Susan Zhuang",
   "Virginia Maloney",
@@ -67,11 +67,46 @@
    "label": "Committee Report 12/17/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217131&GUID=F8EE6EFD-8AA4-443F-B400-9144E3EE9BE0"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220426&GUID=05AE3DD0-0C7F-4286-A584-DEB84E4968D2"
   }
  ],
  "fiscal": null,
  "history": [
   {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
+  {
    "date": "2026-09-18",
    "body": "Committee on Aging",
    "action": "Hearing Held by Committee",
@@ -79,14 +114,14 @@
   },
   {
    "date": "2026-09-18",
-   "body": "Committee on Disabilities",
+   "body": "Committee on Finance",
    "action": "Hearing Held by Committee",
    "result": ""
   },
   {
    "date": "2026-09-18",
    "body": "Committee on Disabilities",
-   "action": "Laid Over by Committee",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {
@@ -103,8 +138,8 @@
   },
   {
    "date": "2026-09-18",
-   "body": "Committee on Finance",
-   "action": "Hearing Held by Committee",
+   "body": "Committee on Disabilities",
+   "action": "Laid Over by Committee",
    "result": ""
   },
   {

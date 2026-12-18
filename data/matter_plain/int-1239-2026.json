@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1239-2026",
+ "title": "Law to require twice-yearly counts of unsheltered homeless New Yorkers",
+ "summary": "This bill would require the Department of Homeless Services to conduct point-in-time counts of unsheltered homeless people twice a year, in January and July, instead of just once annually. Data collected would be broken down by age, gender, race, ethnicity, veteran status, sexual orientation, borough and council district. The department would have to report this data to the Council within two months of each count, including a 10-year comparison.",
+ "model": "claude-sonnet-5",
+ "input_hash": "0dada53ff0cd1eea"
+}

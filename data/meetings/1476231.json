@@ -4,7 +4,7 @@
  "body": "Committee on Children and Youth",
  "location": "250 Broadway - 8th Floor - Hearing Room 1 VOTE*",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1476231&GUID=20FCC061-EA0F-413B-8D95-A0533BAE67EE&Search=",
  "items": [
   {
@@ -13,10 +13,70 @@
    "name": "Creating internship, employment, and credit-bearing opportunities in the early childhood education sector.",
    "sponsor": "Althea V. Stevens",
    "agenda_note": "Proposed Int. No. 801-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "7961495",
    "legistar_guid": "C4167AC7-E26E-4183-B446-A3150F291575"
+  },
+  {
+   "file_number": "Int 0801-2026",
+   "type": "Introduction",
+   "name": "Creating internship, employment, and credit-bearing opportunities in the early childhood education sector.",
+   "sponsor": "Althea V. Stevens",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "7961495",
+   "legistar_guid": "C4167AC7-E26E-4183-B446-A3150F291575"
+  },
+  {
+   "file_number": "Int 0801-2026",
+   "type": "Introduction",
+   "name": "Creating internship, employment, and credit-bearing opportunities in the early childhood education sector.",
+   "sponsor": "Althea V. Stevens",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "7961495",
+   "legistar_guid": "C4167AC7-E26E-4183-B446-A3150F291575"
+  },
+  {
+   "file_number": "Int 0801-2026",
+   "type": "Introduction",
+   "name": "Creating internship, employment, and credit-bearing opportunities in the early childhood education sector.",
+   "sponsor": "Althea V. Stevens",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "7961495",
+   "legistar_guid": "C4167AC7-E26E-4183-B446-A3150F291575",
+   "tally": {
+    "Absent": 1,
+    "Medical": 1,
+    "Affirmative": 3
+   },
+   "roll_call": [
+    {
+     "name": "Althea V. Stevens",
+     "vote": "Absent"
+    },
+    {
+     "name": "Simcha Felder",
+     "vote": "Medical"
+    },
+    {
+     "name": "Rita C. Joseph",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Chi A. Ossé",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    }
+   ]
   }
  ]
 }

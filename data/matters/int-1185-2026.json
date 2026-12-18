@@ -55,6 +55,11 @@
    "label": "Hearing Testimony 11/30/26",
    "kind": "Hearing Testimony",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16189140&GUID=A2C2D649-8167-458E-8822-2987526E8EDD"
+  },
+  {
+   "label": "Hearing Transcript 11/30/26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219680&GUID=F22B0D8A-D512-44CE-8580-AEF76E3A7C8D"
   }
  ],
  "fiscal": {
@@ -88,14 +93,14 @@
   },
   {
    "date": "2026-11-30",
-   "body": "Committee on Health",
+   "body": "Committee on Women and Gender Equity",
    "action": "Hearing Held by Committee",
    "result": ""
   },
   {
    "date": "2026-11-30",
    "body": "Committee on Health",
-   "action": "Laid Over by Committee",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {
@@ -112,8 +117,8 @@
   },
   {
    "date": "2026-11-30",
-   "body": "Committee on Women and Gender Equity",
-   "action": "Hearing Held by Committee",
+   "body": "Committee on Health",
+   "action": "Laid Over by Committee",
    "result": ""
   },
   {

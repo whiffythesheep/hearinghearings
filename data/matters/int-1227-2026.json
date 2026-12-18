@@ -1,0 +1,127 @@
+{
+ "file_number": "Int 1227-2026",
+ "slug": "int-1227-2026",
+ "legistar_id": "8351634",
+ "type": "Introduction",
+ "title": "A Local Law In relation to the naming of 87 thoroughfares and public places, Children's Museum of Manhattan Way, Borough of Manhattan, Orsby “Butch” Wroten Way, Borough of Manhattan, Andrew Kearse's Way, Borough of the Bronx, Ralph \"Wiz\" Rodriguez Way, Borough of the Bronx, Louis Popovic Way, Borough of the Bronx, Peter Murphy Way, Borough of the Bronx, Tony “Big Bow Wow” Giampietro Way, Borough of Queens, Staff Sergeant Angel S. Rampersad Way, Borough of Queens, New Park Pizza Way, Borough of Queens, Lieutenant Patrick D. Brady Way, Borough of Queens, Saturday Night Fever Walk, Borough of Brooklyn, Pedro ‘The Mayor of Red Hook’ Morales Street, Borough of Brooklyn, Alku Solidarity Way, Borough of Brooklyn, Greg O'Connell Way, Borough of Brooklyn, Antonio Clarke Way, Borough of Brooklyn, JCC Way, Borough of Manhattan, James & Ann English Way, Borough of Queens, Spencer Family Way, Borough of Queens, Besim \"Brady\" Muminovic Street, Borough of Queens, Amanda Servedio Way, Borough of Queen...",
+ "status": "Enacted (Mayor's Desk for Signature)",
+ "sponsors": [
+  "Shaun Abreu",
+  "Shirley Aldebol",
+  "Joann Ariola",
+  "Alexa Avilés",
+  "Chris Banks",
+  "Gale A. Brewer",
+  "Selvena N. Brooks-Powers",
+  "Tiffany L. Cabán",
+  "David M. Carr",
+  "Carmen N. De La Rosa",
+  "Eric Dinowitz",
+  "Elsie Encarnación",
+  "Harvey D. Epstein",
+  "Amanda C. Farías",
+  "James F. Gennaro",
+  "Jennifer Gutiérrez",
+  "Shahana K. Hanif",
+  "Ty Hankerson",
+  "Kamillah Hanks",
+  "Crystal Hudson",
+  "Shekar Krishnan",
+  "Farah N. Louis",
+  "Virginia Maloney",
+  "Frank Morano",
+  "Mercedes Narcisse",
+  "Chi A. Ossé",
+  "Vickie Paladino",
+  "Lincoln Restler",
+  "Kevin C. Riley",
+  "Yusef Salaam",
+  "Justin E. Sanchez",
+  "Pierina Ana Sanchez",
+  "Lynn C. Schulman",
+  "Shanel Thomas-Henry",
+  "Sandra Ung",
+  "Nantasha M. Williams",
+  "Carl Wilson",
+  "Phil Wong",
+  "Susan Zhuang"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 1227",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220421&GUID=4A26D3F9-2983-4558-9751-736B1937D811"
+  },
+  {
+   "label": "Int. No. 1227",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219807&GUID=088560DA-0C61-4C3A-974F-D093807B66D3"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219806&GUID=2A6929C9-B5B7-42A6-9736-F7CD0BB4D22F"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220372&GUID=E7A09822-DC3E-4D0C-8F31-891442F94AED"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 25012,
+   "succeeding": 0,
+   "full": 25012
+  },
+  "net": {
+   "effective": -25012,
+   "succeeding": 0,
+   "full": -25012
+  },
+  "effective_fy": "",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219806&GUID=2A6929C9-B5B7-42A6-9736-F7CD0BB4D22F"
+ },
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Parks and Recreation",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Parks and Recreation",
+   "action": "P-C Item Approved by Comm",
+   "result": "Pass"
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8351634&GUID=4F147542-A2AE-4AD3-AD54-7C022987AF86"
+}

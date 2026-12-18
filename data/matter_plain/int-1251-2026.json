@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1251-2026",
+ "title": "Law to raise fines for illegal election spending",
+ "summary": "This bill would increase the cap on civil penalties the Campaign Finance Board can impose for violations of independent expenditure rules in city elections. Instead of a flat $10,000 limit, penalties could reach three times the amount of the improper contribution or expenditure. The change would take effect 120 days after becoming law.",
+ "model": "claude-sonnet-5",
+ "input_hash": "a6c5e0f812aad3e8"
+}

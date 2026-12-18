@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1242-2026",
+ "title": "Law to set response deadlines for 311 complaints",
+ "summary": "This bill would require every city agency to set a service level agreement establishing a maximum time to review and close each category of 311 requests or complaints, with agreements due by April 1, 2027. The 311 director would track these agreements, notify agencies of overdue requests, and post a public report on the agreements starting July 1, 2027 and quarterly thereafter.",
+ "model": "claude-sonnet-5",
+ "input_hash": "7737587784bb04e1"
+}

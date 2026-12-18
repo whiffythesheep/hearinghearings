@@ -1,0 +1,41 @@
+{
+ "file_number": "Res 0787-2026",
+ "slug": "res-0787-2026",
+ "legistar_id": "8354958",
+ "type": "Resolution",
+ "title": "Resolution approving the decision of the City Planning Commission on ULURP No. C 260190 ZSX, for a Zoning Special Permit (L.U. No. 161).",
+ "status": "Adopted",
+ "sponsors": [
+  "Kevin C. Riley",
+  "Christopher Marte"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Res. No. 787",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217963&GUID=A282E460-44E7-4401-915A-B251CDEE0C94"
+  },
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217964&GUID=B47E474F-C20E-4B25-B844-7C3AA099C578"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-15",
+   "body": "Committee on Land Use",
+   "action": "Approved by Committee",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8354958&GUID=84963374-87F3-4364-BE10-CBC552DF18DE"
+}

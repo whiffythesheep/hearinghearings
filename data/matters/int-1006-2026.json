@@ -4,7 +4,7 @@
  "legistar_id": "8170043",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to cleaning and disinfection requirements for cooling towers",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Virginia Maloney",
   "Yusef Salaam",
@@ -12,6 +12,9 @@
   "Mercedes Narcisse",
   "Crystal Hudson",
   "Amanda C. Farías",
+  "Carmen N. De La Rosa",
+  "Farah N. Louis",
+  "James F. Gennaro",
   "Public Advocate Jumaane Williams"
  ],
  "by_request_of_mayor": false,
@@ -80,6 +83,11 @@
    "label": "Proposed Int. No. 1006-A Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218050&GUID=EB8BD3DD-EE46-4577-BA7F-224DCB9D0627"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220247&GUID=CFA80F34-0EAB-4065-B0D3-CE17530ADBCC"
   }
  ],
  "fiscal": {
@@ -105,6 +113,36 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218050&GUID=EB8BD3DD-EE46-4577-BA7F-224DCB9D0627"
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
   {
    "date": "2026-09-02",
    "body": "Committee on Health",

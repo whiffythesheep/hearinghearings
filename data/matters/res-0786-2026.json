@@ -1,0 +1,41 @@
+{
+ "file_number": "Res 0786-2026",
+ "slug": "res-0786-2026",
+ "legistar_id": "8354957",
+ "type": "Resolution",
+ "title": "Resolution approving the petition for a revocable consent for a sidewalk café located at 60-01 70th Avenue, Borough of Queens (Non-ULURP No. D 2650082809 SWQ; DOT No. 20260514040001; L.U. No. 158).",
+ "status": "Adopted",
+ "sponsors": [
+  "Kevin C. Riley",
+  "Farah N. Louis"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217965&GUID=9B9102CA-DE2F-44C0-9BD0-9183A84C720C"
+  },
+  {
+   "label": "Res. No. 786",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217966&GUID=E6510B49-6149-4D0E-87CE-40578DA421FA"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-15",
+   "body": "Committee on Land Use",
+   "action": "Approved by Committee",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8354957&GUID=43810DEA-B1B1-4802-B955-5FB7A8B1255B"
+}

@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1232-2026",
+ "title": "Law to require printed police summonses, not handwritten ones",
+ "summary": "This bill would require the NYPD to equip officers with handheld devices that print civil summonses, criminal summonses and desk appearance tickets instead of issuing handwritten forms. The police commissioner would choose which devices to use. The law would take effect 180 days after enactment.",
+ "model": "claude-sonnet-5",
+ "input_hash": "548308143cc51b7e"
+}

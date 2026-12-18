@@ -4,7 +4,7 @@
  "legistar_id": "8067773",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to the creation of additional annual income categories and corresponding exemption percentages for certain households eligible for the senior citizens homeowners’ exemption",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Simcha Felder",
   "Phil Wong",
@@ -22,6 +22,7 @@
   "Mercedes Narcisse",
   "Julie Won",
   "Eric Dinowitz",
+  "James F. Gennaro",
   "Frank Morano"
  ],
  "by_request_of_mayor": false,
@@ -79,7 +80,7 @@
   {
    "label": "Committee Report 12/17/26",
    "kind": "Committee Report",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219214&GUID=ABD44F01-DE13-4C6C-96EF-9AD56A62CB50"
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219997&GUID=A9F97F1B-AACD-4BA4-97A3-6796D338F91C"
   }
  ],
  "fiscal": {
@@ -105,6 +106,36 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=15865938&GUID=44B66630-F444-46F7-A382-2CA25BF9DBD7"
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Finance",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Finance",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Finance",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Finance",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
   {
    "date": "2026-09-18",
    "body": "Committee on Finance",

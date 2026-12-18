@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1237-2026",
+ "title": "Law to require annual report on residential fire risks",
+ "summary": "This bill would require the FDNY to rate each community district's risk of residential fires and fire deaths and update the ratings annually. FDNY would submit a public annual report with fire and fire death data, including demographic breakdowns, and maintain an interactive map of the ratings. The first ratings are due within 6 months of enactment and the first report within 18 months.",
+ "model": "claude-sonnet-5",
+ "input_hash": "1bafa72f36bb37d3"
+}

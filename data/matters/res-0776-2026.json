@@ -1,0 +1,36 @@
+{
+ "file_number": "Res 0776-2026",
+ "slug": "res-0776-2026",
+ "legistar_id": "8355585",
+ "type": "Resolution",
+ "title": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, S.10748, the FUTURES Act",
+ "status": "Committee",
+ "sponsors": [
+  "Justin E. Sanchez",
+  "Shanel Thomas-Henry"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Res. No. 776",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219792&GUID=5484DE9D-B665-4162-ABE5-31CD2C6EC342"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8355585&GUID=7FAA8E2E-6A97-40A6-87BA-464AA856D5D9"
+}

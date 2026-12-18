@@ -1,0 +1,76 @@
+{
+ "file_number": "Res 0778-2026",
+ "slug": "res-0778-2026",
+ "legistar_id": "8348289",
+ "type": "Resolution",
+ "title": "Resolution calling on the United States Congress to pass and the President to sign H.R. 11193, known as the Patients Before Algorithms Act",
+ "status": "Committee",
+ "sponsors": [
+  "Lynn C. Schulman"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Res. No. 778",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16204394&GUID=3FA2EE55-0455-4545-BDA5-0FD51A91A499"
+  },
+  {
+   "label": "Committee Report 12/11/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16209934&GUID=AD8E21F3-9DC4-4BFD-969F-78E5E2ACF56E"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Hospitals",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Health",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Technology",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Hospitals",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Technology",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
+   "body": "Committee on Health",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8348289&GUID=30A1899B-7866-4906-B63B-F7CF509F1AE2"
+}

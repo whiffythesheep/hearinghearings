@@ -1,0 +1,102 @@
+{
+ "file_number": "Int 1249-2026",
+ "slug": "int-1249-2026",
+ "legistar_id": "8344370",
+ "type": "Introduction",
+ "title": "A Local Law in relation to requiring the department of health and mental hygiene to study the disparate impacts of prediction market trading",
+ "status": "Committee",
+ "sponsors": [
+  "Shanel Thomas-Henry",
+  "Lynn C. Schulman",
+  "Shahana K. Hanif"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 1249",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196684&GUID=D4BBF975-1424-4ADF-91FE-D1056C758571"
+  },
+  {
+   "label": "Int. No. 1249",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196685&GUID=53020FA4-020E-4F19-945E-C8C631D0F10E"
+  },
+  {
+   "label": "Committee Report 12/14/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214593&GUID=B3F7EE55-CFD0-4141-9108-D7C772F32AF5"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16212063&GUID=9D553663-65E1-454E-8D57-329642DB273D"
+  },
+  {
+   "label": "Exhibit: OID Report",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214656&GUID=4E07945E-8255-47A2-921F-E46CD9433375"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "net": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16212063&GUID=9D553663-65E1-454E-8D57-329642DB273D"
+ },
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Oversight and Investigations",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Oversight and Investigations",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8344370&GUID=03A48C4D-6952-45BB-94AD-D6FC3DC9D937"
+}

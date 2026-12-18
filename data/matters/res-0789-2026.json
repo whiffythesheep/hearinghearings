@@ -1,0 +1,41 @@
+{
+ "file_number": "Res 0789-2026",
+ "slug": "res-0789-2026",
+ "legistar_id": "8354962",
+ "type": "Resolution",
+ "title": "Resolution approving the decision of the City Planning Commission on ULURP No. N 260336 ZAX, for the grant of an authorization pursuant to Section 62-822(a) of the Zoning Resolution to modify waterfront public access area requirements. (L.U. No. 163).",
+ "status": "Adopted",
+ "sponsors": [
+  "Kevin C. Riley",
+  "Christopher Marte"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217973&GUID=2057F988-6B8F-4694-A3C7-938E4E175413"
+  },
+  {
+   "label": "Res. No. 789",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217974&GUID=6C08DD2C-1969-4373-9B78-5BC598DE5B8B"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-15",
+   "body": "Committee on Land Use",
+   "action": "Approved by Committee",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8354962&GUID=CA9454F5-E27B-481C-A84C-F965ACCAE09A"
+}

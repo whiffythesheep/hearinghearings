@@ -4,7 +4,7 @@
  "legistar_id": "8170064",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to evictions of older adult tenants",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Darlene Mealy",
   "Farah N. Louis",
@@ -21,7 +21,8 @@
   "Kayla Santosuosso",
   "Phil Wong",
   "Julie Won",
-  "Eric Dinowitz"
+  "Eric Dinowitz",
+  "James F. Gennaro"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -84,6 +85,11 @@
    "label": "Proposed Int. No. 1011-A Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219402&GUID=1C3FE6C0-0F34-4CB2-A9A1-0E9BAF943295"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220423&GUID=9C57D412-C4CC-4CC2-96CE-AD7AF5EA9236"
   }
  ],
  "fiscal": {
@@ -110,6 +116,36 @@
  },
  "history": [
   {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
+  {
    "date": "2026-09-18",
    "body": "Committee on Aging",
    "action": "Hearing Held by Committee",
@@ -123,8 +159,8 @@
   },
   {
    "date": "2026-09-18",
-   "body": "Committee on Disabilities",
-   "action": "Laid Over by Committee",
+   "body": "Committee on Finance",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {
@@ -141,8 +177,8 @@
   },
   {
    "date": "2026-09-18",
-   "body": "Committee on Finance",
-   "action": "Hearing Held by Committee",
+   "body": "Committee on Disabilities",
+   "action": "Laid Over by Committee",
    "result": ""
   },
   {

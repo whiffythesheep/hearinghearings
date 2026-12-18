@@ -1,0 +1,46 @@
+{
+ "file_number": "Int 1234-2026",
+ "slug": "int-1234-2026",
+ "legistar_id": "8355533",
+ "type": "Introduction",
+ "title": "A Local Law to amend the administrative code of the city of New York, in relation to a program to inform landlords about their rights and requirements related to protecting tenants from unlawful immigration-related inquiries into lease information without a judicial warrant",
+ "status": "Committee",
+ "sponsors": [
+  "Elsie Encarnación",
+  "Shahana K. Hanif"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 1234",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219706&GUID=653F005C-8EA6-4C72-BF24-852E100E348A"
+  },
+  {
+   "label": "Int. No. 1234",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219707&GUID=E02714F0-4566-484C-A151-E82126DFFA60"
+  },
+  {
+   "label": "Memorandum in Support",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219709&GUID=06BAFC83-89FA-4EED-9EFD-F45D975A0981"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8355533&GUID=FBF28B3E-8679-434A-BEED-2D1A632C6691"
+}

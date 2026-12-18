@@ -4,7 +4,7 @@
  "legistar_id": "8237419",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to establishing a pilot program for reporting Legionella test results to the department of health and mental hygiene, and to repeal such amendments upon the expiration thereof",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Lynn C. Schulman",
   "Virginia Maloney",
@@ -12,7 +12,9 @@
   "Farah N. Louis",
   "Crystal Hudson",
   "Mercedes Narcisse",
-  "Amanda C. Farías"
+  "Amanda C. Farías",
+  "Carmen N. De La Rosa",
+  "James F. Gennaro"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -85,6 +87,11 @@
    "label": "Proposed Int. No. 1094-A Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218055&GUID=67EFEC3C-F472-4697-B910-FF9A0D2B610D"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220249&GUID=84C540FA-C9A8-41F5-A762-A9D0DF7BDDF3"
   }
  ],
  "fiscal": {
@@ -110,6 +117,36 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218055&GUID=67EFEC3C-F472-4697-B910-FF9A0D2B610D"
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
   {
    "date": "2026-10-19",
    "body": "Committee on Health",

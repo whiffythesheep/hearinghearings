@@ -4,7 +4,7 @@
  "legistar_id": "8170196",
  "type": "Resolution",
  "title": "Resolution calling on the New York State Legislature to pass, and the Governor to sign, legislation authorizing the City of New York to provide a full exemption from real property taxation to homeowners eligible for the Senior Citizen Homeowners’ Exemption (SCHE) and whose household’s only source of income is Social Security",
- "status": "Laid Over in Committee",
+ "status": "Adopted",
  "sponsors": [
   "Susan Zhuang",
   "Phil Wong",
@@ -65,10 +65,45 @@
    "label": "Committee Report 12/17/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217132&GUID=AE97E141-BABF-4562-857A-02189F785798"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220427&GUID=11B3F6B4-B906-427D-979B-3847D4B79827"
   }
  ],
  "fiscal": null,
  "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
   {
    "date": "2026-09-18",
    "body": "Committee on Aging",
@@ -78,6 +113,12 @@
   {
    "date": "2026-09-18",
    "body": "Committee on Disabilities",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-18",
+   "body": "Committee on Finance",
    "action": "Hearing Held by Committee",
    "result": ""
   },
@@ -103,12 +144,6 @@
    "date": "2026-09-18",
    "body": "Committee on Finance",
    "action": "Amendment Proposed by Comm",
-   "result": ""
-  },
-  {
-   "date": "2026-09-18",
-   "body": "Committee on Finance",
-   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

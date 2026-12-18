@@ -1,0 +1,45 @@
+{
+ "file_number": "Res 0792-2026",
+ "slug": "res-0792-2026",
+ "legistar_id": "8355708",
+ "type": "Resolution",
+ "title": "RESOLUTION APPROVING THE APPOINTMENT BY THE MAYOR OF LORELEI SALAS AS A MEMBER OF THE NEW YORK CITY TAXI AND LIMOUSINE COMMISSION.",
+ "status": "Adopted",
+ "sponsors": [
+  "Sandra Ung"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Mayor's Nomination Letter",
+   "kind": "Message or letter",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220066&GUID=7E2F933D-2C2E-430D-9D69-30D41A0F7F3E"
+  },
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220074&GUID=F6942ED5-077F-4CED-8574-0B6562CCB805"
+  },
+  {
+   "label": "Res. No. 792",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220075&GUID=140B5AC5-922A-42FE-A8A0-AF817F896ECF"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Rules, Privileges, Elections, Standards and Ethics",
+   "action": "Approved by Committee",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8355708&GUID=32A995A2-ECF8-4C3D-B6E5-9FC9F38AB14D"
+}

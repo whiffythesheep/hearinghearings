@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1228-2026",
+ "title": "Law to require bail recommendations based on ability to pay",
+ "summary": "This bill would require the Mayor's Office of Criminal Justice and pretrial services organizations to create a tool assessing a defendant's ability to pay bail, with assessments performed with the defendant's consent before or after arraignment. Pretrial organizations would report weekly to the city on bail recommended versus bail fixed, and the office would publish a detailed biannual report starting June 30, 2027. The law would take effect 120 days after enactment.",
+ "model": "claude-sonnet-5",
+ "input_hash": "91ee4e233d82ac4e"
+}

@@ -4,7 +4,7 @@
  "body": "Committee on Finance",
  "location": "250 Broadway - 8th Floor - Hearing Room 1 VOTE*",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1470207&GUID=9E0799DC-2AFB-4295-87CA-17994B00A597&Search=",
  "items": [
   {
@@ -13,10 +13,117 @@
    "name": "Establishing a universal application system for the senior citizen rent increase exemption program and disability rent increase exemption program.",
    "sponsor": "Christopher Marte",
    "agenda_note": "Proposed Int. No. 307-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "7862322",
    "legistar_guid": "1ADDB264-A734-4ED7-BA0C-351B932AF950"
+  },
+  {
+   "file_number": "Int 0307-2026",
+   "type": "Introduction",
+   "name": "Establishing a universal application system for the senior citizen rent increase exemption program and disability rent increase exemption program.",
+   "sponsor": "Christopher Marte",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "7862322",
+   "legistar_guid": "1ADDB264-A734-4ED7-BA0C-351B932AF950"
+  },
+  {
+   "file_number": "Int 0307-2026",
+   "type": "Introduction",
+   "name": "Establishing a universal application system for the senior citizen rent increase exemption program and disability rent increase exemption program.",
+   "sponsor": "Christopher Marte",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "7862322",
+   "legistar_guid": "1ADDB264-A734-4ED7-BA0C-351B932AF950"
+  },
+  {
+   "file_number": "Int 0307-2026",
+   "type": "Introduction",
+   "name": "Establishing a universal application system for the senior citizen rent increase exemption program and disability rent increase exemption program.",
+   "sponsor": "Christopher Marte",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "7862322",
+   "legistar_guid": "1ADDB264-A734-4ED7-BA0C-351B932AF950",
+   "tally": {
+    "Affirmative": 16,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shaun Abreu",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Alexa Avilés",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Selvena N. Brooks-Powers",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Oswald J. Feliz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "James F. Gennaro",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lincoln Restler",
+     "vote": "Absent"
+    },
+    {
+     "name": "Justin E. Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Phil Wong",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "Int 0934-2026",
@@ -24,10 +131,117 @@
    "name": "The creation of additional annual income categories and corresponding exemption percentages for certain households eligible for the senior citizens homeowners’ exemption.",
    "sponsor": "Simcha Felder",
    "agenda_note": "Proposed Int. No. 934-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "8067773",
    "legistar_guid": "4ADE40B6-E53A-4CF4-8522-298113D06D33"
+  },
+  {
+   "file_number": "Int 0934-2026",
+   "type": "Introduction",
+   "name": "The creation of additional annual income categories and corresponding exemption percentages for certain households eligible for the senior citizens homeowners’ exemption.",
+   "sponsor": "Simcha Felder",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "8067773",
+   "legistar_guid": "4ADE40B6-E53A-4CF4-8522-298113D06D33"
+  },
+  {
+   "file_number": "Int 0934-2026",
+   "type": "Introduction",
+   "name": "The creation of additional annual income categories and corresponding exemption percentages for certain households eligible for the senior citizens homeowners’ exemption.",
+   "sponsor": "Simcha Felder",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "8067773",
+   "legistar_guid": "4ADE40B6-E53A-4CF4-8522-298113D06D33"
+  },
+  {
+   "file_number": "Int 0934-2026",
+   "type": "Introduction",
+   "name": "The creation of additional annual income categories and corresponding exemption percentages for certain households eligible for the senior citizens homeowners’ exemption.",
+   "sponsor": "Simcha Felder",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "8067773",
+   "legistar_guid": "4ADE40B6-E53A-4CF4-8522-298113D06D33",
+   "tally": {
+    "Affirmative": 16,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shaun Abreu",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Alexa Avilés",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Selvena N. Brooks-Powers",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Oswald J. Feliz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "James F. Gennaro",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lincoln Restler",
+     "vote": "Absent"
+    },
+    {
+     "name": "Justin E. Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Phil Wong",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "Int 1010-2026",
@@ -35,10 +249,117 @@
    "name": "Increasing the maximum income level qualifying for the senior citizen homeowner’s exemption and the disabled homeowner’s exemption.",
    "sponsor": "Christopher Marte",
    "agenda_note": "Proposed Int. No. 1010-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "8170044",
    "legistar_guid": "C23ACB4C-16F6-4F9E-A510-EAA977B219EE"
+  },
+  {
+   "file_number": "Int 1010-2026",
+   "type": "Introduction",
+   "name": "Increasing the maximum income level qualifying for the senior citizen homeowner’s exemption and the disabled homeowner’s exemption.",
+   "sponsor": "Christopher Marte",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "8170044",
+   "legistar_guid": "C23ACB4C-16F6-4F9E-A510-EAA977B219EE"
+  },
+  {
+   "file_number": "Int 1010-2026",
+   "type": "Introduction",
+   "name": "Increasing the maximum income level qualifying for the senior citizen homeowner’s exemption and the disabled homeowner’s exemption.",
+   "sponsor": "Christopher Marte",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "8170044",
+   "legistar_guid": "C23ACB4C-16F6-4F9E-A510-EAA977B219EE"
+  },
+  {
+   "file_number": "Int 1010-2026",
+   "type": "Introduction",
+   "name": "Increasing the maximum income level qualifying for the senior citizen homeowner’s exemption and the disabled homeowner’s exemption.",
+   "sponsor": "Christopher Marte",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "8170044",
+   "legistar_guid": "C23ACB4C-16F6-4F9E-A510-EAA977B219EE",
+   "tally": {
+    "Affirmative": 16,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shaun Abreu",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Alexa Avilés",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Selvena N. Brooks-Powers",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Oswald J. Feliz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "James F. Gennaro",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lincoln Restler",
+     "vote": "Absent"
+    },
+    {
+     "name": "Justin E. Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Phil Wong",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "Int 1072-2026",
@@ -46,10 +367,117 @@
    "name": "The dissemination of information on the rent freeze program and training for participating agencies.",
    "sponsor": "Chris Banks",
    "agenda_note": "Proposed Int. No. 1072-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "8207563",
    "legistar_guid": "9839F73C-0E53-4733-B8C6-E48573551EC7"
+  },
+  {
+   "file_number": "Int 1072-2026",
+   "type": "Introduction",
+   "name": "The dissemination of information on the rent freeze program and training for participating agencies.",
+   "sponsor": "Chris Banks",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "8207563",
+   "legistar_guid": "9839F73C-0E53-4733-B8C6-E48573551EC7"
+  },
+  {
+   "file_number": "Int 1072-2026",
+   "type": "Introduction",
+   "name": "The dissemination of information on the rent freeze program and training for participating agencies.",
+   "sponsor": "Chris Banks",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "8207563",
+   "legistar_guid": "9839F73C-0E53-4733-B8C6-E48573551EC7"
+  },
+  {
+   "file_number": "Int 1072-2026",
+   "type": "Introduction",
+   "name": "The dissemination of information on the rent freeze program and training for participating agencies.",
+   "sponsor": "Chris Banks",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "8207563",
+   "legistar_guid": "9839F73C-0E53-4733-B8C6-E48573551EC7",
+   "tally": {
+    "Affirmative": 16,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shaun Abreu",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Alexa Avilés",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Selvena N. Brooks-Powers",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Oswald J. Feliz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "James F. Gennaro",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lincoln Restler",
+     "vote": "Absent"
+    },
+    {
+     "name": "Justin E. Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Phil Wong",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "Res 0470-2026",
@@ -57,21 +485,213 @@
    "name": "Permit other qualifying members of a household to qualify for the disability rent increase exemption. (S.3563/A.10927)",
    "sponsor": "Susan Zhuang",
    "agenda_note": "Proposed Res. No. 470-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "8027984",
    "legistar_guid": "C0E30047-5CD0-4D7D-BC24-D0E78F25A619"
   },
   {
-   "file_number": "T2026-2940",
+   "file_number": "Res 0470-2026",
+   "type": "Resolution",
+   "name": "Permit other qualifying members of a household to qualify for the disability rent increase exemption. (S.3563/A.10927)",
+   "sponsor": "Susan Zhuang",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "8027984",
+   "legistar_guid": "C0E30047-5CD0-4D7D-BC24-D0E78F25A619"
+  },
+  {
+   "file_number": "Res 0470-2026",
+   "type": "Resolution",
+   "name": "Permit other qualifying members of a household to qualify for the disability rent increase exemption. (S.3563/A.10927)",
+   "sponsor": "Susan Zhuang",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "8027984",
+   "legistar_guid": "C0E30047-5CD0-4D7D-BC24-D0E78F25A619"
+  },
+  {
+   "file_number": "Res 0470-2026",
+   "type": "Resolution",
+   "name": "Permit other qualifying members of a household to qualify for the disability rent increase exemption. (S.3563/A.10927)",
+   "sponsor": "Susan Zhuang",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "8027984",
+   "legistar_guid": "C0E30047-5CD0-4D7D-BC24-D0E78F25A619",
+   "tally": {
+    "Affirmative": 16,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shaun Abreu",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Alexa Avilés",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Selvena N. Brooks-Powers",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Oswald J. Feliz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "James F. Gennaro",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lincoln Restler",
+     "vote": "Absent"
+    },
+    {
+     "name": "Justin E. Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Phil Wong",
+     "vote": "Affirmative"
+    }
+   ]
+  },
+  {
+   "file_number": "Res 0771-2026",
    "type": "Resolution",
    "name": "Resolution approving the new designation and changes in the designation of certain organizations to receive funding in the Expense Budget.",
    "sponsor": "Linda Lee",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
    "result": "",
    "legistar_id": "8344368",
    "legistar_guid": "0097DE66-7135-4945-AFD3-8325591C46D5"
+  },
+  {
+   "file_number": "Res 0771-2026",
+   "type": "Resolution",
+   "name": "Resolution approving the new designation and changes in the designation of certain organizations to receive funding in the Expense Budget.",
+   "sponsor": "Linda Lee",
+   "agenda_note": "",
+   "action": "P-C Item Approved by Comm",
+   "result": "Pass",
+   "legistar_id": "8344368",
+   "legistar_guid": "0097DE66-7135-4945-AFD3-8325591C46D5",
+   "tally": {
+    "Affirmative": 16,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shaun Abreu",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Alexa Avilés",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Selvena N. Brooks-Powers",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Oswald J. Feliz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "James F. Gennaro",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lincoln Restler",
+     "vote": "Absent"
+    },
+    {
+     "name": "Justin E. Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Phil Wong",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "M 0106-2026",
@@ -79,54 +699,479 @@
    "name": "Appropriation of new City revenues in Fiscal Year 2027 in the amount of $1.153 billion (MN-2).",
    "sponsor": "",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "8325334",
    "legistar_guid": "7DC3652C-592E-4F2E-9974-E636750A10A4"
   },
   {
-   "file_number": "T2026-2986",
+   "file_number": "M 0106-2026",
+   "type": "Communication",
+   "name": "Appropriation of new City revenues in Fiscal Year 2027 in the amount of $1.153 billion (MN-2).",
+   "sponsor": "",
+   "agenda_note": "",
+   "action": "Approved by Committee with Companion Resolution",
+   "result": "Pass",
+   "legistar_id": "8325334",
+   "legistar_guid": "7DC3652C-592E-4F2E-9974-E636750A10A4",
+   "tally": {
+    "Affirmative": 16,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shaun Abreu",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Alexa Avilés",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Selvena N. Brooks-Powers",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Oswald J. Feliz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "James F. Gennaro",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lincoln Restler",
+     "vote": "Absent"
+    },
+    {
+     "name": "Justin E. Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Phil Wong",
+     "vote": "Affirmative"
+    }
+   ]
+  },
+  {
+   "file_number": "LU 0169-2026",
    "type": "Land Use Application",
    "name": "HP Bronx OF 90 HDFC.HPO.FY27: Block 2785, Lot 20 and Block 2816, Lot 45, Bronx, Community District 4, Council District 16.",
    "sponsor": "Linda Lee",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
    "result": "",
    "legistar_id": "8344374",
    "legistar_guid": "71251CA4-5C6E-4D57-8C68-C5A89C35A7D1"
   },
   {
-   "file_number": "T2026-2987",
+   "file_number": "LU 0169-2026",
+   "type": "Land Use Application",
+   "name": "HP Bronx OF 90 HDFC.HPO.FY27: Block 2785, Lot 20 and Block 2816, Lot 45, Bronx, Community District 4, Council District 16.",
+   "sponsor": "Linda Lee",
+   "agenda_note": "",
+   "action": "P-C Item Approved by Committee with Companion Resolution",
+   "result": "Pass",
+   "legistar_id": "8344374",
+   "legistar_guid": "71251CA4-5C6E-4D57-8C68-C5A89C35A7D1",
+   "tally": {
+    "Affirmative": 16,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shaun Abreu",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Alexa Avilés",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Selvena N. Brooks-Powers",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Oswald J. Feliz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "James F. Gennaro",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lincoln Restler",
+     "vote": "Absent"
+    },
+    {
+     "name": "Justin E. Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Phil Wong",
+     "vote": "Affirmative"
+    }
+   ]
+  },
+  {
+   "file_number": "LU 0170-2026",
    "type": "Land Use Application",
    "name": "HP Bronx PP 178 HDFC.HPO.FY27: Block 2824, Lot 38, Block 3090, Lot 31, Block 3219, Lot 94, Block 4569, Lot 43, and Block 4857, Lot 82, Bronx, Community Districts 4, 6, 7, and 12, Council Districts 11, 12, 14, and 15.",
    "sponsor": "Linda Lee",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
    "result": "",
    "legistar_id": "8344375",
    "legistar_guid": "A76DB05B-B574-463B-8867-F8D7BB506DE0"
   },
   {
-   "file_number": "T2026-2988",
+   "file_number": "LU 0170-2026",
+   "type": "Land Use Application",
+   "name": "HP Bronx PP 178 HDFC.HPO.FY27: Block 2824, Lot 38, Block 3090, Lot 31, Block 3219, Lot 94, Block 4569, Lot 43, and Block 4857, Lot 82, Bronx, Community Districts 4, 6, 7, and 12, Council Districts 11, 12, 14, and 15.",
+   "sponsor": "Linda Lee",
+   "agenda_note": "",
+   "action": "P-C Item Approved by Committee with Companion Resolution",
+   "result": "Pass",
+   "legistar_id": "8344375",
+   "legistar_guid": "A76DB05B-B574-463B-8867-F8D7BB506DE0",
+   "tally": {
+    "Affirmative": 16,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shaun Abreu",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Alexa Avilés",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Selvena N. Brooks-Powers",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Oswald J. Feliz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "James F. Gennaro",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lincoln Restler",
+     "vote": "Absent"
+    },
+    {
+     "name": "Justin E. Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Phil Wong",
+     "vote": "Affirmative"
+    }
+   ]
+  },
+  {
+   "file_number": "LU 0171-2026",
    "type": "Land Use Application",
    "name": "HP Bronx CO 289 HDFC.HPO.FY27: Block 3058, Lot 1, Block 3214, Lot 86, Block 3220, Lot 96, Block 3293, Lots 54, 56 and 58, Block 3316, Lot 26, Block 3317, Lots 43, and Block 3356, Lot 104, Bronx, Community Districts 6 and 7, Council Districts 11, 14 and 15",
    "sponsor": "Linda Lee",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
    "result": "",
    "legistar_id": "8344376",
    "legistar_guid": "7B9D754D-27B6-4D4B-BEF3-BDB9D278D999"
   },
   {
-   "file_number": "T2026-2989",
+   "file_number": "LU 0171-2026",
+   "type": "Land Use Application",
+   "name": "HP Bronx CO 289 HDFC.HPO.FY27: Block 3058, Lot 1, Block 3214, Lot 86, Block 3220, Lot 96, Block 3293, Lots 54, 56 and 58, Block 3316, Lot 26, Block 3317, Lots 43, and Block 3356, Lot 104, Bronx, Community Districts 6 and 7, Council Districts 11, 14 and 15",
+   "sponsor": "Linda Lee",
+   "agenda_note": "",
+   "action": "P-C Item Approved by Committee with Companion Resolution",
+   "result": "Pass",
+   "legistar_id": "8344376",
+   "legistar_guid": "7B9D754D-27B6-4D4B-BEF3-BDB9D278D999",
+   "tally": {
+    "Affirmative": 16,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shaun Abreu",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Alexa Avilés",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Selvena N. Brooks-Powers",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Oswald J. Feliz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "James F. Gennaro",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lincoln Restler",
+     "vote": "Absent"
+    },
+    {
+     "name": "Justin E. Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Phil Wong",
+     "vote": "Affirmative"
+    }
+   ]
+  },
+  {
+   "file_number": "LU 0172-2026",
    "type": "Land Use Application",
    "name": "Dreamyard UAC 3 HDFC.HPO.FY27: Block 2878, Lots 1, 5, and 44, Bronx, Community District 5, Council District 14.",
    "sponsor": "Linda Lee",
    "agenda_note": "Preconsidered",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
    "result": "",
    "legistar_id": "8344377",
    "legistar_guid": "2E56683A-7D7F-4596-B8F6-B905F91B0EE3"
+  },
+  {
+   "file_number": "LU 0172-2026",
+   "type": "Land Use Application",
+   "name": "Dreamyard UAC 3 HDFC.HPO.FY27: Block 2878, Lots 1, 5, and 44, Bronx, Community District 5, Council District 14.",
+   "sponsor": "Linda Lee",
+   "agenda_note": "",
+   "action": "P-C Item Approved by Committee with Companion Resolution",
+   "result": "Pass",
+   "legistar_id": "8344377",
+   "legistar_guid": "2E56683A-7D7F-4596-B8F6-B905F91B0EE3",
+   "tally": {
+    "Affirmative": 16,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shaun Abreu",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Alexa Avilés",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Selvena N. Brooks-Powers",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Oswald J. Feliz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "James F. Gennaro",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lincoln Restler",
+     "vote": "Absent"
+    },
+    {
+     "name": "Justin E. Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Phil Wong",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "T2026-0004",

@@ -1,0 +1,35 @@
+{
+ "file_number": "Res 0768-2026",
+ "slug": "res-0768-2026",
+ "legistar_id": "8355531",
+ "type": "Resolution",
+ "title": "Resolution calling on New York State Medicaid to reverse its decision to shift phosphate-lowering therapies from the pharmacy benefit payment model to requiring their provision by a patient’s dialysis center",
+ "status": "Committee",
+ "sponsors": [
+  "Harvey D. Epstein"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Res. No. 768",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219705&GUID=917379C6-2991-4D2D-8966-A5D562B08FBA"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8355531&GUID=2552A0F0-0075-4A3D-B546-87D3A53D46AC"
+}

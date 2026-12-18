@@ -1,0 +1,41 @@
+{
+ "file_number": "Res 0788-2026",
+ "slug": "res-0788-2026",
+ "legistar_id": "8354961",
+ "type": "Resolution",
+ "title": "Resolution approving the application submitted by the New York City Department of Housing Preservation and Development and the decision of the City Planning Commission on ULURP No. C 260193 HAX, approving the designation of an Urban Development Action Area, and Urban Development Action Area Project, and the disposition of city-owned property located at 63 Exterior Street (Block 2323, Lots 28 and 29) and 110 East 138th Street (Block 2323, Lot 43), Borough of the Bronx, Community District 1, to a developer selected by HPD (L.U. No. 162; C 260193 HAX).",
+ "status": "Adopted",
+ "sponsors": [
+  "Kevin C. Riley",
+  "Christopher Marte"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217971&GUID=B00DCDAC-1592-483E-8338-53AA1D5B4560"
+  },
+  {
+   "label": "Res. No. 788",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217972&GUID=4A08C10F-52FF-4EC3-9FAD-15B23B2A20DA"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-15",
+   "body": "Committee on Land Use",
+   "action": "Approved by Committee",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8354961&GUID=8129E09C-6296-4A4B-BEB7-355AC93651B9"
+}

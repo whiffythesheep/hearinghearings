@@ -4,7 +4,7 @@
  "body": "Committee on Cultural Affairs, Libraries and International Relations",
  "location": "250 Broadway - 8th Floor - Hearing Room 2 VOTE*",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1475216&GUID=FB705DC6-0261-4CA4-B698-9C9B9A400F17&Search=",
  "items": [
   {
@@ -13,10 +13,77 @@
    "name": "Designate Kwanzaa as a public holiday in New York.",
    "sponsor": "Nantasha M. Williams",
    "agenda_note": "Proposed Res. No. 164-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "7863376",
    "legistar_guid": "AA9713ED-A2EC-4580-9BBB-F7516D7F0DFD"
+  },
+  {
+   "file_number": "Res 0164-2026",
+   "type": "Resolution",
+   "name": "Designate Kwanzaa as a public holiday in New York.",
+   "sponsor": "Nantasha M. Williams",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "7863376",
+   "legistar_guid": "AA9713ED-A2EC-4580-9BBB-F7516D7F0DFD"
+  },
+  {
+   "file_number": "Res 0164-2026",
+   "type": "Resolution",
+   "name": "Designate Kwanzaa as a public holiday in New York.",
+   "sponsor": "Nantasha M. Williams",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "7863376",
+   "legistar_guid": "AA9713ED-A2EC-4580-9BBB-F7516D7F0DFD"
+  },
+  {
+   "file_number": "Res 0164-2026",
+   "type": "Resolution",
+   "name": "Designate Kwanzaa as a public holiday in New York.",
+   "sponsor": "Nantasha M. Williams",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "7863376",
+   "legistar_guid": "AA9713ED-A2EC-4580-9BBB-F7516D7F0DFD",
+   "tally": {
+    "Affirmative": 6,
+    "Absent": 1
+   },
+   "roll_call": [
+    {
+     "name": "Nantasha M. Williams",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Farah N. Louis",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Virginia Maloney",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Chi A. Ossé",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Althea V. Stevens",
+     "vote": "Absent"
+    },
+    {
+     "name": "Sandra Ung",
+     "vote": "Affirmative"
+    }
+   ]
   }
  ]
 }

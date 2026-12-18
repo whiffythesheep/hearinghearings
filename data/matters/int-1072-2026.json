@@ -4,7 +4,7 @@
  "legistar_id": "8207563",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to the dissemination of information on the rent freeze program and training for participating agencies",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Chris Banks",
   "Farah N. Louis",
@@ -12,7 +12,8 @@
   "Carmen N. De La Rosa",
   "Nantasha M. Williams",
   "Amanda C. Farías",
-  "Eric Dinowitz"
+  "Eric Dinowitz",
+  "James F. Gennaro"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -84,7 +85,7 @@
   {
    "label": "Committee Report 12/17/26",
    "kind": "Committee Report",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219216&GUID=9A1F3506-04AB-4B31-B9BC-2F4EAD6BDC35"
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219999&GUID=13FED514-572D-4987-BA4C-D2DC60A5807F"
   }
  ],
  "fiscal": {
@@ -110,6 +111,36 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216539&GUID=A2F7BD11-E878-453B-AFF3-82EB942FB635"
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Finance",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Finance",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Finance",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Finance",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
   {
    "date": "2026-09-24",
    "body": "City Council",
@@ -142,12 +173,6 @@
   },
   {
    "date": "2026-09-18",
-   "body": "Committee on Disabilities",
-   "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-09-18",
    "body": "Committee on Aging",
    "action": "P-C Item Laid Over by Comm",
    "result": ""
@@ -156,6 +181,12 @@
    "date": "2026-09-18",
    "body": "Committee on Finance",
    "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-09-18",
+   "body": "Committee on Disabilities",
+   "action": "Laid Over by Committee",
    "result": ""
   }
  ],

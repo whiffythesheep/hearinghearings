@@ -1,0 +1,7 @@
+{
+ "file_number": "Int 1238-2026",
+ "title": "Law to require a safety course for scooters and bikes",
+ "summary": "This bill would require the Department of Transportation to create a micromobility device safety course, offered monthly in every borough and online, with certificates of completion tracked in a database accessible to police. People age 13 and older without a learner's permit would need a certificate before operating a bicycle, e-bike, scooter or similar device. Violators would face a civil penalty of $100 to $250, with notices served on parents for minors.",
+ "model": "claude-sonnet-5",
+ "input_hash": "10c908d5be3b2966"
+}

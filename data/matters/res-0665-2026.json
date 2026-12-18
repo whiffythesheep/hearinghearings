@@ -4,7 +4,7 @@
  "legistar_id": "8279387",
  "type": "Resolution",
  "title": "Resolution calling on the United States federal government to ratify the Convention on the Rights of Persons with Disabilities and to sign and ratify its Optional Protocol, in recognition of the Convention’s 20th anniversary",
- "status": "Laid Over in Committee",
+ "status": "Adopted",
  "sponsors": [
   "Shahana K. Hanif",
   "Sandy Nurse",
@@ -57,11 +57,46 @@
    "label": "Proposed Res. No. 665-A - 12/11/26",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16212696&GUID=7389D9D0-B722-4C11-90F9-3E438A65CC8B"
+  },
+  {
+   "label": "Committee Report 12/17/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219900&GUID=F9A9C06C-077F-437E-B877-94469CEB05B0"
   }
  ],
  "fiscal": null,
  "history": [
   {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Disabilities",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Disabilities",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Disabilities",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Disabilities",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
+  {
    "date": "2026-10-16",
    "body": "Committee on Civil and Human Rights",
    "action": "Hearing Held by Committee",
@@ -75,13 +110,13 @@
   },
   {
    "date": "2026-10-16",
-   "body": "Committee on Civil and Human Rights",
+   "body": "Committee on Disabilities",
    "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-10-16",
-   "body": "Committee on Disabilities",
+   "body": "Committee on Civil and Human Rights",
    "action": "Laid Over by Committee",
    "result": ""
   },

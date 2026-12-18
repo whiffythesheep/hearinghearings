@@ -4,19 +4,79 @@
  "body": "Committee on Parks and Recreation",
  "location": "250 Broadway - 8th Floor - Hearing Room 2 VOTE*",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1474677&GUID=54AF1049-934B-467E-BCC8-D66E0631FE8A&Search=",
  "items": [
   {
-   "file_number": "T2026-2996",
+   "file_number": "Int 1227-2026",
    "type": "Introduction",
    "name": "The naming of 87 thoroughfares and public places.",
    "sponsor": "Shaun Abreu",
    "agenda_note": "",
-   "action": "",
+   "action": "Hearing on P-C Item by Comm",
    "result": "",
    "legistar_id": "8351634",
    "legistar_guid": "4F147542-A2AE-4AD3-AD54-7C022987AF86"
+  },
+  {
+   "file_number": "Int 1227-2026",
+   "type": "Introduction",
+   "name": "The naming of 87 thoroughfares and public places.",
+   "sponsor": "Shaun Abreu",
+   "agenda_note": "",
+   "action": "P-C Item Approved by Comm",
+   "result": "Pass",
+   "legistar_id": "8351634",
+   "legistar_guid": "4F147542-A2AE-4AD3-AD54-7C022987AF86",
+   "tally": {
+    "Affirmative": 11
+   },
+   "roll_call": [
+    {
+     "name": "Ty Hankerson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shekar Krishnan",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Linda Lee",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Christopher Marte",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Frank Morano",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Mercedes Narcisse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Sandy Nurse",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Yusef Salaam",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Pierina Ana Sanchez",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Kayla Santosuosso",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Sandra Ung",
+     "vote": "Affirmative"
+    }
+   ]
   }
  ]
 }

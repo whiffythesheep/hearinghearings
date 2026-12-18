@@ -4,7 +4,7 @@
  "legistar_id": "8336768",
  "type": "Communication",
  "title": "Sara Egendorf, Council candidate for appointment to the Soil and Water Conservation District Board Pursuant to Sections 6 and 7 of the New York State Soil and Water Conservation Districts Law.",
- "status": "Laid Over in Committee",
+ "status": "Adopted",
  "sponsors": [],
  "by_request_of_mayor": false,
  "attachments": [
@@ -31,6 +31,24 @@
  ],
  "fiscal": null,
  "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Rules, Privileges, Elections, Standards and Ethics",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Rules, Privileges, Elections, Standards and Ethics",
+   "action": "Approved by Committee with Companion Resolution",
+   "result": "Pass"
+  },
   {
    "date": "2026-12-03",
    "body": "City Council",

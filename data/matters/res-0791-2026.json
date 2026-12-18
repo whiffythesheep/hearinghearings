@@ -1,0 +1,45 @@
+{
+ "file_number": "Res 0791-2026",
+ "slug": "res-0791-2026",
+ "legistar_id": "8355707",
+ "type": "Resolution",
+ "title": "RESOLUTION APPROVING THE APPOINTMENT BY THE MAYOR OF FELICIA SINGH AS A MEMBER OF THE NEW YORK CITY TAXI AND LIMOUSINE COMMISSION.",
+ "status": "Adopted",
+ "sponsors": [
+  "Sandra Ung"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Mayor's Nomination Letter",
+   "kind": "Message or letter",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220068&GUID=78DDAE28-A87A-47FC-A04D-42E23ED267E7"
+  },
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220071&GUID=3EBBB911-0D0C-4F96-BD6A-865F9BBC9ADB"
+  },
+  {
+   "label": "Res. No.",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220073&GUID=B6B9CD79-0EA8-4AF6-A283-D0D066EC33EA"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Rules, Privileges, Elections, Standards and Ethics",
+   "action": "Approved by Committee",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8355707&GUID=63086D87-C4C1-4BDF-857E-96F53750957C"
+}

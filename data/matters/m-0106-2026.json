@@ -4,7 +4,7 @@
  "legistar_id": "8325334",
  "type": "Communication",
  "title": "Communication from the Office of Management & Budget - Appropriation of new City revenues in Fiscal Year 2027 in the amount of $1.153 billion, pursuant to Section 107(e) of the New York City Charter (MN-2).",
- "status": "Committee",
+ "status": "Companion Pending Approval by Council",
  "sponsors": [],
  "by_request_of_mayor": false,
  "attachments": [
@@ -34,11 +34,6 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218758&GUID=C0740EFD-AFA3-4BFF-A91D-44AAB9FDCDE5"
   },
   {
-   "label": "Committee Report",
-   "kind": "Committee Report",
-   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218757&GUID=54DAFB45-A260-4A09-8494-65CD563C3450"
-  },
-  {
    "label": "Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218759&GUID=37154D8F-095B-4EC8-BADC-478047AF76F3"
@@ -52,6 +47,11 @@
    "label": "Res. No.",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218761&GUID=758032E6-B9A3-4C40-A820-A642572644FB"
+  },
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220001&GUID=5C9A9E2C-2F95-4FFA-BBFD-B4F261B3B142"
   }
  ],
  "fiscal": {
@@ -77,6 +77,18 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218759&GUID=37154D8F-095B-4EC8-BADC-478047AF76F3"
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Finance",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Finance",
+   "action": "Approved by Committee with Companion Resolution",
+   "result": "Pass"
+  },
   {
    "date": "2026-11-19",
    "body": "City Council",

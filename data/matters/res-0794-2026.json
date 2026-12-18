@@ -1,0 +1,40 @@
+{
+ "file_number": "Res 0794-2026",
+ "slug": "res-0794-2026",
+ "legistar_id": "8355710",
+ "type": "Resolution",
+ "title": "RESOLUTION APPROVING THE REAPPOINTMENT BY THE COUNCIL OF DAMIEN GRIFFIN AS A MEMBER OF THE NEW YORK CITY SOIL AND WATER CONSERVATION DISTRICT BOARD.",
+ "status": "Adopted",
+ "sponsors": [
+  "Sandra Ung"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Res. No. 794",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220078&GUID=3E73E2BD-D81C-4A61-A509-4B30174EC1BA"
+  },
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220079&GUID=3ED834CE-B936-418F-A0FE-280019AE9903"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Rules, Privileges, Elections, Standards and Ethics",
+   "action": "Approved by Committee",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8355710&GUID=A6ED7789-4800-4055-8BB0-B034AF394BC3"
+}

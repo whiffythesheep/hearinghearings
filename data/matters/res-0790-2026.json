@@ -1,0 +1,45 @@
+{
+ "file_number": "Res 0790-2026",
+ "slug": "res-0790-2026",
+ "legistar_id": "8355706",
+ "type": "Resolution",
+ "title": "RESOLUTION APPROVING THE APPOINTMENT BY THE MAYOR OF LIGIA GUALLPA AS A MEMBER OF THE NEW YORK CITY TAXI AND LIMOUSINE COMMISSION.",
+ "status": "Adopted",
+ "sponsors": [
+  "Sandra Ung"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Mayor's Nomination Letter",
+   "kind": "Message or letter",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220064&GUID=993F73AE-64C4-4DFA-BE30-F860E205847C"
+  },
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220069&GUID=FA28F127-409A-404F-92C4-1E8EB8DB241A"
+  },
+  {
+   "label": "Res. No. 790",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220070&GUID=B88E3877-1F8F-44A7-9163-B96799C79E2A"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Rules, Privileges, Elections, Standards and Ethics",
+   "action": "Approved by Committee",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8355706&GUID=46902ED9-3FBA-4FDF-96C8-558DFD1F0C0A"
+}

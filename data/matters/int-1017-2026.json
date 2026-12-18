@@ -4,7 +4,7 @@
  "legistar_id": "8170199",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring analyses of cooling towers associated with Legionnaires’ disease clusters",
- "status": "Laid Over in Committee",
+ "status": "Enacted (Mayor's Desk for Signature)",
  "sponsors": [
   "Shanel Thomas-Henry",
   "Harvey D. Epstein",
@@ -13,7 +13,10 @@
   "Mercedes Narcisse",
   "Nantasha M. Williams",
   "Crystal Hudson",
-  "Amanda C. Farías"
+  "Amanda C. Farías",
+  "Carmen N. De La Rosa",
+  "Farah N. Louis",
+  "James F. Gennaro"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -81,6 +84,11 @@
    "label": "Proposed Int. No. 1017-A Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218054&GUID=ECE795F1-5680-4329-88FA-FAF38688CFC7"
+  },
+  {
+   "label": "Committee Report - Stated Meeting",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220248&GUID=4CEDCD96-9CBE-47D3-99B5-1C44F5DA1921"
   }
  ],
  "fiscal": {
@@ -106,6 +114,36 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218054&GUID=ECE795F1-5680-4329-88FA-FAF38688CFC7"
  },
  "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Amendment Proposed by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Health",
+   "action": "Approved by Committee",
+   "result": "Pass"
+  },
   {
    "date": "2026-09-02",
    "body": "Committee on Health",

@@ -1,0 +1,40 @@
+{
+ "file_number": "Res 0793-2026",
+ "slug": "res-0793-2026",
+ "legistar_id": "8355709",
+ "type": "Resolution",
+ "title": "RESOLUTION APPROVING THE APPOINTMENT BY THE COUNCIL OF SARA EGENDORF AS A MEMBER OF THE NEW YORK CITY SOIL AND WATER CONSERVATION DISTRICT BOARD.",
+ "status": "Adopted",
+ "sponsors": [
+  "Sandra Ung"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Committee Report",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220077&GUID=0B734092-6531-45BA-8387-DF1DC6F12CAE"
+  },
+  {
+   "label": "Res. No. 793",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220076&GUID=D84D6CC9-4078-45C6-971B-780FDBB5EA63"
+  }
+ ],
+ "fiscal": null,
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Rules, Privileges, Elections, Standards and Ethics",
+   "action": "Approved by Committee",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8355709&GUID=44672780-52DB-46E4-86A8-63571BD914B9"
+}

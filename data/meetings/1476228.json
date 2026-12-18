@@ -4,7 +4,7 @@
  "body": "Committee on Aging",
  "location": "250 Broadway - 8th Floor - Hearing Room 3 VOTE*",
  "agenda_status": "Final",
- "minutes_status": "Draft",
+ "minutes_status": "Final",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1476228&GUID=4265F667-8D85-478C-8834-E7E28B693DC8&Search=",
  "items": [
   {
@@ -13,10 +13,76 @@
    "name": "Evictions of older adult tenants.",
    "sponsor": "Darlene Mealy",
    "agenda_note": "Proposed Int. No. 1011-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "8170064",
    "legistar_guid": "28217BDB-2D3F-415C-8F0F-8CA4DF15EB37"
+  },
+  {
+   "file_number": "Int 1011-2026",
+   "type": "Introduction",
+   "name": "Evictions of older adult tenants.",
+   "sponsor": "Darlene Mealy",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "8170064",
+   "legistar_guid": "28217BDB-2D3F-415C-8F0F-8CA4DF15EB37"
+  },
+  {
+   "file_number": "Int 1011-2026",
+   "type": "Introduction",
+   "name": "Evictions of older adult tenants.",
+   "sponsor": "Darlene Mealy",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "8170064",
+   "legistar_guid": "28217BDB-2D3F-415C-8F0F-8CA4DF15EB37"
+  },
+  {
+   "file_number": "Int 1011-2026",
+   "type": "Introduction",
+   "name": "Evictions of older adult tenants.",
+   "sponsor": "Darlene Mealy",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "8170064",
+   "legistar_guid": "28217BDB-2D3F-415C-8F0F-8CA4DF15EB37",
+   "tally": {
+    "Affirmative": 7
+   },
+   "roll_call": [
+    {
+     "name": "Susan Zhuang",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Gale A. Brewer",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Eric Dinowitz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lynn C. Schulman",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "Int 1088-2026",
@@ -24,10 +90,76 @@
    "name": "Informational toolkit on available programs, benefits, and services for older adults.",
    "sponsor": "Darlene Mealy",
    "agenda_note": "Proposed Int. No. 1088-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "8207446",
    "legistar_guid": "BAE5D00B-2045-4B5A-9C2A-F82225ABC20E"
+  },
+  {
+   "file_number": "Int 1088-2026",
+   "type": "Introduction",
+   "name": "Informational toolkit on available programs, benefits, and services for older adults.",
+   "sponsor": "Darlene Mealy",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "8207446",
+   "legistar_guid": "BAE5D00B-2045-4B5A-9C2A-F82225ABC20E"
+  },
+  {
+   "file_number": "Int 1088-2026",
+   "type": "Introduction",
+   "name": "Informational toolkit on available programs, benefits, and services for older adults.",
+   "sponsor": "Darlene Mealy",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "8207446",
+   "legistar_guid": "BAE5D00B-2045-4B5A-9C2A-F82225ABC20E"
+  },
+  {
+   "file_number": "Int 1088-2026",
+   "type": "Introduction",
+   "name": "Informational toolkit on available programs, benefits, and services for older adults.",
+   "sponsor": "Darlene Mealy",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "8207446",
+   "legistar_guid": "BAE5D00B-2045-4B5A-9C2A-F82225ABC20E",
+   "tally": {
+    "Affirmative": 7
+   },
+   "roll_call": [
+    {
+     "name": "Susan Zhuang",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Gale A. Brewer",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Eric Dinowitz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lynn C. Schulman",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "Res 0055-2026",
@@ -35,10 +167,76 @@
    "name": "Allow municipalities and localities that have a senior citizen rent increase exemption program to establish an automatic enrollment program. (S.2220/A.5232)",
    "sponsor": "Tiffany L. Cabán",
    "agenda_note": "Proposed Res. No. 55-B",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "7861759",
    "legistar_guid": "7329BDDB-4714-4BBD-85E3-772170E2895F"
+  },
+  {
+   "file_number": "Res 0055-2026",
+   "type": "Resolution",
+   "name": "Allow municipalities and localities that have a senior citizen rent increase exemption program to establish an automatic enrollment program. (S.2220/A.5232)",
+   "sponsor": "Tiffany L. Cabán",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "7861759",
+   "legistar_guid": "7329BDDB-4714-4BBD-85E3-772170E2895F"
+  },
+  {
+   "file_number": "Res 0055-2026",
+   "type": "Resolution",
+   "name": "Allow municipalities and localities that have a senior citizen rent increase exemption program to establish an automatic enrollment program. (S.2220/A.5232)",
+   "sponsor": "Tiffany L. Cabán",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "7861759",
+   "legistar_guid": "7329BDDB-4714-4BBD-85E3-772170E2895F"
+  },
+  {
+   "file_number": "Res 0055-2026",
+   "type": "Resolution",
+   "name": "Allow municipalities and localities that have a senior citizen rent increase exemption program to establish an automatic enrollment program. (S.2220/A.5232)",
+   "sponsor": "Tiffany L. Cabán",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "7861759",
+   "legistar_guid": "7329BDDB-4714-4BBD-85E3-772170E2895F",
+   "tally": {
+    "Affirmative": 7
+   },
+   "roll_call": [
+    {
+     "name": "Susan Zhuang",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Gale A. Brewer",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Eric Dinowitz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lynn C. Schulman",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "Res 0512-2026",
@@ -46,10 +244,76 @@
    "name": "Provide for a continuation of senior citizen rent increase exemption or disability rent increase exemption benefits after a period of ineligibility due to a head of household’s temporary increase in income. (S.4252/A.10721)",
    "sponsor": "Susan Zhuang",
    "agenda_note": "Proposed Res. No. 512-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "8067941",
    "legistar_guid": "B63C5BAC-9ADA-4683-B887-E2D261771A0C"
+  },
+  {
+   "file_number": "Res 0512-2026",
+   "type": "Resolution",
+   "name": "Provide for a continuation of senior citizen rent increase exemption or disability rent increase exemption benefits after a period of ineligibility due to a head of household’s temporary increase in income. (S.4252/A.10721)",
+   "sponsor": "Susan Zhuang",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "8067941",
+   "legistar_guid": "B63C5BAC-9ADA-4683-B887-E2D261771A0C"
+  },
+  {
+   "file_number": "Res 0512-2026",
+   "type": "Resolution",
+   "name": "Provide for a continuation of senior citizen rent increase exemption or disability rent increase exemption benefits after a period of ineligibility due to a head of household’s temporary increase in income. (S.4252/A.10721)",
+   "sponsor": "Susan Zhuang",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "8067941",
+   "legistar_guid": "B63C5BAC-9ADA-4683-B887-E2D261771A0C"
+  },
+  {
+   "file_number": "Res 0512-2026",
+   "type": "Resolution",
+   "name": "Provide for a continuation of senior citizen rent increase exemption or disability rent increase exemption benefits after a period of ineligibility due to a head of household’s temporary increase in income. (S.4252/A.10721)",
+   "sponsor": "Susan Zhuang",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "8067941",
+   "legistar_guid": "B63C5BAC-9ADA-4683-B887-E2D261771A0C",
+   "tally": {
+    "Affirmative": 7
+   },
+   "roll_call": [
+    {
+     "name": "Susan Zhuang",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Gale A. Brewer",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Eric Dinowitz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lynn C. Schulman",
+     "vote": "Affirmative"
+    }
+   ]
   },
   {
    "file_number": "Res 0610-2026",
@@ -57,10 +321,76 @@
    "name": "Authorizing the City of New York to provide a full exemption from real property taxation to homeowners eligible for the Senior Citizen Homeowners’ Exemption (SCHE) and whose household’s only source of income is Social Security.",
    "sponsor": "Susan Zhuang",
    "agenda_note": "Proposed Res. No. 610-A",
-   "action": "",
+   "action": "Hearing Held by Committee",
    "result": "",
    "legistar_id": "8170196",
    "legistar_guid": "E7373D3B-6824-47EA-9AA6-615575B627DF"
+  },
+  {
+   "file_number": "Res 0610-2026",
+   "type": "Resolution",
+   "name": "Authorizing the City of New York to provide a full exemption from real property taxation to homeowners eligible for the Senior Citizen Homeowners’ Exemption (SCHE) and whose household’s only source of income is Social Security.",
+   "sponsor": "Susan Zhuang",
+   "agenda_note": "",
+   "action": "Amendment Proposed by Comm",
+   "result": "",
+   "legistar_id": "8170196",
+   "legistar_guid": "E7373D3B-6824-47EA-9AA6-615575B627DF"
+  },
+  {
+   "file_number": "Res 0610-2026",
+   "type": "Resolution",
+   "name": "Authorizing the City of New York to provide a full exemption from real property taxation to homeowners eligible for the Senior Citizen Homeowners’ Exemption (SCHE) and whose household’s only source of income is Social Security.",
+   "sponsor": "Susan Zhuang",
+   "agenda_note": "",
+   "action": "Amended by Committee",
+   "result": "",
+   "legistar_id": "8170196",
+   "legistar_guid": "E7373D3B-6824-47EA-9AA6-615575B627DF"
+  },
+  {
+   "file_number": "Res 0610-2026",
+   "type": "Resolution",
+   "name": "Authorizing the City of New York to provide a full exemption from real property taxation to homeowners eligible for the Senior Citizen Homeowners’ Exemption (SCHE) and whose household’s only source of income is Social Security.",
+   "sponsor": "Susan Zhuang",
+   "agenda_note": "",
+   "action": "Approved by Committee",
+   "result": "Pass",
+   "legistar_id": "8170196",
+   "legistar_guid": "E7373D3B-6824-47EA-9AA6-615575B627DF",
+   "tally": {
+    "Affirmative": 7
+   },
+   "roll_call": [
+    {
+     "name": "Susan Zhuang",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Shirley Aldebol",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Gale A. Brewer",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Eric Dinowitz",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Crystal Hudson",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Darlene Mealy",
+     "vote": "Affirmative"
+    },
+    {
+     "name": "Lynn C. Schulman",
+     "vote": "Affirmative"
+    }
+   ]
   }
  ]
 }

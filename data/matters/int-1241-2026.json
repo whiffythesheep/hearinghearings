@@ -1,0 +1,102 @@
+{
+ "file_number": "Int 1241-2026",
+ "slug": "int-1241-2026",
+ "legistar_id": "8344369",
+ "type": "Introduction",
+ "title": "A Local Law in relation to a public awareness and education campaign on prediction market trading addiction, and to repeal such local law upon the expiration thereof",
+ "status": "Committee",
+ "sponsors": [
+  "Virginia Maloney",
+  "Lynn C. Schulman",
+  "Shahana K. Hanif"
+ ],
+ "by_request_of_mayor": false,
+ "attachments": [
+  {
+   "label": "Summary of Int. No. 1241",
+   "kind": "Summary",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16210598&GUID=94005EC2-9853-461F-9E50-4A8A0E234076"
+  },
+  {
+   "label": "Int. No. 1241",
+   "kind": "Bill text",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196682&GUID=E21F738D-9DA6-4CEA-8AAC-12B756363ED2"
+  },
+  {
+   "label": "Committee Report 12/14/26",
+   "kind": "Committee Report",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214591&GUID=FC02E89E-8073-4C58-8535-D0852360A326"
+  },
+  {
+   "label": "Fiscal Impact Statement - City Council",
+   "kind": "Fiscal Impact Statement",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16212062&GUID=3508E7FB-41CC-46CF-BC44-8297B6D70062"
+  },
+  {
+   "label": "Exhibit: OID Report",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16214654&GUID=828CF4F4-C00B-4691-93E9-59A05D29AB11"
+  }
+ ],
+ "fiscal": {
+  "revenues": {
+   "effective": 0,
+   "succeeding": 0,
+   "full": 0
+  },
+  "expenditures": {
+   "effective": 25000,
+   "succeeding": 100000,
+   "full": 100000
+  },
+  "net": {
+   "effective": -25000,
+   "succeeding": -100000,
+   "full": -100000
+  },
+  "effective_fy": "2027",
+  "omb_estimate": "The Office of Management and Budget did not provide an estimate.",
+  "omb_declined": false,
+  "label": "Fiscal Impact Statement - City Council",
+  "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16212062&GUID=3508E7FB-41CC-46CF-BC44-8297B6D70062"
+ },
+ "history": [
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
+   "action": "Introduced by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Oversight and Investigations",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Oversight and Investigations",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-14",
+   "body": "Committee on Consumer and Worker Protection",
+   "action": "P-C Item Laid Over by Comm",
+   "result": ""
+  }
+ ],
+ "legistar_url": "https://legistar.council.nyc.gov/LegislationDetail.aspx?ID=8344369&GUID=76779E6D-849F-42D6-ADDF-5650B38B9C52"
+}
