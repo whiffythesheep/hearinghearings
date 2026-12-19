@@ -85,6 +85,11 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16218050&GUID=EB8BD3DD-EE46-4577-BA7F-224DCB9D0627"
   },
   {
+   "label": "Hearing Testimony 12/17/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16222427&GUID=34F61DA5-35CF-4E47-82A3-8FB2796F02E6"
+  },
+  {
    "label": "Committee Report - Stated Meeting",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220247&GUID=CFA80F34-0EAB-4065-B0D3-CE17530ADBCC"
@@ -116,8 +121,8 @@
   {
    "date": "2026-12-17",
    "body": "City Council",
-   "action": "",
-   "result": ""
+   "action": "Approved by Council",
+   "result": "Pass"
   },
   {
    "date": "2026-12-17",

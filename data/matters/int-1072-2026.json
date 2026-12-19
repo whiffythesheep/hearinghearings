@@ -86,6 +86,11 @@
    "label": "Committee Report 12/17/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219999&GUID=13FED514-572D-4987-BA4C-D2DC60A5807F"
+  },
+  {
+   "label": "Hearing Testimony 12/17/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16222425&GUID=DD45297D-12BD-4D4E-9B87-06B942E6529D"
   }
  ],
  "fiscal": {
@@ -114,8 +119,8 @@
   {
    "date": "2026-12-17",
    "body": "City Council",
-   "action": "",
-   "result": ""
+   "action": "Approved by Council",
+   "result": "Pass"
   },
   {
    "date": "2026-12-17",
@@ -173,6 +178,12 @@
   },
   {
    "date": "2026-09-18",
+   "body": "Committee on Disabilities",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-18",
    "body": "Committee on Aging",
    "action": "P-C Item Laid Over by Comm",
    "result": ""
@@ -181,12 +192,6 @@
    "date": "2026-09-18",
    "body": "Committee on Finance",
    "action": "P-C Item Laid Over by Comm",
-   "result": ""
-  },
-  {
-   "date": "2026-09-18",
-   "body": "Committee on Disabilities",
-   "action": "Laid Over by Committee",
    "result": ""
   }
  ],

@@ -4,9 +4,10 @@
  "legistar_id": "8344372",
  "type": "Resolution",
  "title": "Resolution calling on the Centers for Medicare & Medicaid Services to approve New York State's request for a five-year extension of its Medicaid Section 1115 Demonstration Waiver, including continued support for the Social Care Network program",
- "status": "Committee",
+ "status": "Laid Over in Committee",
  "sponsors": [
-  "Lynn C. Schulman"
+  "Lynn C. Schulman",
+  "Farah N. Louis"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -26,7 +27,7 @@
   {
    "date": "2026-12-17",
    "body": "City Council",
-   "action": "",
+   "action": "Referred to Comm by Council",
    "result": ""
   },
   {
@@ -49,8 +50,8 @@
   },
   {
    "date": "2026-12-11",
-   "body": "Committee on Technology",
-   "action": "Hearing on P-C Item by Comm",
+   "body": "Committee on Health",
+   "action": "P-C Item Laid Over by Comm",
    "result": ""
   },
   {
@@ -67,8 +68,8 @@
   },
   {
    "date": "2026-12-11",
-   "body": "Committee on Health",
-   "action": "P-C Item Laid Over by Comm",
+   "body": "Committee on Technology",
+   "action": "Hearing on P-C Item by Comm",
    "result": ""
   }
  ],

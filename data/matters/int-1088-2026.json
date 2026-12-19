@@ -96,6 +96,11 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16217129&GUID=FEBEEABE-21A1-4C5B-B6BA-7E34A82D5453"
   },
   {
+   "label": "Hearing Testimony 12/17/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16222423&GUID=10ED9775-B8AA-4361-89E9-7D80985CFA6A"
+  },
+  {
    "label": "Proposed Int. No. 1088-A Fiscal Impact Statement - City Council",
    "kind": "Fiscal Impact Statement",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16219423&GUID=9DCE6D9D-7AAB-4EA5-AF46-2EBA85357F08"
@@ -132,8 +137,8 @@
   {
    "date": "2026-12-17",
    "body": "City Council",
-   "action": "",
-   "result": ""
+   "action": "Approved by Council",
+   "result": "Pass"
   },
   {
    "date": "2026-12-17",
@@ -191,6 +196,12 @@
   },
   {
    "date": "2026-09-18",
+   "body": "Committee on Disabilities",
+   "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-09-18",
    "body": "Committee on Aging",
    "action": "P-C Item Laid Over by Comm",
    "result": ""
@@ -199,12 +210,6 @@
    "date": "2026-09-18",
    "body": "Committee on Finance",
    "action": "P-C Item Laid Over by Comm",
-   "result": ""
-  },
-  {
-   "date": "2026-09-18",
-   "body": "Committee on Disabilities",
-   "action": "Laid Over by Committee",
    "result": ""
   }
  ],
