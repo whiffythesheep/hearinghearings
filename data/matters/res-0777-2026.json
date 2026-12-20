@@ -20,6 +20,11 @@
    "label": "Committee Report 12/11/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16209933&GUID=CA0533E7-5BA6-4540-9492-B6A0BCD0A931"
+  },
+  {
+   "label": "December 17, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16222871&GUID=456346AB-1CDC-43D8-8BA8-44813DD7A80C"
   }
  ],
  "fiscal": null,
@@ -50,6 +55,12 @@
   },
   {
    "date": "2026-12-11",
+   "body": "Committee on Technology",
+   "action": "Hearing on P-C Item by Comm",
+   "result": ""
+  },
+  {
+   "date": "2026-12-11",
    "body": "Committee on Health",
    "action": "P-C Item Laid Over by Comm",
    "result": ""
@@ -64,12 +75,6 @@
    "date": "2026-12-11",
    "body": "Committee on Technology",
    "action": "P-C Item Laid Over by Comm",
-   "result": ""
-  },
-  {
-   "date": "2026-12-11",
-   "body": "Committee on Technology",
-   "action": "Hearing on P-C Item by Comm",
    "result": ""
   }
  ],

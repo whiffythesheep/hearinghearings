@@ -93,6 +93,11 @@
    "label": "Committee Report - Stated Meeting",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220422&GUID=9ACDD627-A997-45F0-AD6D-F30B716889C4"
+  },
+  {
+   "label": "December 17, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16222898&GUID=CF28E02A-90FD-4130-8A58-D53BEC955D9E"
   }
  ],
  "fiscal": {
@@ -127,12 +132,6 @@
   {
    "date": "2026-12-17",
    "body": "Committee on Children and Youth",
-   "action": "Hearing Held by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-17",
-   "body": "Committee on Children and Youth",
    "action": "Amendment Proposed by Comm",
    "result": ""
   },
@@ -140,6 +139,12 @@
    "date": "2026-12-17",
    "body": "Committee on Children and Youth",
    "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Children and Youth",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

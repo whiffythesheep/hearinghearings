@@ -95,6 +95,11 @@
    "label": "Committee Report - Stated Meeting",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16220423&GUID=9C57D412-C4CC-4CC2-96CE-AD7AF5EA9236"
+  },
+  {
+   "label": "December 17, 2026 - Stated Meeting Agenda",
+   "kind": "Agenda",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16222896&GUID=9357058F-FAAC-4DC6-908D-8E2E1FDC73CE"
   }
  ],
  "fiscal": {
@@ -129,12 +134,6 @@
   {
    "date": "2026-12-17",
    "body": "Committee on Aging",
-   "action": "Hearing Held by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-17",
-   "body": "Committee on Aging",
    "action": "Amendment Proposed by Comm",
    "result": ""
   },
@@ -142,6 +141,12 @@
    "date": "2026-12-17",
    "body": "Committee on Aging",
    "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {
