@@ -128,6 +128,12 @@
   {
    "date": "2026-12-17",
    "body": "City Council",
+   "action": "Sent to Mayor by Council",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "City Council",
    "action": "Approved by Council",
    "result": "Pass"
   },
