@@ -4,7 +4,9 @@
  "legistar_id": "7862107",
  "type": "Introduction",
  "title": "A Local Law to amend the administrative code of the city of New York, in relation to requiring the department of education to distribute information about the importance of dental care",
- "status": "Enacted (Mayor's Desk for Signature)",
+ "status": "Enacted",
+ "law_number": "2026/181",
+ "enactment_date": "2026-12-19",
  "sponsors": [
   "Shekar Krishnan",
   "Farah N. Louis",
@@ -129,6 +131,12 @@
   "source": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16147016&GUID=35026179-E123-4C51-9F6E-071E81F7E50B"
  },
  "history": [
+  {
+   "date": "2026-12-19",
+   "body": "Administration",
+   "action": "City Charter Rule Adopted",
+   "result": ""
+  },
   {
    "date": "2026-11-19",
    "body": "City Council",

@@ -29,6 +29,16 @@
    "label": "Committee Report 12/10/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16202753&GUID=9232ECF7-54C6-44D2-A4F8-190F07758C5B"
+  },
+  {
+   "label": "Hearing Testimony 12/10/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16223390&GUID=2F8CA677-1D0D-4D2F-8C87-E1D2D200EA26"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 11-12-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16223189&GUID=2307FC4D-272F-4DD4-BE46-20D87796933C"
   }
  ],
  "fiscal": null,
@@ -60,13 +70,13 @@
   {
    "date": "2026-12-10",
    "body": "Committee on Workforce Development",
-   "action": "Hearing Held by Committee",
+   "action": "Laid Over by Committee",
    "result": ""
   },
   {
    "date": "2026-12-10",
    "body": "Committee on Workforce Development",
-   "action": "Laid Over by Committee",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

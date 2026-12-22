@@ -48,6 +48,16 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16198458&GUID=6DD7A96F-A2AC-418A-B26A-38484EEE8E9D"
   },
   {
+   "label": "Hearing Testimony 12/10/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16223482&GUID=84865C8D-B14C-45FB-AED9-8F7508B15C63"
+  },
+  {
+   "label": "Appearance Cards 12/10/26",
+   "kind": "Other",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16223485&GUID=79BB42BB-5618-407E-8AA7-8C8337B21622"
+  },
+  {
    "label": "Hearing Transcript 12/10/26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16221926&GUID=FD7979F9-1F17-4A1A-95CC-A0E917B7DD32"
@@ -84,12 +94,6 @@
   },
   {
    "date": "2026-12-10",
-   "body": "Committee on Transportation and Infrastructure",
-   "action": "Hearing Held by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-10",
    "body": "Committee on Public Safety",
    "action": "Laid Over by Committee",
    "result": ""
@@ -98,6 +102,12 @@
    "date": "2026-12-10",
    "body": "Committee on Transportation and Infrastructure",
    "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Transportation and Infrastructure",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

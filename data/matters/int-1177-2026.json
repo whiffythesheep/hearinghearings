@@ -46,6 +46,11 @@
    "label": "Hearing Testimony 11/24/26",
    "kind": "Hearing Testimony",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16175682&GUID=B75566FE-F6FD-4BA2-8775-8501F1EBCACB"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 11-12-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16223222&GUID=18F530E3-B333-44EA-9DC6-9A9709BCEDC1"
   }
  ],
  "fiscal": {
@@ -75,12 +80,6 @@
   },
   {
    "date": "2026-11-24",
-   "body": "Committee on Disabilities",
-   "action": "Hearing Held by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-11-24",
    "body": "Committee on Parks and Recreation",
    "action": "Laid Over by Committee",
    "result": ""
@@ -89,6 +88,12 @@
    "date": "2026-11-24",
    "body": "Committee on Disabilities",
    "action": "Laid Over by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-11-24",
+   "body": "Committee on Disabilities",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

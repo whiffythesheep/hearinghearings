@@ -62,6 +62,11 @@
    "label": "Committee Report 12/10/26",
    "kind": "Committee Report",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16202752&GUID=3694F8B2-8FC3-4FF8-82FF-BFB05EF4EA42"
+  },
+  {
+   "label": "Hearing Testimony 12/10/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16223389&GUID=BE0F1AB8-3E45-4197-BA42-4E627332EC12"
   }
  ],
  "fiscal": {
@@ -87,12 +92,6 @@
   },
   {
    "date": "2026-12-10",
-   "body": "Committee on Civil Service and Labor",
-   "action": "Hearing Held by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-10",
    "body": "Committee on Children and Youth",
    "action": "Amendment Proposed by Comm",
    "result": ""
@@ -112,7 +111,7 @@
   {
    "date": "2026-12-10",
    "body": "Committee on Civil Service and Labor",
-   "action": "Laid Over by Committee",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {
@@ -129,13 +128,7 @@
   },
   {
    "date": "2026-12-10",
-   "body": "Committee on Workforce Development",
-   "action": "Amended by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-10",
-   "body": "Committee on Workforce Development",
+   "body": "Committee on Civil Service and Labor",
    "action": "Laid Over by Committee",
    "result": ""
   },
@@ -149,6 +142,18 @@
    "date": "2026-12-10",
    "body": "Committee on Civil Service and Labor",
    "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Workforce Development",
+   "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-10",
+   "body": "Committee on Workforce Development",
+   "action": "Laid Over by Committee",
    "result": ""
   },
   {

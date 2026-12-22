@@ -24,7 +24,8 @@
   "Mercedes Narcisse",
   "Oswald J. Feliz",
   "Chris Banks",
-  "Farah N. Louis"
+  "Farah N. Louis",
+  "Jennifer Gutiérrez"
  ],
  "by_request_of_mayor": false,
  "attachments": [
@@ -47,6 +48,11 @@
    "label": "November 12, 2026 - Stated Meeting Agenda",
    "kind": "Agenda",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16151126&GUID=75588083-1ADC-4DDE-BD86-C17340BFB1F3"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 11-12-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16223186&GUID=3AF56780-8E7B-4254-9FB1-C21907F97718"
   }
  ],
  "fiscal": null,
