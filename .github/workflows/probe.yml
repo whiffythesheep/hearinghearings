@@ -1,0 +1,39 @@
+# Temporary: checks the roster scrape and caption coverage from GitHub's network. No secrets.
+name: Probe pipeline fixes
+on:
+  push:
+    branches: [claude/bold-bell-dibepy]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -q -r requirements.txt
+      - run: |
+          (python refresh_council_roster.py > roster.log 2>&1; echo "roster exit $?" >> roster.log) &
+          python - <<'P'
+          import glob, re, council_scraper as c
+          from concurrent.futures import ThreadPoolExecutor
+          rows = []
+          for f in glob.glob("content/*.md"):
+              t = open(f, encoding="utf-8").read()[:3000]
+              d = re.search(r"^date: \"?([\d-]+)", t, re.M); u = re.search(r'^viebit_url: "([^"]+)"', t, re.M)
+              if d and u and d[1] >= "2026-09-08": rows.append((d[1], f[8:60], u[1]))
+          cov = {}
+          orig = c.caption_coverage_of_vtt
+          c.caption_coverage_of_vtt = lambda v, s: cov.setdefault((len(v), s), orig(v, s))
+          def go(r):
+              st, s = c.probe_viebit_captions(r[2])
+              return r[0], r[1], st, s
+          with ThreadPoolExecutor(4) as ex: out = list(ex.map(go, sorted(rows)))
+          for o in out: print("CAP", *o, [round(v, 2) for (l, s), v in cov.items() if s == o[3]])
+          P
+          wait
+          grep -v "\[[0-9]*/[0-9]*\]" roster.log
+          git diff --stat -- council_roster.json
+          git diff -U0 -- council_roster.json | head -80
