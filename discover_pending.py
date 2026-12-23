@@ -961,6 +961,12 @@ def main() -> None:
                 skipped["no-captions"] = skipped.get("no-captions", 0) + 1
                 waiting.append((e, "recording has no captions yet"))
                 continue
+            if status == "partial-captions" and (secs or 0) >= MIN_DURATION_SECONDS:
+                # Text for only part of the recording. Publishing now would
+                # freeze a fragment as the finished page, so wait for the rest.
+                skipped["partial-captions"] = skipped.get("partial-captions", 0) + 1
+                waiting.append((e, "captions cover only part of the recording"))
+                continue
             if secs is None:
                 # Unknown duration — let it through; the pipeline itself
                 # will surface any caption-source issues.

@@ -42,7 +42,7 @@ import pdfplumber
 import requests
 
 from council_scraper import (
-    BROWSER_HEADERS, LEGISTAR_HOST, labelled_field, list_calendar_events,
+    LEGISTAR_HOST, http_session, labelled_field, list_calendar_events,
 )
 
 REPO_ROOT = Path(__file__).parent
@@ -65,8 +65,7 @@ class Fetcher:
     """GET with an on-disk cache, so re-runs cost nothing and dev is cheap."""
 
     def __init__(self, use_cache=True):
-        self.session = requests.Session()
-        self.session.headers.update(BROWSER_HEADERS)
+        self.session = http_session()
         self.use_cache = use_cache
         # Set per call site to bypass the cache for pages that can change
         # (recent and upcoming meetings, matters still in progress).

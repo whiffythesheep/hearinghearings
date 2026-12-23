@@ -11,7 +11,10 @@ Runs from ``run_discover.ps1`` *before* ``discover_pending.py``, so new
    a run is a few hundred requests.
 3. ``summarize_matters.py --new``: plain-English titles and summaries for
    new or amended matters (Claude Sonnet 5, a few cents a night).
-4. Rebuild the site. Commit and push to master only if ``data/`` changed.
+   Once a month ``refresh_council_roster.py`` runs too, so new members and
+   chairs are picked up.
+4. Rebuild the site. Commit and push to master only if ``data/`` or the
+   roster changed.
 5. Bring each open ``pending/*`` PR branch up to date with master and
    rebuild it. Both sides regenerate ``site/output/``, so without this an
    open PR would conflict with master on every page the refresh touched.
@@ -38,6 +41,10 @@ PYTHON = sys.executable
 
 logger = logging.getLogger("refresh")
 
+ROSTER = "council_roster.json"
+ROSTER_MAX_AGE_DAYS = 30
+
+
 def git(*args: str, check: bool = True) -> subprocess.CompletedProcess:
     return subprocess.run(["git", *args], cwd=REPO_ROOT, capture_output=True,
                           text=True, check=check)
@@ -54,6 +61,14 @@ def build() -> bool:
 
 def dirty(*paths: str) -> bool:
     return bool(git("status", "--porcelain", "--", *paths).stdout.strip())
+
+
+def roster_is_stale() -> bool:
+    try:
+        scraped = json.loads((REPO_ROOT / ROSTER).read_text(encoding="utf-8"))["scraped_at"]
+        return (date.today() - date.fromisoformat(scraped)).days >= ROSTER_MAX_AGE_DAYS
+    except (OSError, ValueError, KeyError):
+        return True
 
 
 def restore(sha: str) -> None:
@@ -136,10 +151,14 @@ def main() -> int:
         # Costs a few cents a night; a failure leaves Legistar's titles showing.
         if not run("summarize_matters.py", "--new"):
             logger.warning("summarize_matters.py failed; continuing without new summaries")
-        if dirty("data"):
+        # Written only at the end of a complete scrape, so a failure leaves the
+        # current roster in place and is retried the next night.
+        if roster_is_stale() and not run("refresh_council_roster.py"):
+            logger.warning("refresh_council_roster.py failed; keeping the current roster")
+        if dirty("data", ROSTER):
             if not build():
                 raise RuntimeError("build failed")
-            git("add", "-A", "data", "site/output")
+            git("add", "-A", "data", ROSTER, "site/output")
             git("commit", "-m", f"Nightly record refresh {date.today().isoformat()}")
             if push:
                 git("push", "origin", "master")

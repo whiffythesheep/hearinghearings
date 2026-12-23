@@ -34,12 +34,10 @@ load_dotenv()
 import anthropic
 import markdown
 import pdfplumber
-import requests as http_requests
-import webvtt
 import yt_dlp
-from collections import deque
-from io import StringIO
 from youtube_transcript_api import YouTubeTranscriptApi
+
+from council_scraper import HTTP, parse_viebit_vtt
 
 # --- Logging ---
 logging.basicConfig(
@@ -62,7 +60,13 @@ SCRIPT_DIR = Path(__file__).parent.resolve()
 INPUT_DIR = SCRIPT_DIR / "Input"
 WEBSITE_CONTENT_DIR = SCRIPT_DIR / "content"
 DATE_PREFIX = datetime.now().strftime("%y.%m")
-ANTHROPIC_MODEL = "claude-sonnet-4-6"  # agenda reading and the summary: judgement and voice
+ANTHROPIC_MODEL = "claude-sonnet-5-6"  # agenda reading and the summary: judgement and voice
+# Rewrites a summary the main model declined or returned incomplete.
+FALLBACK_MODEL = "claude-sonnet-4-6"
+# Sonnet 5.6 always thinks, and thinking counts towards max_tokens, so every
+# request gets this much on top of the room its answer needs. (Keep the total
+# under ~21,000: the SDK refuses larger non-streaming requests.)
+THINKING_ROOM = 5000
 # Speaker splitting and transcript cleaning are mechanical and make up most of
 # the tokens, so they run on Haiku (about 30x cheaper than Sonnet 4.6).
 TRANSCRIPT_MODEL = "claude-haiku-5-5"
@@ -82,19 +86,24 @@ MAX_TRANSCRIPT_CHARS = 300_000
 MAX_SEGMENT_CHARS = 12_000
 
 
-def summary_request(prompt, max_tokens):
-    """Request params for the summary model."""
-    return {"model": ANTHROPIC_MODEL, "max_tokens": max_tokens,
+def summary_request(prompt, max_tokens, effort="low", model=ANTHROPIC_MODEL):
+    """Request params for the summary model. ``max_tokens`` is the room for
+    the answer itself; thinking room is added on top."""
+    return {"model": model, "max_tokens": max_tokens + THINKING_ROOM,
+            "output_config": {"effort": effort},
             "messages": [{"role": "user", "content": prompt}]}
 
 
-def transcript_request(prompt, max_tokens=16000):
+def transcript_request(prompt, max_tokens=16000, schema=None):
     """Request params for the transcript model. Haiku 5.5 thinks by default;
     these tasks are mechanical, so thinking is off. (It also rejects a
     non-default temperature, so none is sent.)"""
-    return {"model": TRANSCRIPT_MODEL, "max_tokens": max_tokens,
-            "thinking": {"type": "disabled"},
-            "messages": [{"role": "user", "content": prompt}]}
+    request = {"model": TRANSCRIPT_MODEL, "max_tokens": max_tokens,
+               "thinking": {"type": "disabled"},
+               "messages": [{"role": "user", "content": prompt}]}
+    if schema:
+        request["output_config"] = {"format": {"type": "json_schema", "schema": schema}}
+    return request
 
 
 def reply_text(message):
@@ -132,6 +141,33 @@ def run_requests(client, requests, label):
         logger.warning(f"  {label}: {len(missing)} request(s) not completed in the batch; "
                        "sending them directly.")
     return [done.get(f"r{i}") or client.messages.create(**r) for i, r in enumerate(requests)]
+
+
+def complete_texts(client, prompts, max_tokens, label, effort="low"):
+    """The summary model's answer to each prompt, guaranteed complete.
+
+    An answer that was declined, cut off or empty is asked for once more on
+    FALLBACK_MODEL; if that fails too the run stops, so a blank or partial
+    summary is never published.
+    """
+    texts = [None] * len(prompts)
+    pending = list(range(len(prompts)))
+    for model in (ANTHROPIC_MODEL, FALLBACK_MODEL):
+        responses = run_requests(
+            client, [summary_request(prompts[i], max_tokens, effort, model) for i in pending],
+            label)
+        for i, r in zip(pending, responses):
+            text = reply_text(r).strip()
+            if text and r.stop_reason == "end_turn":
+                texts[i] = text
+            else:
+                logger.warning(f"  {label}: unusable answer from {model} "
+                               f"(stop_reason {r.stop_reason}).")
+        pending = [i for i in pending if texts[i] is None]
+        if not pending:
+            return texts
+    logger.error(f"{label}: no complete answer from either model.")
+    sys.exit(1)
 
 
 def clean_youtube_title(title):
@@ -341,15 +377,6 @@ def fetch_youtube_transcript(url, video_info, skip=False):
     return segments, json_path
 
 
-VIEBIT_BROWSER_HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-        "(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    ),
-    "Accept": "text/html,application/xhtml+xml,*/*",
-}
-
-
 def extract_viebit_hash(url):
     """Extract a Viebit identifier from a watch or /vod/ URL.
 
@@ -393,7 +420,7 @@ def fetch_viebit_player_metadata(watch_url):
     'NYCC-250-8-1_260505-102041'), player_hash, or raises SystemExit on failure.
     """
     logger.info(f"Fetching Viebit watch page...")
-    r = http_requests.get(watch_url, headers=VIEBIT_BROWSER_HEADERS, timeout=30)
+    r = HTTP.get(watch_url, timeout=30)
     if r.status_code != 200:
         logger.error(f"Viebit watch page returned HTTP {r.status_code}")
         sys.exit(1)
@@ -415,43 +442,6 @@ def fetch_viebit_player_metadata(watch_url):
         "asset_stem": asset_stem,
         "player_hash": player_hash_from_caption_url(caption_url),
     }
-
-
-def _normalize_vtt_line(text):
-    """Strip CEA-608 markers and collapse whitespace for dedupe comparison."""
-    text = text.strip()
-    text = re.sub(r"^>\s*", "", text)
-    text = re.sub(r"\s+", " ", text)
-    return text
-
-
-def _parse_viebit_vtt(vtt_text):
-    """Parse a Viebit WebVTT and aggressively dedupe rolling caption frames.
-
-    NYC Council's Viebit captions use CEA-608-style dual-line rolling
-    captions: each timestamp range emits two cues (top/bottom of the
-    on-screen display) and consecutive ranges share the line that just
-    scrolled up. A sliding-window dedupe over the last few normalized
-    lines collapses this into one segment per unique utterance.
-    """
-    cues = list(webvtt.from_buffer(StringIO(vtt_text)))
-    cues.sort(key=lambda c: c.start_in_seconds)
-
-    segments = []
-    recent = deque(maxlen=6)
-    for c in cues:
-        text = _normalize_vtt_line(c.text)
-        if not text:
-            continue
-        if text in recent:
-            continue
-        recent.append(text)
-        segments.append({
-            "text": text,
-            "start_ms": round(c.start_in_seconds * 1000),
-            "end_ms": round(c.end_in_seconds * 1000),
-        })
-    return segments
 
 
 def fetch_viebit_transcript(watch_url, override_title=None, skip=False):
@@ -500,12 +490,12 @@ def fetch_viebit_transcript(watch_url, override_title=None, skip=False):
     meta = fetch_viebit_player_metadata(watch_url)
     caption_url = meta["caption_url"]
     logger.info(f"Fetching Viebit captions: {caption_url}")
-    r = http_requests.get(caption_url, headers=VIEBIT_BROWSER_HEADERS, timeout=60)
+    r = HTTP.get(caption_url, timeout=60)
     if r.status_code != 200:
         logger.error(f"Caption fetch returned HTTP {r.status_code}")
         sys.exit(1)
 
-    segments = _parse_viebit_vtt(r.text)
+    segments = parse_viebit_vtt(r.text)
     logger.info(f"Parsed {len(segments)} segments from Viebit captions.")
 
     duration_s = segments[-1]["end_ms"] // 1000 if segments else 0
@@ -576,8 +566,7 @@ CHAIRS: [chair name(s)]
 MEMBERS: [member names]
 TOPIC: [topical title or NONE]"""
 
-    response = run_requests(client, [summary_request(prompt, 500)], "Agenda")[0]
-    text = reply_text(response).strip()
+    text = complete_texts(client, [prompt], 500, "Agenda")[0]
 
     committee = ""
     date_str = ""
@@ -950,7 +939,8 @@ def segment_into_utterances(segments, agenda_text, client):
     if char_count > MAX_SEGMENT_CHARS:
         return _segment_chunked(segments, agenda_text, client)
 
-    return _segment_single(segments, agenda_text, client)
+    parsed = _request_segmentations(client, [segments], agenda_text)[0]
+    return _build_turns(segments, parsed)
 
 
 def _segment_prompt(segments, agenda_text):
@@ -989,7 +979,7 @@ Your task:
 
 IMPORTANT — Council hearings are predominantly Q&A. Most speaker turns are 30 seconds to 3 minutes; very long uninterrupted monologues are rare and usually limited to scripted opening statements or witness testimony. If you find yourself about to assign more than roughly 60 consecutive segments to a single turn, STOP and re-read that stretch carefully — there is almost always at least one Council member interjection, follow-up question, or witness handoff you missed. It is much better to err on the side of more turns (occasionally splitting one speaker into two) than fewer (collapsing multiple speakers into one).
 
-Return a JSON object with two keys:
+Return a JSON object with two keys, in this order:
 
 "turns": an ordered list of speaker turns. Each turn is an object with:
   - "speaker": a short label like "A", "B", "C"
@@ -998,8 +988,8 @@ Return a JSON object with two keys:
 
 The turns must cover EVERY segment from index 0 to {n - 1} with no gaps and no overlaps. The first turn must start at 0 and the last turn must end at {n - 1}. Do NOT include timestamps or text in the turns — only the indices.
 
-"speaker_map": a mapping from each label to the identified name/role, e.g.
-  {{"A": "Chair Justin Brannan", "B": "Commissioner Jacques Jiha", "C": "Speaker"}}
+"speakers": one entry for every label used in "turns", giving the identified name/role, e.g.
+  [{{"label": "A", "name": "Chair Justin Brannan"}}, {{"label": "B", "name": "Commissioner Jacques Jiha"}}, {{"label": "C", "name": "Speaker"}}]
 
 Use "Speaker" (not "Speaker A" or "Unknown") for anyone you cannot identify with high confidence.
 
@@ -1007,39 +997,95 @@ Output format: your response must be the raw JSON object only. No preamble, no e
     return prompt
 
 
-def _segment_single(segments, agenda_text, client, response=None):
-    """Segment a slice of raw segments that fits in one API call.
+SEGMENT_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "turns": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"speaker": {"type": "string"},
+                           "first": {"type": "integer"},
+                           "last": {"type": "integer"}},
+            "required": ["speaker", "first", "last"],
+            "additionalProperties": False}},
+        "speakers": {"type": "array", "items": {
+            "type": "object",
+            "properties": {"label": {"type": "string"},
+                           "name": {"type": "string"}},
+            "required": ["label", "name"],
+            "additionalProperties": False}},
+    },
+    "required": ["turns", "speakers"],
+    "additionalProperties": False,
+}
+# A split that leaves more of a chunk than this unassigned is asked for again.
+MAX_UNASSIGNED = 0.1
 
-    Asks Claude to return turn boundaries as segment-index ranges, then
-    deterministically reconstructs utterances from the raw segments.
-    Returns (utterances, speaker_map). ``response`` is the model's reply when
-    the request was already sent as part of a batch (see _segment_chunked).
+
+def _read_segmentation(response, n):
+    """Parse a segmentation reply for a chunk of ``n`` segments.
+
+    Returns ((turns, speaker_map), unassigned share), or (None, 1.0) when
+    the reply is not usable JSON.
+    """
+    text = reply_text(response).strip()
+    try:
+        result = json.loads(_extract_json_object(text))
+        turns = result["turns"]
+        speaker_map = {s["label"]: s["name"] for s in result["speakers"]}
+    except (json.JSONDecodeError, KeyError, TypeError) as e:
+        logger.warning(f"  Could not parse speaker segmentation: {e} "
+                       f"(stop_reason {response.stop_reason}; ends {text[-120:]!r})")
+        return None, 1.0
+    assigned = set()
+    for t in turns:
+        if 0 <= t["first"] <= t["last"] < n:
+            assigned.update(range(t["first"], t["last"] + 1))
+    return (turns, speaker_map), 1 - len(assigned) / n
+
+
+def _request_segmentations(client, chunks, agenda_text):
+    """Speaker turns for each chunk, as (turns, speaker_map) or None.
+
+    A reply that cannot be parsed, or leaves more than MAX_UNASSIGNED of its
+    chunk unassigned, is asked for once more on Haiku and then on the
+    summary model. The most complete reply seen is kept.
+    """
+    best = [(None, 1.0)] * len(chunks)
+    pending = list(range(len(chunks)))
+    for attempt, make_request in enumerate([
+            lambda p: transcript_request(p, schema=SEGMENT_SCHEMA),
+            lambda p: transcript_request(p, schema=SEGMENT_SCHEMA),
+            lambda p: summary_request(p, 16000)]):
+        if attempt:
+            logger.warning(f"  {len(pending)} chunk(s) came back unusable; asking again.")
+        responses = run_requests(
+            client, [make_request(_segment_prompt(chunks[i], agenda_text)) for i in pending],
+            "Segmentation" if not attempt else f"Segmentation retry {attempt}")
+        for i, response in zip(pending, responses):
+            parsed, unassigned = _read_segmentation(response, len(chunks[i]))
+            if parsed and (best[i][0] is None or unassigned < best[i][1]):
+                best[i] = parsed, unassigned
+        pending = [i for i in pending if best[i][0] is None or best[i][1] > MAX_UNASSIGNED]
+        if not pending:
+            break
+    return [parsed for parsed, _ in best]
+
+
+def _build_turns(segments, parsed):
+    """Rebuild utterances from the raw segments and a chunk's parsed turns.
+
+    ``parsed`` is an entry from _request_segmentations: turn boundaries as
+    segment-index ranges, so the text and timestamps always come from the
+    captions. Returns (utterances, speaker_map).
     """
     n = len(segments)
     if n == 0:
         return [], {}
 
-    prompt = _segment_prompt(segments, agenda_text)
-
-    if response is None:
-        logger.info(f"  Segmenting {n} segments into speaker turns...")
-        response = run_requests(client, [transcript_request(prompt)], "Segmentation")[0]
-
-    response_text = reply_text(response).strip()
-    json_text = _extract_json_object(response_text)
-
-    try:
-        result = json.loads(json_text)
-        turns = result["turns"]
-        speaker_map = result.get("speaker_map", {})
-    except (json.JSONDecodeError, KeyError) as e:
-        logger.error(f"Could not parse speaker segmentation response: {e}")
-        logger.error(f"  stop_reason: {response.stop_reason}")
-        logger.error(f"  raw text (first 300 chars): {response_text[:300]!r}")
-        logger.error(f"  raw text (last 300 chars): {response_text[-300:]!r}")
+    if parsed is None:
         logger.error("Falling back to single-speaker turn for this chunk.")
-        turns = [{"speaker": "A", "first": 0, "last": n - 1}]
-        speaker_map = {"A": "Speaker"}
+        parsed = [{"speaker": "A", "first": 0, "last": n - 1}], {"A": "Speaker"}
+    turns, speaker_map = parsed
 
     turns = _validate_and_patch_turns(turns, n)
 
@@ -1157,12 +1203,10 @@ def _segment_chunked(segments, agenda_text, client):
     all_utterances = []
     full_speaker_map = {}
 
-    responses = run_requests(
-        client, [transcript_request(_segment_prompt(c, agenda_text)) for c in chunks],
-        "Segmentation")
-    for k, (chunk, response) in enumerate(zip(chunks, responses), start=1):
+    parsed_chunks = _request_segmentations(client, chunks, agenda_text)
+    for k, (chunk, parsed) in enumerate(zip(chunks, parsed_chunks), start=1):
         logger.info(f"  Processing chunk {k}/{len(chunks)} ({len(chunk)} segments)...")
-        utterances, speaker_map = _segment_single(chunk, agenda_text, client, response)
+        utterances, speaker_map = _build_turns(chunk, parsed)
 
         # Prefix labels per chunk so chunk N's "A" doesn't collide with chunk 1's "A"
         prefix = f"{k}-"
@@ -1871,8 +1915,7 @@ Action Points
 
 No other sections."""
 
-    response = run_requests(client, [summary_request(prompt, 8192)], "Summary")[0]
-    return reply_text(response)
+    return complete_texts(client, [prompt], 8192, "Summary", "medium")[0]
 
 
 def _summarize_long(client, transcript_text, agenda_text):
@@ -1911,8 +1954,7 @@ List all action points, each on its own line prefixed with "- ". Only include it
 Note any unresolved threads."""
 
         prompts.append(prompt)
-    chunk_summaries = [reply_text(r) for r in run_requests(
-        client, [summary_request(p, 4096) for p in prompts], "Chunk summaries")]
+    chunk_summaries = complete_texts(client, prompts, 4096, "Chunk summaries", "medium")
 
     # Combine chunk summaries into final summary.
     logger.info("  Combining into final summary...")
@@ -1948,8 +1990,7 @@ Action Points
 
 No other sections."""
 
-    response = run_requests(client, [summary_request(prompt, 8192)], "Summary")[0]
-    return reply_text(response)
+    return complete_texts(client, [prompt], 8192, "Summary", "medium")[0]
 
 
 def align_agenda_items(utterances, agenda_text):

@@ -6,8 +6,9 @@ membership. The summarizer validates transcript names against this file
 the same way it applies `word_bank.json` corrections — see
 `validate_member_names()` in summarize_council_meeting.py.
 
-Run this whenever the Council's membership changes (special elections,
-resignations, committee reshuffles):
+The nightly record refresh runs this once a month (ROSTER_MAX_AGE_DAYS in
+refresh_record_nightly.py). Run it by hand to pick up a change sooner
+(special elections, resignations, committee reshuffles):
 
     python refresh_council_roster.py
 
@@ -36,7 +37,7 @@ from pathlib import Path
 
 import requests
 
-from council_scraper import BROWSER_HEADERS
+from council_scraper import HTTP
 
 COUNCIL_HOST = "https://council.nyc.gov"
 DISTRICTS_URL = f"{COUNCIL_HOST}/districts/"
@@ -50,7 +51,7 @@ logger = logging.getLogger(__name__)
 
 
 def _get(url: str) -> str:
-    resp = requests.get(url, headers=BROWSER_HEADERS, timeout=30)
+    resp = HTTP.get(url, timeout=30)
     resp.raise_for_status()
     return resp.text
 
@@ -159,7 +160,10 @@ def scrape_committee(url: str) -> dict:
     return {"chair": chair, "members": members}
 
 
-def build_roster() -> dict:
+def build_roster(previous: dict | None = None) -> dict:
+    """Scrape everything. A committee page that fails or lists nobody keeps
+    its entry from ``previous``, so one bad page cannot drop a committee."""
+    known = (previous or {}).get("committees", {})
     logger.info("Scraping districts")
     districts = scrape_districts()
     logger.info("  %d districts", len(districts))
@@ -174,8 +178,11 @@ def build_roster() -> dict:
         try:
             info = scrape_committee(url)
         except requests.RequestException as exc:
-            logger.warning("    fetch failed (%s) — skipping", exc)
-            continue
+            logger.warning("    fetch failed (%s)", exc)
+            info = {"chair": None, "members": []}
+        if not info["members"] and known.get(name, {}).get("members"):
+            logger.warning("    no members read; keeping the previous entry")
+            info = dict(known[name])
         info["url"] = url
         committees[name] = info
         time.sleep(FETCH_DELAY_SECONDS)
@@ -202,11 +209,10 @@ def main() -> int:
     logging.basicConfig(
         level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s"
     )
-    roster = build_roster()
-
     previous = {}
     if ROSTER_PATH.exists():
         previous = json.loads(ROSTER_PATH.read_text(encoding="utf-8"))
+    roster = build_roster(previous)
 
     with open(ROSTER_PATH, "w", encoding="utf-8") as f:
         json.dump(roster, f, indent=2, ensure_ascii=False)

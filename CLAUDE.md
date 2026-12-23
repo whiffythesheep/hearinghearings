@@ -185,7 +185,7 @@ Raw YouTube segments, speaker turns, and cleaned utterances are all cached as a 
 
 ### Council roster + name validation
 
-`council_roster.json` (repo root, **tracked**) is the definitive list of who currently sits on the Council: all 51 districts, plus every committee/subcommittee with its chair and membership. Refresh it whenever membership changes:
+`council_roster.json` (repo root, **tracked**) is the definitive list of who currently sits on the Council: all 51 districts, plus every committee/subcommittee with its chair and membership. Since 2026-12-23 the nightly record refresh rescrapes it once it is 30 days old (`ROSTER_MAX_AGE_DAYS`; a failed scrape keeps the current file and is retried the next night, and a committee page that fails keeps its previous entry). Run it by hand to pick up a change sooner:
 
 ```bash
 python refresh_council_roster.py    # scrapes council.nyc.gov, ~40 requests, ~30s
@@ -214,8 +214,15 @@ Since layer 1 landed (2026-07-25) the supplement is a **pure override file and i
 The name validator is **advisory, never blocking**: witnesses, agency staff, state officials and genuinely former members all legitimately appear with a title. Expect ~1–2 flags per hearing. When one fires, check the name against the **district numbers printed in the agenda PDF** (authoritative — the transcript is not), and confirm what was actually said in `Input/<meeting>.json` → `raw_segments`. Then add a correction to `word_bank.json`, keeping it **prefixed** (`"Speaker Menon"`, not bare `"Menon"`) — bare surnames over-match, and "phenomenon" contains "menon".
 
 ### Config constants (top of `summarize_council_meeting.py`)
-- `ANTHROPIC_MODEL` (Sonnet 4.6: agenda reading and the summary, where the voice matters)
+- `ANTHROPIC_MODEL` (Sonnet 5.6 since 2026-12-23, 4.6 before: agenda reading and the summary,
+  where the voice matters). It always thinks, and thinking counts towards `max_tokens`, so
+  `summary_request()` adds `THINKING_ROOM`. An answer that is declined, cut off or empty is asked
+  for again on `FALLBACK_MODEL` (4.6) and then fails the run (`complete_texts()`), so a blank
+  summary is never published
 - `TRANSCRIPT_MODEL` (Haiku 5.5: speaker segmentation, proper nouns, cleaning; ~30x cheaper)
+- Segmentation retries (since 2026-12-23): the reply is held to `SEGMENT_SCHEMA`, and a chunk that
+  cannot be parsed or is more than 10% unassigned is asked for once more on Haiku, then on Sonnet.
+  Before that, about 3% of chunks silently became one unnamed ten-minute speaker
 - Cleaning retries: Haiku sometimes leaves utterances out of a long batch. Only the missing ones
   are asked for again, once more on Haiku, then on Sonnet; nothing is published uncleaned. The
   "CM" rule is enforced in code. (The first version redid whole batches on Sonnet: 10 of 17 on
@@ -422,6 +429,11 @@ left the run green, and nobody was told):
   stuck hearing notify the owner; later runs only edit the list, so one stuck hearing is one
   email. It closes itself when the list is empty. To give up on a hearing, add its event ID to
   `discover_skiplist.txt`. Every run also writes the list to its job summary.
+- **Partial captions** also wait (since 2026-12-23): `probe_viebit_captions()` holds a recording
+  whose captions have new text in under 40% of its minutes (`MIN_CAPTION_COVERAGE`). The
+  2026-12-14 Education hearing was published from 19 minutes of captions out of 241 and left that
+  way at the user's request. A meeting held mostly in closed session is held too: publish it by
+  hand or add it to the skiplist.
 - "Waiting" means: no recording linked on Legistar, or a recording with **no captions**. The
   caption check (`probe_viebit_captions()` in `council_scraper.py`) runs during discovery, so an
   uncaptioned recording neither costs a Claude call nor takes one of the run's `--limit` slots.
@@ -467,8 +479,12 @@ The record refresh does this:
    one or two days' upcoming meetings, and every matter not in a settled status; the rest from the HTML cache
    (~650 requests, ~5 min). Note the plain `scrape_record.py` serves **everything** from
    cache; use `--no-cache` for a full re-check (~2,100 requests, ~18 min).
-3. `summarize_matters.py --new` (failure is non-fatal).
-4. Rebuild; commit + push to master only if `data/` changed.
+3. `summarize_matters.py --new` (failure is non-fatal), one half-price batch; anything unfinished
+   after 45 minutes is sent directly. Then the monthly roster refresh, when due.
+4. Rebuild; commit + push to master only if `data/` or the roster changed.
+   All Legistar, Viebit and council.nyc.gov requests go through `http_session()` in
+   `council_scraper.py`, which retries dropped connections, 429s and 5xx for about a minute. It
+   does not retry 404 or 410, and will not outlast a real outage (Legistar, 2026-12-07 to 12-11).
 5. Merge master into every open `pending/*` PR branch and rebuild it, so PRs never conflict
    with master on generated `site/output/` files.
 

@@ -17,7 +17,7 @@ run pays for new and amended matters only.
     python summarize_matters.py --sample 10        # a few, synchronously, printed for review
     python summarize_matters.py --batch            # everything missing, via the Batch API (half price)
     python summarize_matters.py --collect <id>     # write the results of a finished batch
-    python summarize_matters.py --new              # nightly: missing or changed, synchronously
+    python summarize_matters.py --new              # nightly: missing or changed, batched (direct if the batch stalls)
 """
 
 import argparse
@@ -40,7 +40,8 @@ MODEL = "claude-sonnet-5"
 PRICE_IN, PRICE_OUT = 2.00, 10.00          # $ per million tokens, claude-sonnet-5
 PROMPT_VERSION = 1                          # bump to regenerate everything
 OUT_DIR = DATA_DIR / "matter_plain"
-NIGHTLY_LIMIT = 60                          # safety cap on synchronous calls per night
+NIGHTLY_LIMIT = 60                          # safety cap on matters per night
+BATCH_WAIT_MINUTES = 45                     # then cancel and send the rest directly
 
 # Procedural paperwork the site leaves out (see site/record.py).
 EXCLUDED_TYPES = {"Communication", "Mayor's Message", "Commissioner of Deeds", "N/A"}
@@ -197,6 +198,11 @@ def cmd_sync(client, fetcher, matters, limit, spread=False):
         todo = picked
     else:
         todo = todo[:limit]
+    send_direct(client, todo)
+
+
+def send_direct(client, todo):
+    """One full-price call per matter, saving each as it arrives."""
     used_in = used_out = 0
     for m, docs, h in todo:
         try:
@@ -212,6 +218,59 @@ def cmd_sync(client, fetcher, matters, limit, spread=False):
               f"\n  now:  {title}\n  {summary}")
     cost = used_in / 1e6 * PRICE_IN + used_out / 1e6 * PRICE_OUT
     logger.info("Wrote %d. Tokens in %d, out %d. Cost $%.3f", len(todo), used_in, used_out, cost)
+
+
+def cmd_new(client, fetcher, matters):
+    """The nightly run: one half-price batch, waited for.
+
+    Anything the batch did not finish (or everything, if it could not be
+    submitted) is sent directly, so a slow batch never leaves new matters
+    without a plain title. A matter whose answer was unusable is left for
+    the next night, as its hash is still missing.
+    """
+    todo = pending(fetcher, matters)[:NIGHTLY_LIMIT]
+    if not todo:
+        logger.info("Nothing to do.")
+        return
+    try:
+        batch = client.messages.batches.create(requests=[
+            {"custom_id": f"m{i}", "params": params(m, docs)}
+            for i, (m, docs, _h) in enumerate(todo)])
+        logger.info("Batch %s with %d matters...", batch.id, len(todo))
+        deadline = time.time() + BATCH_WAIT_MINUTES * 60
+        while batch.processing_status != "ended":
+            if time.time() > deadline:
+                logger.warning("Batch still running after %d min; cancelling.", BATCH_WAIT_MINUTES)
+                client.messages.batches.cancel(batch.id)
+                deadline = float("inf")
+            time.sleep(15)
+            batch = client.messages.batches.retrieve(batch.id)
+        results = {r.custom_id: r.result for r in client.messages.batches.results(batch.id)}
+    except anthropic.APIError as e:
+        logger.warning("Batch failed (%s); sending directly.", e)
+        results = {}
+    used_in = used_out = saved = 0
+    rest = []
+    for i, (m, docs, h) in enumerate(todo):
+        result = results.get(f"m{i}")
+        if result is None or result.type != "succeeded":
+            rest.append((m, docs, h))
+            continue
+        used_in += result.message.usage.input_tokens
+        used_out += result.message.usage.output_tokens
+        try:
+            title, summary = parse(result.message)
+        except (ValueError, KeyError) as e:
+            logger.warning("  %s: %s", m["file_number"], e)
+            continue
+        save(m, h, title, summary)
+        saved += 1
+    cost = (used_in / 1e6 * PRICE_IN + used_out / 1e6 * PRICE_OUT) / 2
+    logger.info("Wrote %d of %d. Tokens in %d, out %d. Batch cost $%.3f",
+                saved, len(todo), used_in, used_out, cost)
+    if rest:
+        logger.warning("%d not completed in the batch; sending directly.", len(rest))
+        send_direct(client, rest)
 
 
 def cmd_batch(client, fetcher, matters):
@@ -279,7 +338,7 @@ def main():
     elif args.collect:
         cmd_collect(client, fetcher, matters, args.collect)
     elif args.new:
-        cmd_sync(client, fetcher, matters, NIGHTLY_LIMIT)
+        cmd_new(client, fetcher, matters)
     return 0
 
 
