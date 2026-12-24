@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-09-28",
+  "scraped_at": "2026-12-23",
   "sources": {
     "districts": "https://council.nyc.gov/districts/",
     "committees": "https://council.nyc.gov/committees/"
@@ -742,7 +742,7 @@
     },
     "48": {
       "name": "Inna Vernikov",
-      "role": "Minority Whip",
+      "role": null,
       "borough": "Brooklyn",
       "party": "Republican",
       "neighborhoods": [
