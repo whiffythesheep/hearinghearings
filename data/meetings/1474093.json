@@ -6,5 +6,94 @@
  "agenda_status": "Final",
  "minutes_status": "Draft",
  "council_url": "https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1474093&GUID=FCEC75A7-E87B-4DF3-AE1E-D717C5F444B9&Search=",
- "items": []
+ "items": [
+  {
+   "file_number": "T2026-3085",
+   "type": "Land Use Application",
+   "name": "Landmarks, 1605 Nelson Avenue, Bronx (HPD 270002 PPX).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8359024",
+   "legistar_guid": "A18991E1-CD7A-4228-BA90-0085154B6459"
+  },
+  {
+   "file_number": "T2026-3086",
+   "type": "Land Use Application",
+   "name": "Landmarks, 1605 Nelson Avenue, Bronx (G 270001 XAX).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8359025",
+   "legistar_guid": "87AC0377-B23C-466D-8E3C-2E3C23FDC185"
+  },
+  {
+   "file_number": "T2026-3083",
+   "type": "Land Use Application",
+   "name": "Landmarks, The Stemma, Bronx (HPD 270001 PPX).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8359022",
+   "legistar_guid": "C96E5B38-6F96-49A8-AA85-E5734715D6AF"
+  },
+  {
+   "file_number": "T2026-3084",
+   "type": "Land Use Application",
+   "name": "Landmarks, The Stemma, Bronx (G 270004 XAX).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8359023",
+   "legistar_guid": "E15315E2-8C49-4F06-87D9-91405CA48693"
+  },
+  {
+   "file_number": "T2026-3087",
+   "type": "Land Use Application",
+   "name": "Landmarks, 153 Nevins Street, Brooklyn (HPD 270003 PPK).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8359026",
+   "legistar_guid": "BA739EB9-20E7-438D-8EF5-24FCCC903BB2"
+  },
+  {
+   "file_number": "T2026-3088",
+   "type": "Land Use Application",
+   "name": "Landmarks, 153 Nevins Street, Brooklyn (G 270002 XAK).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8359027",
+   "legistar_guid": "EEE51B82-B4B6-4266-97D1-9241A2F2650C"
+  },
+  {
+   "file_number": "T2026-3089",
+   "type": "Land Use Application",
+   "name": "Landmarks, Third Act Apartments, Brooklyn (HPD 270004 PPK).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8359028",
+   "legistar_guid": "EE6788AC-DDA5-4AE1-80C8-7D1D59E0E53B"
+  },
+  {
+   "file_number": "T2026-3090",
+   "type": "Land Use Application",
+   "name": "Landmarks, Third Act Apartments, Brooklyn (G 270003 XAK).",
+   "sponsor": "Kevin C. Riley",
+   "agenda_note": "",
+   "action": "",
+   "result": "",
+   "legistar_id": "8359029",
+   "legistar_guid": "12E4EE3E-6CFE-42AF-B035-0F91296814A8"
+  }
+ ]
 }
