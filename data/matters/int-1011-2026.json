@@ -145,12 +145,6 @@
   {
    "date": "2026-12-17",
    "body": "Committee on Aging",
-   "action": "Hearing Held by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-17",
-   "body": "Committee on Aging",
    "action": "Amendment Proposed by Comm",
    "result": ""
   },
@@ -158,6 +152,12 @@
    "date": "2026-12-17",
    "body": "Committee on Aging",
    "action": "Amended by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
+   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

@@ -55,6 +55,11 @@
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16196728&GUID=636C6BE1-AF12-44A6-BFC2-3116D16D8899"
   },
   {
+   "label": "Hearing Testimony 12/9/26",
+   "kind": "Hearing Testimony",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16230992&GUID=94EC4A6D-CC6A-4978-A896-F2060DA9AC16"
+  },
+  {
    "label": "Hearing Transcript 12/9/26",
    "kind": "Hearing Transcript",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16216918&GUID=502BA599-9761-4812-BEDB-B8B99FDA9FCB"
@@ -85,6 +90,12 @@
  "history": [
   {
    "date": "2026-12-09",
+   "body": "Committee on Small Business",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-09",
    "body": "Committee on Veterans",
    "action": "Hearing Held by Committee",
    "result": ""
@@ -99,12 +110,6 @@
    "date": "2026-12-09",
    "body": "Committee on Small Business",
    "action": "Laid Over by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-09",
-   "body": "Committee on Small Business",
-   "action": "Hearing Held by Committee",
    "result": ""
   },
   {
