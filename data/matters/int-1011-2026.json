@@ -105,6 +105,11 @@
    "label": "Int. No. 1011-A (FINAL)",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16225763&GUID=DBE3F376-1060-4583-8468-191771FD1126"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 12-17-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16232064&GUID=84BF9407-821A-46DC-8665-1A60FDA81DD6"
   }
  ],
  "fiscal": {
@@ -145,6 +150,12 @@
   {
    "date": "2026-12-17",
    "body": "Committee on Aging",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Aging",
    "action": "Amendment Proposed by Comm",
    "result": ""
   },
@@ -152,12 +163,6 @@
    "date": "2026-12-17",
    "body": "Committee on Aging",
    "action": "Amended by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-17",
-   "body": "Committee on Aging",
-   "action": "Hearing Held by Committee",
    "result": ""
   },
   {

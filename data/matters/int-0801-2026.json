@@ -108,6 +108,11 @@
    "label": "Int. No. 801-A (FINAL)",
    "kind": "Bill text",
    "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16225801&GUID=19E63249-B91F-4E80-9CA6-9005E266F92B"
+  },
+  {
+   "label": "Hearing Transcript - Stated Meeting 12-17-26",
+   "kind": "Hearing Transcript",
+   "url": "https://legistar.council.nyc.gov/View.ashx?M=F&ID=16232067&GUID=51B78191-1CB1-40D7-8383-64F04DFA4237"
   }
  ],
  "fiscal": {
@@ -142,6 +147,12 @@
   {
    "date": "2026-12-17",
    "body": "Committee on Children and Youth",
+   "action": "Hearing Held by Committee",
+   "result": ""
+  },
+  {
+   "date": "2026-12-17",
+   "body": "Committee on Children and Youth",
    "action": "Amendment Proposed by Comm",
    "result": ""
   },
@@ -149,12 +160,6 @@
    "date": "2026-12-17",
    "body": "Committee on Children and Youth",
    "action": "Amended by Committee",
-   "result": ""
-  },
-  {
-   "date": "2026-12-17",
-   "body": "Committee on Children and Youth",
-   "action": "Hearing Held by Committee",
    "result": ""
   },
   {
